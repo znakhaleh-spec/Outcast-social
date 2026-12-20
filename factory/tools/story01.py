@@ -30,7 +30,7 @@ VO = [(0.3, "Nobody in this city knows his name."), (3.3, "But that's not why pe
       (30.3, "It says what he never had to."), (35.8, "Stay different.")]
 
 if __name__ == "__main__":
-    work, out = sys.argv[1], os.path.abspath(sys.argv[2]); os.chdir(work)
+    work, out = sys.argv[1], os.path.abspath(sys.argv[2]); os.makedirs(os.path.dirname(out), exist_ok=True); os.chdir(work)
     HB, HP, HS, SB = "hoodie_black_back", "hoodie_pink_back", "hoodie_sand_back", "stay-different-back"
     k = {n: card(n, 30, name=f"s1_{n}.png") for n in (HB, HP, HS)}
     macro = [card(HB, s, w=1700, cy=1250, name=f"s1_macro{s}.png") for s in (40, 24, 13, 6)]

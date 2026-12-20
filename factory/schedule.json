@@ -6,10 +6,13 @@
   "caption": "Imagine wearing a plain hoodie over this.\n\n#hoodie #backprint #streetwear #outcast",
   "dueAt": "2026-12-22T12:00:00+04:00",
   "dueAt_tiktok": "2026-12-24T12:00:00+04:00",
-  "status": "pending",
-  "posts": {},
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b28230e1ade8fa540b70b29"
+  },
   "aiGenerated": true,
-  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b282303437a3cfb8ff92ac5"
  },
  {
   "id": "v02",
@@ -18,10 +21,13 @@
   "caption": "Hardest hoodies we've made. Out now, link in bio.\n\n#newdrop #hoodie #streetwear #outcast",
   "dueAt": "2026-12-22T16:00:00+04:00",
   "dueAt_tiktok": "2026-12-24T16:00:00+04:00",
-  "status": "pending",
-  "posts": {},
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b28230fc7a6e541bd584a2f"
+  },
   "aiGenerated": true,
-  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b282305cbd8112721686286"
  },
  {
   "id": "v03",
@@ -30,9 +36,24 @@
   "caption": "The only black hoodie you'll ever need.\n\n#blackhoodie #oversized #streetwear #outcast",
   "dueAt": "2026-12-22T21:00:00+04:00",
   "dueAt_tiktok": "2026-12-24T21:00:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b28230fc7a6e541bd584a65"
+  },
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b282306d7eb602cef3eb6fc"
+ },
+ {
+  "id": "s01",
+  "format": "retention story (hook > loops > payoff)",
+  "file": "factory/out/2026-12-21-story/s01.mp4",
+  "caption": "Nobody knows his name. The back says it anyway.\n\n#streetwear #masked #hoodie #outcast",
+  "dueAt": "2026-12-23T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-25T12:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "aiGenerated": true,
+  "aiGenerated": false,
   "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
  },
  {
@@ -40,8 +61,8 @@
   "format": "outfit over looks skit",
   "file": "factory/out/2026-12-20-viral/v10.mp4",
   "caption": "It's not about your face. It's about the fit.\n\n#fitcheck #masked #streetwear #outcast",
-  "dueAt": "2026-12-23T12:00:00+04:00",
-  "dueAt_tiktok": "2026-12-25T12:00:00+04:00",
+  "dueAt": "2026-12-23T16:00:00+04:00",
+  "dueAt_tiktok": "2026-12-25T16:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": false,
@@ -52,8 +73,8 @@
   "format": "plain vs ours reveal",
   "file": "factory/out/2026-12-20-viral/v04.mp4",
   "caption": "Why wear plain when this exists?\n\n#pinkhoodie #streetwear #outcast",
-  "dueAt": "2026-12-23T16:00:00+04:00",
-  "dueAt_tiktok": "2026-12-25T16:00:00+04:00",
+  "dueAt": "2026-12-23T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-25T21:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": true,
@@ -64,8 +85,8 @@
   "format": "drop hype",
   "file": "factory/out/2026-12-20-viral/v05.mp4",
   "caption": "Every colour back in stock. Link in bio.\n\n#restock #hoodie #streetwear #outcast",
-  "dueAt": "2026-12-23T21:00:00+04:00",
-  "dueAt_tiktok": "2026-12-25T21:00:00+04:00",
+  "dueAt": "2026-12-24T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-26T12:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": true,
@@ -76,8 +97,8 @@
   "format": "the only X you'll ever need",
   "file": "factory/out/2026-12-20-viral/v06.mp4",
   "caption": "The only white tee you'll ever need.\n\n#whitetee #graphictee #streetwear #outcast",
-  "dueAt": "2026-12-24T12:00:00+04:00",
-  "dueAt_tiktok": "2026-12-26T12:00:00+04:00",
+  "dueAt": "2026-12-24T16:00:00+04:00",
+  "dueAt_tiktok": "2026-12-26T16:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": true,
@@ -88,8 +109,8 @@
   "format": "outfit over looks skit",
   "file": "factory/out/2026-12-20-viral/v11.mp4",
   "caption": "No face. Still the best dressed one here.\n\n#fitcheck #whitehoodie #streetwear #outcast",
-  "dueAt": "2026-12-24T16:00:00+04:00",
-  "dueAt_tiktok": "2026-12-26T16:00:00+04:00",
+  "dueAt": "2026-12-24T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-26T21:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": false,
@@ -100,8 +121,8 @@
   "format": "plain vs ours reveal",
   "file": "factory/out/2026-12-20-viral/v07.mp4",
   "caption": "What other brands make vs what we make.\n\n#graphictee #smallbrand #streetwear #outcast",
-  "dueAt": "2026-12-24T21:00:00+04:00",
-  "dueAt_tiktok": "2026-12-26T21:00:00+04:00",
+  "dueAt": "2026-12-25T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-27T12:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": true,
@@ -112,8 +133,8 @@
   "format": "drop hype",
   "file": "factory/out/2026-12-20-viral/v08.mp4",
   "caption": "The tee everyone asked about. Live on Etsy, link in bio.\n\n#newdrop #graphictee #streetwear #outcast",
-  "dueAt": "2026-12-25T12:00:00+04:00",
-  "dueAt_tiktok": "2026-12-27T12:00:00+04:00",
+  "dueAt": "2026-12-25T16:00:00+04:00",
+  "dueAt_tiktok": "2026-12-27T16:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": true,
@@ -124,8 +145,8 @@
   "format": "the only X you'll ever need",
   "file": "factory/out/2026-12-20-viral/v09.mp4",
   "caption": "The only sand hoodie you'll ever need.\n\n#hoodie #neutrals #streetwear #outcast",
-  "dueAt": "2026-12-25T16:00:00+04:00",
-  "dueAt_tiktok": "2026-12-27T16:00:00+04:00",
+  "dueAt": "2026-12-25T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-27T21:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": true,
@@ -136,8 +157,8 @@
   "format": "outfit over looks skit",
   "file": "factory/out/2026-12-20-viral/v12.mp4",
   "caption": "When the fit is this good nobody asks who's under the mask.\n\n#fitcheck #masked #streetwear #outcast",
-  "dueAt": "2026-12-25T21:00:00+04:00",
-  "dueAt_tiktok": "2026-12-27T21:00:00+04:00",
+  "dueAt": "2026-12-26T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-28T12:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": false,
@@ -184,7 +205,7 @@
   },
   "asset": "6b2808f3437a3cfb8ff90e27",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-28T12:00:00+04:00"
+  "dueAt_tiktok": "2026-12-28T16:00:00+04:00"
  },
  {
   "id": "b04",
@@ -199,7 +220,7 @@
   },
   "asset": "6b2808f4cbd811272168464b",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-28T16:00:00+04:00"
+  "dueAt_tiktok": "2026-12-28T21:00:00+04:00"
  },
  {
   "id": "b05",
@@ -214,7 +235,7 @@
   },
   "asset": "6b2808f680bc9dc34314b767",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-28T21:00:00+04:00"
+  "dueAt_tiktok": "2026-12-29T12:00:00+04:00"
  },
  {
   "id": "b06",
@@ -229,7 +250,7 @@
   },
   "asset": "6b2808f7be1551a467d443ea",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-29T12:00:00+04:00"
+  "dueAt_tiktok": "2026-12-29T16:00:00+04:00"
  },
  {
   "id": "b07",
@@ -244,7 +265,7 @@
   },
   "asset": "6b2808f9be1551a467d443eb",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-29T16:00:00+04:00"
+  "dueAt_tiktok": "2026-12-29T21:00:00+04:00"
  },
  {
   "id": "b08",
@@ -259,7 +280,7 @@
   },
   "asset": "6b2808fabe1551a467d443ee",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-29T21:00:00+04:00"
+  "dueAt_tiktok": "2026-12-30T12:00:00+04:00"
  },
  {
   "id": "b09",
@@ -274,7 +295,7 @@
   },
   "asset": "6b2808fc4068b6b35bd40b23",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-30T12:00:00+04:00"
+  "dueAt_tiktok": "2026-12-30T16:00:00+04:00"
  },
  {
   "id": "b10",
@@ -289,7 +310,7 @@
   },
   "asset": "6b2808fd3bc763acbf48803f",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-30T16:00:00+04:00"
+  "dueAt_tiktok": "2026-12-30T21:00:00+04:00"
  },
  {
   "id": "b11",
@@ -304,7 +325,7 @@
   },
   "asset": "6b2808ff437a3cfb8ff90e35",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-30T21:00:00+04:00"
+  "dueAt_tiktok": "2026-12-31T12:00:00+04:00"
  },
  {
   "id": "b12",
@@ -319,7 +340,7 @@
   },
   "asset": "6b2809004068b6b35bd40b29",
   "note": "Posted to Instagram 20 Dec (user: 'post 10 now'). TikTok blocked 24 h, so TikTok still to do.",
-  "dueAt_tiktok": "2026-12-31T12:00:00+04:00"
+  "dueAt_tiktok": "2026-12-31T16:00:00+04:00"
  },
  {
   "id": "b13",
@@ -327,10 +348,10 @@
   "voice": "af_heart",
   "file": "factory/out/2026-12-20-formats/b13.mp4",
   "caption": "POV: you wore pink to school. Would you?\n\n#pov #pinkhoodie #outcast",
-  "dueAt": "2026-12-26T12:00:00+04:00",
+  "dueAt": "2026-12-27T12:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "dueAt_tiktok": "2026-12-31T16:00:00+04:00"
+  "dueAt_tiktok": "2026-12-31T21:00:00+04:00"
  },
  {
   "id": "b14",
@@ -338,10 +359,10 @@
   "voice": null,
   "file": "factory/out/2026-12-20-formats/b14.mp4",
   "caption": "Black, sand or pink. Pick your colour.\n\n#hoodie #streetwear #outcast",
-  "dueAt": "2026-12-26T21:00:00+04:00",
+  "dueAt": "2026-12-27T21:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "dueAt_tiktok": "2026-12-31T21:00:00+04:00"
+  "dueAt_tiktok": "2027-01-01T12:00:00+04:00"
  },
  {
   "id": "b15",
@@ -349,10 +370,10 @@
   "voice": null,
   "file": "factory/out/2026-12-20-formats/b15.mp4",
   "caption": "Sand hoodie plus white sweats. Quiet fit, loud back.\n\n#outfitideas #streetwear #outcast",
-  "dueAt": "2026-12-27T12:00:00+04:00",
+  "dueAt": "2026-12-28T12:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "dueAt_tiktok": "2027-01-01T12:00:00+04:00"
+  "dueAt_tiktok": "2027-01-01T16:00:00+04:00"
  },
  {
   "id": "b16",
@@ -360,10 +381,10 @@
   "voice": null,
   "file": "factory/out/2026-12-20-formats/b16.mp4",
   "caption": "Look closer. The detail is on the back.\n\n#streetwear #backprint #outcast",
-  "dueAt": "2026-12-27T21:00:00+04:00",
+  "dueAt": "2026-12-28T21:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "dueAt_tiktok": "2027-01-01T16:00:00+04:00"
+  "dueAt_tiktok": "2027-01-01T21:00:00+04:00"
  },
  {
   "id": "b17",
@@ -371,10 +392,10 @@
   "voice": null,
   "file": "factory/out/2026-12-20-formats/b17.mp4",
   "caption": "Small brand starter pack. How many do you have?\n\n#starterpack #smallbrand #outcast",
-  "dueAt": "2026-12-28T12:00:00+04:00",
+  "dueAt": "2026-12-29T12:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "dueAt_tiktok": "2027-01-01T21:00:00+04:00"
+  "dueAt_tiktok": "2027-01-02T12:00:00+04:00"
  },
  {
   "id": "b18",
@@ -382,10 +403,10 @@
   "voice": "am_michael",
   "file": "factory/out/2026-12-20-formats/b18.mp4",
   "caption": "Drip meter. Rate it yourself, be harsh.\n\n#fitcheck #streetwear #outcast",
-  "dueAt": "2026-12-28T21:00:00+04:00",
+  "dueAt": "2026-12-29T21:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "dueAt_tiktok": "2027-01-02T12:00:00+04:00"
+  "dueAt_tiktok": "2027-01-02T16:00:00+04:00"
  },
  {
   "id": "b19",
@@ -393,10 +414,10 @@
   "voice": null,
   "file": "factory/out/2026-12-20-formats/b19.mp4",
   "caption": "Pink, but make it dark.\n\n#pinkhoodie #streetwear #outcast",
-  "dueAt": "2026-12-29T12:00:00+04:00",
+  "dueAt": "2026-12-30T12:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "dueAt_tiktok": "2027-01-02T16:00:00+04:00"
+  "dueAt_tiktok": "2027-01-02T21:00:00+04:00"
  },
  {
   "id": "b20",
@@ -404,9 +425,9 @@
   "voice": null,
   "file": "factory/out/2026-12-20-formats/b20.mp4",
   "caption": "The tee you wear when you don't try.\n\n#graphictee #streetwear #outcast",
-  "dueAt": "2026-12-29T21:00:00+04:00",
+  "dueAt": "2026-12-30T21:00:00+04:00",
   "status": "pending",
   "posts": {},
-  "dueAt_tiktok": "2027-01-02T21:00:00+04:00"
+  "dueAt_tiktok": "2027-01-03T12:00:00+04:00"
  }
 ]

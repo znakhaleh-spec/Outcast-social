@@ -34,3 +34,6 @@ If Buffer returns that TikTok error again: delete the failed TikTok post, push e
 4. Commit `schedule.json` and push. Log line and status update (HQ if the tools are there).
 
 **Never:** double-post, edit or delete posts it didn't make, use the 10:00 or 18:00 slots, or say a post went out unless Buffer `list_posts` shows `sent`.
+
+## AI label (20 Dec)
+If a schedule item has `aiGenerated: false` (real footage of the user, e.g. the mask skits v10-v12 and story s01), send `isAiGenerated: false` on both Instagram and TikTok. Otherwise keep `isAiGenerated: true` (code-drawn reels).
