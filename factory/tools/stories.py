@@ -86,7 +86,7 @@ def s03():
 
 def s04():
     return [
-     S(one(PF, w=640, bg="wood"), 3.0, "ONE PAIR OF\nWHITE SWEATS.", 90, .07, "One pair of white sweats. Four different fits.", punch=.12, flash=.08, push=.08),
+     S(one(PF, w=540, cy=1130, bg="wood"), 3.0, "ONE PAIR OF\nWHITE SWEATS.", 90, .07, "One pair of white sweats. Four different fits.", punch=.12, flash=.08, push=.08),
      S(outfit(TE, PB, blur=0, silhouette=True), 4.0, "ONLY ONE IS\nMY FAVOURITE.", 90, .07, "Only one of them is the one I actually wear. Guess which.", push=.06, rgb=[10, .12]),
      S(outfit(HF, PF), 5.0, "FIT 1", 130, .07, "Fit one. Black hoodie. Easy. You can't get it wrong.", impact=.05, flash=.1, punch=.16, push=.05),
      S(outfit(HP, PB, bg="tile"), 5.0, "FIT 2", 130, .07, "Fit two. Pink hoodie. Loud, but it works with white.", flash=.1, punch=.16, push=.05),
