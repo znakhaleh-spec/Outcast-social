@@ -12,6 +12,7 @@
 3. **Check before calling it done:**
    - `ffprobe` shows 1080x1920, about 30 fps, audio present, 6–15 s.
    - Pull 2 stills (`ffmpeg -ss <mid> -frames:v 1`) and LOOK at them: garment on screen, text readable and not clipped, subtitles not over the logo.
+   - A voiced logo shot on `paper` washes the subtitle out: use `tile` or `wood` for the last shot.
    - Fix the spec and re-render if anything is wrong. If it still fails, set `status:'error'` with the exact error. Never mark a video made when the file doesn't exist.
 4. Commit the mp4s and the spec to branch `claude/robot-factory` and push (Buffer needs a public url: `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/robot-factory/factory/out/DATE/<id>.mp4`).
 5. HQ: `upload_asset` (slug in HQ.md) with the mp4, and put the returned `/_blob/` url in `queue/<id>.video`. Set stage `rendered`, add a log line and a status update.

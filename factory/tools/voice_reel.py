@@ -36,6 +36,7 @@ def main():
         voice = args[i + 1]
         del args[i:i + 2]
     spec_path, rid, out = args
+    os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     spec = json.load(open(spec_path))[rid]
 
     from kokoro_onnx import Kokoro
