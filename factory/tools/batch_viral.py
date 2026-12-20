@@ -14,10 +14,13 @@ V = {  # id: (format, caption, real footage?)
  "v05": ("drop hype", "Every colour back in stock. Link in bio.\n\n#restock #hoodie " + TAGS, False),
  "v06": ("the only X you'll ever need", "The only white tee you'll ever need.\n\n#whitetee #graphictee " + TAGS, False),
  "v11": ("outfit over looks skit", "No face. Still the best dressed one here.\n\n#fitcheck #whitehoodie " + TAGS, True),
+ "s02": ("retention story (hook > loops > payoff)", "Why would a brand make its logo this small? Watch till the back.\n\n#streetwear #hoodie #minimal #outcast", False),
  "v07": ("plain vs ours reveal", "What other brands make vs what we make.\n\n#graphictee #smallbrand " + TAGS, False),
  "v08": ("drop hype", "The tee everyone asked about. Live on Etsy, link in bio.\n\n#newdrop #graphictee " + TAGS, False),
  "v09": ("the only X you'll ever need", "The only sand hoodie you'll ever need.\n\n#hoodie #neutrals " + TAGS, False),
+ "s03": ("retention story (hook > loops > payoff)", "Pick one. Comment your number.\n\n#streetwear #hoodie #whatsyourpick #outcast", False),
  "v12": ("outfit over looks skit", "When the fit is this good nobody asks who's under the mask.\n\n#fitcheck #masked " + TAGS, True),
+ "s04": ("retention story (hook > loops > payoff)", "One pair of white sweats, four fits. Which one are you?\n\n#outfitideas #whitesweats #streetwear #outcast", False),
 }
 import datetime as dt
 def slots(day0, n, per_day, hours):
@@ -36,7 +39,7 @@ new = [{"id": k, "format": f, "file": f"factory/out/2026-12-21-story/{k}.mp4" if
 for x in new:   # keep what is already in Buffer
     o = prev.get(x["id"], {})
     if o.get("posts"): x.update(posts=o["posts"], status=o["status"], asset=o.get("asset"), dueAt=o["dueAt"])
-old_ig = slots(27, 8, 2, [12, 21]); later_tt = tt[len(V):]; j = 0
+old_ig = slots(28, 8, 2, [12, 21]); later_tt = tt[len(V):]; j = 0
 for x in plan:
     if x["id"] in [f"b{n}" for n in range(13, 21)]: x["dueAt"] = old_ig[int(x["id"][1:]) - 13]
     if x["id"] >= "b03" and "tiktok" not in x.get("posts", {}): x["dueAt_tiktok"] = later_tt[j]; j += 1
