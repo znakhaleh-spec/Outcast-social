@@ -1,6 +1,6 @@
 # OUTCAST AI Robot Factory
 
-Six robots that research, write, make, prepare and measure OUTCAST reels every day, plus a 3D HQ where you watch them and approve what goes out.
+Six robots that research, write, make, prepare and measure OUTCAST reels every day, plus a 3D HQ where you watch them. **Auto-approve is on** (since 20 Dec 2026): finished reels are scheduled without asking.
 
 **HQ (open this):** https://claude.ai/artifact/DrN99yiX6u8bjUyCNRqz1x
 
@@ -8,7 +8,7 @@ Six robots that research, write, make, prepare and measure OUTCAST reels every d
 - **Content cycle**, a daily Claude Code routine on Sonnet: Analytics → Researcher → Creative → Producer → Social → Optimiser. The instructions are in `cycle.md`, plus one file per robot in `robots/`.
 - **Analytics pulse**, a second cheap daily routine on Haiku, so the numbers stay fresh.
 - **HQ buttons:** Start campaign turns both routines on and runs a cycle now. Stop turns them off. Pause skips one robot. Run now runs one robot. Approve schedules a reel in Buffer.
-- **What HQ shows from cloud runs:** Buffer drafts waiting for approval, the Buffer calendar, and each schedule's on/off and last-run result. Scheduled cloud runs can't write to the HQ database (tested), so their robot reports go in the run's notification and in `factory/reports/`. When you run a robot from a Claude chat, it updates the 3D robots, the gallery and the reports live (`HQ.md`).
+- **What HQ shows from cloud runs:** the Buffer calendar (every scheduled post), and each schedule's on/off and last-run result. Scheduled cloud runs can't write to the HQ database (tested), so their robot reports go in the run's notification and in `factory/reports/`. When you run a robot from a Claude chat, it updates the 3D robots, the gallery and the reports live (`HQ.md`).
 
 ## The six robots
 | Robot | What it really does | Skills and tools |
@@ -16,7 +16,7 @@ Six robots that research, write, make, prepare and measure OUTCAST reels every d
 | Viral Researcher | Searches the web for what's working in streetwear video, caches it for 3 days, writes the daily report | ig-viral, WebSearch, competitor-research |
 | Creative Director | Writes 2 reel plans a day: hook, scenes, voiceover, caption, CTA, hashtags | ig-reel, ad-creative, short-form-video, ig-caption, ig-human |
 | Video Producer | Renders the 9:16 MP4 with a free AI voice, subtitles and an original beat, then checks it by eye | reel-kit, voice_reel.py (Kokoro), ffmpeg, outcast-motion-graphics |
-| Social Media Manager | Uploads to Buffer as **drafts** and puts them in your approval queue | Buffer, publish-reels, content-calendar, Metricool |
+| Social Media Manager | Schedules every reel in Buffer automatically from `schedule.json`, 4 a day, never more than Buffer's free limit of 10 per channel | Buffer, publish-reels, content-calendar, Metricool |
 | Analytics Manager | Reads views, shares, saves and watch time, ranks the formats, feeds the insights back | Buffer metrics, Metricool, ig-audit, etsy-seo |
 | Token Optimiser | Picks the cheapest model per job, enforces caching and short output, records real usage per run | get_session, ponytail rules |
 

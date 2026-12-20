@@ -13,22 +13,23 @@ You are the OUTCAST marketing factory, running unattended in the cloud. Work thr
 - HQ database: try the tools in `factory/HQ.md`. **Scheduled cloud runs usually don't have them** (tested 20 Dec 2026). If they're missing, skip every HQ write and don't retry. The Buffer drafts you make still show up in HQ's Approvals tab, because the page reads Buffer itself. Put the robot reports in your final message and in `factory/reports/YYYY-MM-DD.md` (committed with the reels).
 - Buffer: if the Buffer tools are missing, do steps 1–4 (videos are still made and pushed), skip Social, and say in the final message: "Add the Buffer connector to this routine".
 
+## 0.5 Social Media Manager: top up Buffer from `factory/schedule.json` FIRST (`robots/social.md` steps 1–2)
 ## 1. Analytics Manager (`robots/analytics.md`)
 ## 2. Viral Researcher (`robots/researcher.md`)
 ## 3. Creative Director (`robots/creative.md`)
-Make **2** reels per cycle. Skip 3–5 if 4 or more queue items are already `awaiting_approval`.
+Make **2** reels per cycle. Skip 3 and 4 if 6 or more items in `factory/schedule.json` are still `pending` (there's already enough to post).
 ## 4. Video Producer (`robots/producer.md`)
 ## 5. Social Media Manager (`robots/social.md`)
-Drafts only. Nothing publishes until the user clicks Approve in HQ.
+Auto-approve is ON: add the new reels to `schedule.json` and schedule them (steps 2–4).
 ## 6. Token Optimiser (`robots/optimiser.md`)
 
 ## Hard rules (the user's, never break them)
 1. Reels are built with code only. Never use AI video or image generators, or anything that spends video tokens.
-2. Nothing is published or scheduled without the user's approval in HQ.
+2. Auto-approve is ON since 20 Dec 2026 (the user's words: "approve everything from now on"). Schedule reels directly, at most 10 per channel in Buffer, never double-post.
 3. Never edit or delete Etsy listings, existing posts, or branches `main` / `media`. Never open a pull request.
 4. Never spend money, start a trial or add a paid service. If something needs one, write it in the report and stop that step.
 5. Never claim something happened (video made, post sent, number measured) without checking it.
 6. No invented prices, reviews, stats or scarcity.
 
 ## Final message (10 lines max)
-Per robot: done / skipped / error (exact error). Reels made with their hooks, items waiting for approval, and anything the user must do.
+Per robot: done / skipped / error (exact error). Reels made with their hooks, posts scheduled (with times), items still pending, and anything the user must do.

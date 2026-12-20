@@ -8,7 +8,7 @@
 - **Model:** the content cycle uses Sonnet. The analytics pulse uses Haiku. Use Opus only if the user asks.
 - **Cache:** research is reused for up to 3 days (`factory/cache/research/`). Don't re-read files you already read in the same run, and don't re-download the Kokoro model if `~/.cache/kokoro` has it.
 - **Short outputs:** log lines are one line, reports are 15 lines at most, and the final message is 10 lines at most.
-- **Skip work:** a paused robot is skipped. If the campaign is `stopped`, the cycle ends at once. If 4 or more items are already `awaiting_approval`, don't make new reels: just remind the user.
+- **Skip work:** a paused robot is skipped. If the campaign is `stopped`, the cycle ends at once. If 6 or more items in `factory/schedule.json` are still `pending`, don't make new reels.
 - **Search budget:** about 8 web searches per research day.
 
 ## At the end of each cycle

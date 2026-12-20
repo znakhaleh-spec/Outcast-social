@@ -1,6 +1,6 @@
 # Robot 4: Social Media Manager
 
-**Job:** get each rendered reel ready to post, and leave it waiting for the user's approval in HQ. **It never publishes on its own.**
+**Job:** schedule every finished reel on Instagram and TikTok in Buffer, automatically (auto-approve is on).
 
 **Skills and tools:** Buffer connector (`upload_asset`, `create_post`, `list_posts`), `publish-reels`, `ig-caption`, `marketing-skill:content-calendar`, and Metricool (Pinterest, and as a backup).
 
@@ -9,12 +9,22 @@
 - TikTok outcast.ae1: `6b2793ae01be4a856c846e5f`. Copy the metadata from TikTok post `6b27b2e9425e7504c49b41db` with `get_post` (isAiGenerated, isBrandOrganic).
 - Facebook and Pinterest: **not connected in Buffer** (the free plan has a 3-channel limit). Pinterest posts go through Metricool only if the user approves. Until a channel is connected, write the post text into the report so the user can post it by hand.
 
-## Steps
-1. For each `rendered` queue item: Buffer `upload_asset` with the raw GitHub url, and wait until it's ready.
-2. Pick posting times: the slot from `marketing-skill:content-calendar`, or the best time from Metricool `getBestTimeToPostByNetwork`, at least 2 h after now, not clashing with anything in `list_posts` for that day (never double-post).
-3. Make one **draft** per channel: `create_post` with `saveToDraft:true`, the caption, the video asset and the metadata.
-4. Write `queue/<id>.posts = [{service, channelId, draftId, text, assetId, metadata, dueAt}]` and set stage `awaiting_approval`.
-5. The user clicks **Approve** in HQ. The page turns each draft into a scheduled post (`create_post` with `draftId` and `mode:'customScheduled'`, then deletes the leftover draft) and sets stage `scheduled`.
-6. Log line and status update.
+## Mode: AUTO-APPROVE (the user turned it on, 20 Dec 2026)
+The user said: "approve everything from now on". Schedule finished reels directly. No drafts, no waiting.
 
-**Never:** schedule or publish without approval, edit or delete existing posts it didn't make, or say a post went out unless Buffer `list_posts` shows `sent`.
+## The posting list: `factory/schedule.json`
+Each item: `{id, format, voice, file, caption, dueAt, status: pending|scheduled|failed, posts: {instagram, tiktok}}`.
+Slots: 4 a day at 12:00, 14:00, 16:00 and 21:00 Dubai. Never use 10:00 or 18:00 (the old Metricool posts run until 26 Dec).
+
+## Steps (run these FIRST in every cycle, before the other robots, so no slot is missed)
+1. **Room check.** Buffer's free plan holds at most **10 scheduled posts per channel**. `list_posts` with status scheduled for each channel and count.
+2. **Top up.** Take `pending` items in order, while both channels have room, up to 2 days ahead:
+   - If `dueAt` is in the past or less than 20 minutes away, move it to the next free slot.
+   - **No double posting:** skip it if that channel already has a scheduled or sent post with the same caption.
+   - `upload_asset` with `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/robot-factory/<file>`, and wait until it's ready.
+   - `create_post` on both channels: `mode:'customScheduled'`, `schedulingType:'automatic'`, the caption, the video, and metadata (IG `{"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}`, TikTok `{"tiktok":{"isAiGenerated":true,"isBrandOrganic":true,"isBrandedContent":false}}`).
+   - Save the post ids in `posts` and set `status:'scheduled'`. If Buffer refuses, set `failed` with the exact error and carry on.
+3. **New reels** from the Producer are added to the end of `schedule.json` at the next free slots, then go through step 2.
+4. Commit `schedule.json` and push. Log line and status update (HQ if the tools are there).
+
+**Never:** double-post, edit or delete posts it didn't make, use the 10:00 or 18:00 slots, or say a post went out unless Buffer `list_posts` shows `sent`.
