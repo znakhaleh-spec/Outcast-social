@@ -17,3 +17,11 @@
 4. HQ: create `queue/<YYYYMMDD>-<n>` with stage `scripted`, the hook, the format and the caption. Then one report with the plans, a log line and a status update.
 
 **Rules:** no prices unless checked on the live Etsy listing the same day, no fake reviews, numbers or "limited stock", no "POV" or "stop scrolling" slop, and nothing claimed about the product that isn't in `outcast-growth-manager`.
+
+## Format variety (user rule, 20 Dec 2026: "dont make them the same format find different ones")
+- Every reel in a batch is a DIFFERENT format. Never repeat a format that went out in the last 18 reels (check factory/schedule.json `format`).
+- The format library is `factory/tools/formats.py` (18 formats: this or that, turntable flip, tier list, kinetic type, countdown drop,
+  group chat, keep or nope swipe, magazine cover, polaroid drop, glitch cuts, POV typewriter, colour flood, fit equation,
+  zoom through, starter pack checklist, drip meter, tile mosaic, marquee bands), plus reel-kit's flat lay / cuts / dark / combos / voiced.
+- When every format has been used, ask Researcher for a trend and add a NEW format function to formats.py (code only, real garment cutouts).
+- Lean harder into whichever format Analytics says is winning, but still never two of the same format in a row.

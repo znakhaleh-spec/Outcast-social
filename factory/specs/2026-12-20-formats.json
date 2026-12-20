@@ -1,0 +1,363 @@
+{
+ "b03": {
+  "fmt": "thisorthat",
+  "d": 9,
+  "bass": 57,
+  "pair": [
+   "hoodie_black_back",
+   "hoodie_pink_back"
+  ],
+  "title": "this or that?",
+  "ca": "cream",
+  "cb": "pink",
+  "split": 46
+ },
+ "b04": {
+  "fmt": "flip",
+  "d": 9,
+  "bass": 45,
+  "pair": [
+   "hoodie_black_front",
+   "hoodie_black_back"
+  ],
+  "labels": [
+   "front",
+   "back"
+  ],
+  "title": "plain up front...",
+  "vo": [
+   [
+    0.6,
+    "Plain up front."
+   ],
+   [
+    3.0,
+    "Then it turns around."
+   ]
+  ],
+  "voice": "am_michael"
+ },
+ "b05": {
+  "fmt": "tierlist",
+  "d": 9,
+  "bass": 52,
+  "title": "ranking my own pieces",
+  "items": [
+   [
+    "hoodie_black_back",
+    0,
+    0
+   ],
+   [
+    "stay-different-back",
+    0,
+    1
+   ],
+   [
+    "hoodie_pink_back",
+    1,
+    0
+   ],
+   [
+    "tee_em_black_back",
+    1,
+    1
+   ],
+   [
+    "hoodie_sand_back",
+    2,
+    0
+   ],
+   [
+    "pants_front",
+    3,
+    0
+   ]
+  ]
+ },
+ "b06": {
+  "fmt": "kinetic",
+  "d": 8,
+  "bass": 42,
+  "garments": [
+   "hoodie_black_back",
+   "tee_em_black_back",
+   "hoodie_pink_back"
+  ],
+  "words": [
+   "NO",
+   "LOGO",
+   "ON",
+   "THE",
+   "FRONT",
+   "ALL",
+   "ON",
+   "THE",
+   "BACK",
+   "OUTCAST"
+  ]
+ },
+ "b07": {
+  "fmt": "countdown",
+  "d": 8,
+  "bass": 50,
+  "garment": "hoodie_pink_back",
+  "title": "pink hoodie in",
+  "reveal": "pink hoodie season",
+  "bg": "tile"
+ },
+ "b08": {
+  "fmt": "chat",
+  "d": 9,
+  "bass": 48,
+  "garment": "hoodie_black_back",
+  "who": "the group chat",
+  "msgs": [
+   [
+    0,
+    "where'd you get that hoodie"
+   ],
+   [
+    1,
+    "outcast"
+   ],
+   [
+    0,
+    "never heard of them"
+   ],
+   [
+    1,
+    "exactly"
+   ]
+  ]
+ },
+ "b09": {
+  "fmt": "swipe",
+  "d": 9,
+  "bass": 60,
+  "title": "keep or nope?",
+  "cards": [
+   [
+    "pants_back",
+    false
+   ],
+   [
+    "tee_em_black_back",
+    true
+   ],
+   [
+    "hoodie_sand_back",
+    false
+   ],
+   [
+    "hoodie_black_back",
+    true
+   ]
+  ]
+ },
+ "b10": {
+  "fmt": "magazine",
+  "d": 8,
+  "bass": 44,
+  "garment": "stay-different-back",
+  "bgc": "sand",
+  "cover": "stay different",
+  "lines": [
+   "the plain\nwhite tee",
+   "that isn't",
+   "the back\nsays it all"
+  ]
+ },
+ "b11": {
+  "fmt": "polaroid",
+  "d": 8,
+  "bass": 49,
+  "title": "late night drive fit",
+  "shots": [
+   [
+    "hoodie_black_back",
+    "the hoodie"
+   ],
+   [
+    "tee_em_black_back",
+    "the tee"
+   ],
+   [
+    "pants_front",
+    "the sweats"
+   ],
+   [
+    "stay-different-back",
+    "the backup"
+   ]
+  ]
+ },
+ "b12": {
+  "fmt": "glitch",
+  "d": 8,
+  "bass": 41,
+  "garments": [
+   "hoodie_black_back",
+   "tee_em_black_back",
+   "hoodie_sand_back",
+   "hoodie_black_back",
+   "stay-different-back",
+   "hoodie_pink_back",
+   "hoodie_black_back",
+   "tee_em_black_back"
+  ],
+  "words": [
+   "not",
+   "for",
+   "everyone",
+   "stay",
+   "different",
+   "or",
+   "don't",
+   "outcast"
+  ]
+ },
+ "b13": {
+  "fmt": "typewriter",
+  "d": 9,
+  "bass": 55,
+  "bgc": "white",
+  "garment": "hoodie_pink_back",
+  "reveal_at": 4.5,
+  "text": "pov: you wore\npink to school\nand everyone\nasked where\nit's from",
+  "punch": "be honest. would you?",
+  "vo": [
+   [
+    4.6,
+    "Be honest. Would you?"
+   ]
+  ],
+  "voice": "af_heart"
+ },
+ "b14": {
+  "fmt": "colorflood",
+  "d": 8,
+  "bass": 46,
+  "title": "pick your colour",
+  "steps": [
+   [
+    "hoodie_black_back",
+    "black"
+   ],
+   [
+    "hoodie_sand_back",
+    "sand"
+   ],
+   [
+    "hoodie_pink_back",
+    "pink"
+   ],
+   [
+    "stay-different-back",
+    "cream"
+   ]
+  ]
+ },
+ "b15": {
+  "fmt": "equation",
+  "d": 8,
+  "bass": 58,
+  "a": "hoodie_sand_back",
+  "b": "pants_front",
+  "title": "the quiet fit",
+  "result": "= loud back, quiet fit"
+ },
+ "b16": {
+  "fmt": "zoomthrough",
+  "d": 8,
+  "bass": 51,
+  "garments": [
+   "hoodie_black_back",
+   "stay-different-back",
+   "hoodie_sand_back"
+  ],
+  "words": [
+   "look closer",
+   "closer",
+   "outcast"
+  ]
+ },
+ "b17": {
+  "fmt": "checklist",
+  "d": 9,
+  "bass": 54,
+  "title": "small brand starter pack",
+  "items": [
+   [
+    "hoodie_black_back",
+    "a hoodie nobody has"
+   ],
+   [
+    "stay-different-back",
+    "a tee with a message"
+   ],
+   [
+    "pants_front",
+    "clean white sweats"
+   ],
+   [
+    "tee_em_black_back",
+    "one dark tee"
+   ]
+  ]
+ },
+ "b18": {
+  "fmt": "meter",
+  "d": 9,
+  "bass": 47,
+  "title": "drip meter",
+  "items": [
+   [
+    "tee_em_black_back",
+    72,
+    "clean"
+   ],
+   [
+    "hoodie_sand_back",
+    88,
+    "dangerous"
+   ],
+   [
+    "hoodie_black_back",
+    100,
+    "off the charts"
+   ]
+  ],
+  "vo": [
+   [
+    0.3,
+    "Drip meter."
+   ],
+   [
+    4.2,
+    "Dangerous."
+   ],
+   [
+    6.2,
+    "Off the charts."
+   ]
+  ],
+  "voice": "am_michael"
+ },
+ "b19": {
+  "fmt": "mosaic",
+  "d": 8,
+  "bass": 43,
+  "garment": "hoodie_pink_back",
+  "title": "pink, but dark",
+  "bg": "tile"
+ },
+ "b20": {
+  "fmt": "marquee",
+  "d": 8,
+  "bass": 50,
+  "garment": "tee_em_black_back",
+  "bgc": "black",
+  "title": "the no-effort tee"
+ }
+}

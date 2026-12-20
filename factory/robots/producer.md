@@ -18,3 +18,7 @@
 5. HQ: `upload_asset` (slug in HQ.md) with the mp4, and put the returned `/_blob/` url in `queue/<id>.video`. Set stage `rendered`, add a log line and a status update.
 
 **Voice cloning:** the default is Kokoro's stock voices (free, Apache-2.0). Cloning the user's own voice needs their recorded sample and consent, and a free cloning model (e.g. a local open-source TTS that supports reference audio). Don't clone anyone else's voice.
+
+## New formats
+Render format specs with `python3 factory/tools/formats.py SPEC.json ID OUT.mp4` (still: add `OUT.png SECONDS`).
+Check a contact sheet of stills before rendering; ~25 s of CPU per second of video, so run 4 in parallel.
