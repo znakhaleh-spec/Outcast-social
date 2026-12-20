@@ -8,7 +8,7 @@ Six robots that research, write, make, prepare and measure OUTCAST reels every d
 - **Content cycle**, a daily Claude Code routine on Sonnet: Analytics → Researcher → Creative → Producer → Social → Optimiser. The instructions are in `cycle.md`, plus one file per robot in `robots/`.
 - **Analytics pulse**, a second cheap daily routine on Haiku, so the numbers stay fresh.
 - **HQ buttons:** Start campaign turns both routines on and runs a cycle now. Stop turns them off. Pause skips one robot. Run now runs one robot. Approve schedules a reel in Buffer.
-- **Robots report into HQ** through the HQ database (`HQ.md`). Everything else lives in this repo: specs, videos, research cache.
+- **What HQ shows from cloud runs:** Buffer drafts waiting for approval, the Buffer calendar, and each schedule's on/off and last-run result. Scheduled cloud runs can't write to the HQ database (tested), so their robot reports go in the run's notification and in `factory/reports/`. When you run a robot from a Claude chat, it updates the 3D robots, the gallery and the reports live (`HQ.md`).
 
 ## The six robots
 | Robot | What it really does | Skills and tools |
