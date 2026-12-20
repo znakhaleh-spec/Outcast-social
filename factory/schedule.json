@@ -6,8 +6,11 @@
   "file": "factory/out/2026-12-20-batch/b01.mp4",
   "caption": "Made for the ones who skip the trend. Link in bio.\n\n#streetwear #smallbrand #outcast",
   "dueAt": "2026-12-20T23:00:00+04:00",
-  "status": "pending",
-  "posts": {}
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b2803fe1ade8fa540aa5e5a",
+   "tiktok": "6b28044b0a2e7b2b427f567d"
+  }
  },
  {
   "id": "b02",
@@ -16,8 +19,11 @@
   "file": "factory/out/2026-12-20-batch/b02.mp4",
   "caption": "Be honest. Which one would you steal?\n\n#streetwear #hoodie #outcast",
   "dueAt": "2026-12-21T16:00:00+04:00",
-  "status": "pending",
-  "posts": {}
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b28044e0a2e7b2b427f5684",
+   "tiktok": "6b280450544619e160208771"
+  }
  },
  {
   "id": "b03",
