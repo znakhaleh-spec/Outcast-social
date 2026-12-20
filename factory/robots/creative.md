@@ -25,3 +25,22 @@
   zoom through, starter pack checklist, drip meter, tile mosaic, marquee bands), plus reel-kit's flat lay / cuts / dark / combos / voiced.
 - When every format has been used, ask Researcher for a trend and add a NEW format function to formats.py (code only, real garment cutouts).
 - Lean harder into whichever format Analytics says is winning, but still never two of the same format in a row.
+
+## Retention structure for 30-40 s story reels (user's brief, 20 Dec)
+
+Cycle through the whole video: HOOK, OPEN LOOP, ESCALATION, MICRO-PAYOFF, NEW LOOP, ESCALATION, BIG PAYOFF, BRAND REVEAL.
+
+| time | beat | job |
+|---|---|---|
+| 0-3 s | hook | unusual visual + intriguing line |
+| 3-7 s | open loop | a question the viewer wants answered |
+| 7-12 s | escalation | twist or complication |
+| 12-17 s | micro-payoff | answer one thing, keep another open |
+| 17-23 s | new loop | a development that changes direction |
+| 23-30 s | escalation | build toward the main reveal |
+| 30-36 s | big payoff | deliver exactly what the hook promised |
+| 36-40 s | OUTCAST | the clothing, "Stay Different.", one CTA |
+
+Rules: no dead scenes, something new every 2-3 s, never reveal the payoff early, no fake promises or misleading hooks, no generic motivational lines, story first and product second.
+Write every scene with: timestamp, what we see, camera move, edit/transition, sound, voiceover, and the reason to keep watching.
+Products we have real photos of: hoodies (black, pink, sand), tees (Stay Different, black graphic), white sweats. Baggy shorts and the cap need photos from the user before they can appear.

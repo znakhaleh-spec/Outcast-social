@@ -64,7 +64,7 @@ def text_img(txt, size, fill="white", font="black", stroke=0, sfill="black", spa
     key = (txt, size, str(fill), font, stroke, str(sfill), align)
     if key not in _txt:
         fnt = ImageFont.truetype(FONT[font], size); d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-        b = d.multiline_textbbox((0, 0), txt, font=fnt, spacing=spacing, stroke_width=stroke, align=align)
+        b = [int(math.floor(v)) for v in d.multiline_textbbox((0, 0), txt, font=fnt, spacing=spacing, stroke_width=stroke, align=align)]
         im = Image.new("RGBA", (b[2] - b[0] + 8, b[3] - b[1] + 8)); dr = ImageDraw.Draw(im)
         rgb = lambda c: tuple(int(v) for v in col(c)[::-1])
         dr.multiline_text((4 - b[0], 4 - b[1]), txt, font=fnt, fill=rgb(fill), spacing=spacing, align=align,
@@ -407,6 +407,87 @@ def render(P, out):
         for i in range(round(total * FPS)): p.stdin.write(frame(P, i / FPS).tobytes())
         p.stdin.close(); assert p.wait() == 0, "ffmpeg failed"
     print("ok", out, total, "s", os.path.getsize(out), "bytes")
+
+
+
+# ---------- formats from the 20 Dec viral research (factory/cache/research/2026-12-20-viral-swipe.md) ----------
+def _plain(n, tint):
+    """A generic, unbranded garment: the cutout's shape, flat colour, soft shading. Prints and logos are blurred away."""
+    tint = tuple(tint); key = f"plain_{n}_{tint}"
+    if key not in GS:
+        gc, a, sh, gw = GS[n]
+        lum = cv2.GaussianBlur(gc.mean(2) / np.maximum(a, 1e-3), (0, 0), 25)
+        lum = (lum - lum.min()) / (lum.max() - lum.min() + 1e-6)
+        shade = (.72 + .38 * lum)[..., None]
+        GS[key] = ((col(tint) * shade).astype(np.float32) * a[..., None], a, sh, gw)
+    return key
+
+def versus(t, P):
+    """'Imagine wearing a plain hoodie over this': a plain hoodie covers ours, then is pulled off to reveal the print."""
+    f = floor(P.get("bg", "tile")) * .9; g = P["garment"]; plain = _plain(P.get("plain_of", "hoodie_black_front"), P.get("plain_col", (150, 150, 150)))
+    T = P.get("pull", 2.6)
+    if P.get("mode") == "split" and t < T + .6:
+        box(f, W / 2 - 3, 0, W / 2 + 3, H, "white")
+        garment(f, plain, 285, 900, 500, -3); garment(f, g, 795, 900, 500, 3)
+        say(f, P.get("left", "other brands"), 285, 1300, 64, op=clamp(t * 4)); say(f, P.get("right", "outcast"), 795, 1300, 64, op=clamp((t - .6) * 4))
+        say(f, P["title"], W / 2, 330, 76, op=clamp(t * 3))
+        if t > T:   # the right side takes over the screen
+            e = ease((t - T) / .6); f2 = floor(P.get("bg", "tile")) * .9; garment(f2, g, 795 - 255 * e, 900, 500 + 400 * e, 3 * (1 - e))
+            f = f * (1 - e) + f2 * e
+        return f
+    garment(f, g, W / 2, 920, 900, 0, shadow=.5)
+    if t < T + .5:
+        e = ease((t - T) / .45); garment(f, plain, W / 2, 900 - 1500 * e, 960, -12 * e, shadow=.4)
+    if t < T: say(f, P["title"], W / 2, 330, 78, op=clamp(t * 3))
+    else:
+        f += 255 * max(0, 1 - (t - T) / .18)
+        say(f, P["reveal"], W / 2, 1640, 96, scale=pop((t - T - .2) / .35))
+    return f
+
+FORMATS["versus"] = versus
+
+def drophype(t, P):
+    """Drop / restock hype: hard cuts every `cut` seconds, punch zoom and shake on each cut, white flash, pinned headline."""
+    seq = P["garments"]; cut = P.get("cut", .5); i, u = seg(t, cut); n = seq[i % len(seq)]
+    f = solid(P.get("bgc", "black")) if i % 2 else floor(P.get("bg", "tile")) * .55
+    z = 1 + .35 * max(0, 1 - u / .18); rng = np.random.default_rng(i)
+    sh = 18 * max(0, 1 - u / .2); dx, dy = rng.uniform(-sh, sh), rng.uniform(-sh, sh)
+    garment(f, n, W / 2 + dx, 1000 + dy, 860 * z, rng.uniform(-6, 6), shadow=.5)
+    f += 255 * max(0, 1 - u / .08) * .8
+    box(f, 0, 150, W, 400, "black", .55)
+    say(f, P["headline"], W / 2 + dx * .3, 275, 92, scale=1 + .08 * max(0, 1 - u / .15))
+    st = P.get("stamp", "OUT NOW"); k = clamp((t - P.get("stamp_at", 1.0)) / .25)
+    if k > 0:
+        im = text_img(st, 120, "black", "black", 0); pad = np.zeros((im.shape[0] + 50, im.shape[1] + 80, 4), np.float32)
+        pad[..., :3] = col(P.get("stampc", "yellow")); pad[..., 3] = 255
+        y0, x0 = 25, 40; a = im[..., 3:] / 255; pad[y0:y0 + im.shape[0], x0:x0 + im.shape[1], :3] = pad[y0:y0 + im.shape[0], x0:x0 + im.shape[1], :3] * (1 - a) + im[..., :3] * a
+        put(f, pad, W / 2, 1640, 1, (2.2 - 1.2 * pop(k)) if k < 1 else 1, -6)
+    return f
+
+def onlyone(t, P):
+    """'The only X you'll ever need': calm hero shot. Slow push, a close look at the print, then front and back."""
+    f = floor(P.get("bg", "wood")) * .8
+    if "spot" not in _floors:
+        spot = np.zeros((H, W), np.float32); cv2.circle(spot, (W // 2, 920), 600, 1, -1)
+        _floors["spot"] = (.45 + .55 * cv2.GaussianBlur(spot, (0, 0), 140))[..., None]
+    f *= _floors["spot"]
+    back, front = P["back"], P.get("front"); a, b = P.get("beats", [3.0, 5.6])
+    if t < a:                      # slow push on the back
+        garment(f, back, W / 2, 960, 760 + 60 * t / a, 0, shadow=.5)
+    elif t < b:                    # the close look: drift across the print
+        u = (t - a) / (b - a); garment(f, back, W / 2 + 110 - 220 * u, 1080 + P.get("macro_dy", 0), P.get("macro_w", 1500), 0, shadow=0)
+        f += 255 * max(0, 1 - (t - a) / .12) * .5
+    else:                          # slow turn to the front and back again
+        ph = math.pi * (t - b) / 2.2; sx = math.cos(ph); side = int(((ph + math.pi / 2) // math.pi)) % 2
+        garment(f, (front or back) if side else back, W / 2, 960, 800, 0, sx=sx, shadow=.5)
+    say(f, P["title"], W / 2, 260, 76, op=clamp(t * 1.5))
+    for k, (at, line) in enumerate(P.get("notes", [])):
+        op = clamp((t - at) * 2) * clamp((at + 2.2 - t) * 2)
+        say(f, line, W / 2, 1680, 84, op=op, font="bold")
+    return f
+
+FORMATS.update(drophype=drophype, onlyone=onlyone)
+
 
 if __name__ == "__main__":
     P = json.load(open(sys.argv[1]))[sys.argv[2]]; out = sys.argv[3]

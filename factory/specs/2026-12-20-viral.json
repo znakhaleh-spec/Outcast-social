@@ -1,0 +1,181 @@
+{
+ "v02": {
+  "fmt": "drophype",
+  "d": 8,
+  "bass": 60,
+  "garments": [
+   "hoodie_black_back",
+   "hoodie_pink_back",
+   "hoodie_sand_back",
+   "stay-different-back",
+   "tee_em_black_back",
+   "hoodie_black_back",
+   "hoodie_pink_back",
+   "hoodie_sand_back",
+   "pants_front",
+   "stay-different-back",
+   "hoodie_black_back",
+   "hoodie_pink_back"
+  ],
+  "headline": "hardest hoodies\nout now",
+  "stamp": "OUT NOW",
+  "stamp_at": 1.0
+ },
+ "v05": {
+  "fmt": "drophype",
+  "d": 8,
+  "bass": 56,
+  "cut": 0.45,
+  "garments": [
+   "hoodie_sand_back",
+   "hoodie_black_back",
+   "hoodie_pink_back",
+   "hoodie_sand_back",
+   "hoodie_black_back",
+   "hoodie_pink_back",
+   "hoodie_sand_back",
+   "hoodie_black_back",
+   "hoodie_pink_back",
+   "hoodie_sand_back",
+   "hoodie_black_back",
+   "hoodie_pink_back",
+   "hoodie_sand_back",
+   "hoodie_black_back"
+  ],
+  "headline": "every colour\nback in stock",
+  "stamp": "RESTOCK",
+  "stampc": "pink",
+  "stamp_at": 0.8,
+  "bg": "wood"
+ },
+ "v08": {
+  "fmt": "drophype",
+  "d": 8,
+  "bass": 63,
+  "cut": 0.4,
+  "garments": [
+   "stay-different-back",
+   "tee_em_black_back",
+   "stay-different-back",
+   "tee_em_black_back",
+   "hoodie_black_back",
+   "stay-different-back",
+   "tee_em_black_back",
+   "stay-different-back",
+   "pants_front",
+   "stay-different-back",
+   "tee_em_black_back",
+   "stay-different-back",
+   "hoodie_black_back",
+   "stay-different-back",
+   "tee_em_black_back"
+  ],
+  "headline": "the tee everyone\nasked about",
+  "stamp": "LIVE ON ETSY",
+  "stampc": "white",
+  "stamp_at": 1.2
+ },
+ "v03": {
+  "fmt": "onlyone",
+  "d": 10,
+  "bass": 44,
+  "calm": true,
+  "back": "hoodie_black_back",
+  "front": "hoodie_black_front",
+  "title": "the only black hoodie\nyou'll ever need",
+  "notes": [
+   [
+    3.2,
+    "oversized fit"
+   ],
+   [
+    5.8,
+    "plain front, loud back"
+   ]
+  ]
+ },
+ "v06": {
+  "fmt": "onlyone",
+  "d": 10,
+  "bass": 42,
+  "calm": true,
+  "back": "stay-different-back",
+  "front": "stay-different-front",
+  "title": "the only white tee\nyou'll ever need",
+  "notes": [
+   [
+    3.2,
+    "the back says it"
+   ],
+   [
+    5.8,
+    "goes with everything"
+   ]
+  ],
+  "bg": "tile",
+  "macro_dy": 150
+ },
+ "v09": {
+  "fmt": "onlyone",
+  "d": 10,
+  "bass": 46,
+  "calm": true,
+  "back": "hoodie_sand_back",
+  "front": "hoodie_sand_back",
+  "title": "the only sand hoodie\nyou'll ever need",
+  "notes": [
+   [
+    3.2,
+    "printed back"
+   ],
+   [
+    5.8,
+    "wear it with anything"
+   ]
+  ]
+ },
+ "v01": {
+  "fmt": "versus",
+  "d": 8,
+  "bass": 47,
+  "garment": "hoodie_black_back",
+  "bg": "tile",
+  "title": "imagine wearing a\nplain hoodie over this",
+  "reveal": "stay different",
+  "pull": 2.8
+ },
+ "v04": {
+  "fmt": "versus",
+  "d": 8,
+  "bass": 52,
+  "garment": "hoodie_pink_back",
+  "bg": "wood",
+  "plain_col": [
+   170,
+   165,
+   160
+  ],
+  "title": "why wear plain\nwhen this exists",
+  "reveal": "pink, but loud",
+  "pull": 2.6
+ },
+ "v07": {
+  "fmt": "versus",
+  "d": 8,
+  "bass": 44,
+  "mode": "split",
+  "garment": "stay-different-back",
+  "plain_of": "stay-different-front",
+  "plain_col": [
+   225,
+   228,
+   230
+  ],
+  "bg": "tile",
+  "title": "what other brands make\nvs what we make",
+  "left": "other brands",
+  "right": "outcast",
+  "pull": 3.4,
+  "reveal": "stay different"
+ }
+}
