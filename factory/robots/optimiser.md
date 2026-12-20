@@ -12,6 +12,6 @@
 - **Search budget:** about 8 web searches per research day.
 
 ## At the end of each cycle
-1. Call `get_session` (no id) and read any usage or token fields it gives. If it gives none, record `total: null` and say "not reported". **Don't estimate and present a guess as a measurement.**
+1. Call `get_session` (no id). Read `external_metadata.usage` = `{input_tokens, output_tokens, cache_read_tokens, cache_write_tokens, cost_usd}` and `external_metadata.last_served_model`. total = input + output + cache_write tokens (cache reads are cheap, so report them separately in the log line). If usage is missing, record `total: null` and say "not reported". **Don't estimate and present a guess as a measurement.**
 2. Write `runs/<uid>` = `{at, robot:'cycle', total, cost, model}`, and `merge robots/<id>.tokens` for the robots that ran. Tokens are only measured per whole run, so each robot shows the run total, labelled as such.
 3. If the last 3 runs grew by more than 30%, add a report saying which step grew, and one fix.
