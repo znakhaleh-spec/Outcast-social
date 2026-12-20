@@ -13,8 +13,13 @@
 The user said: "approve everything from now on". Schedule finished reels directly. No drafts, no waiting.
 
 ## The posting list: `factory/schedule.json`
-Each item: `{id, format, voice, file, caption, dueAt, status: pending|scheduled|failed, posts: {instagram, tiktok}}`.
-Slots: 4 a day at 12:00, 14:00, 16:00 and 21:00 Dubai. Never use 10:00 or 18:00 (the old Metricool posts run until 26 Dec).
+Each item: `{id, format, voice, file, caption, dueAt (Instagram), dueAt_tiktok, status, posts: {instagram, tiktok}, asset?}`.
+Channels are tracked SEPARATELY: an item is done only when `posts` has both an `instagram` and a `tiktok` id.
+`status`: pending (neither) | ig_posted (Instagram done, TikTok still to do) | scheduled (both) | failed.
+Slots: Instagram at most 2-4 a day at 12:00, 14:00, 16:00, 21:00 Dubai. **TikTok at most 3 a day** (12:00, 16:00, 21:00):
+on 20 Dec TikTok blocked API posting for 24 h ("large number of posts published through the API"), so never burst TikTok.
+Never use 10:00 or 18:00 (the old Metricool posts run until 26 Dec).
+If Buffer returns that TikTok error again: delete the failed TikTok post, push every TikTok `dueAt_tiktok` back 24 h, note it in the report.
 
 ## Steps (run these FIRST in every cycle, before the other robots, so no slot is missed)
 1. **Room check.** Buffer's free plan holds at most **10 scheduled posts per channel**. `list_posts` with status scheduled for each channel and count.
@@ -22,7 +27,8 @@ Slots: 4 a day at 12:00, 14:00, 16:00 and 21:00 Dubai. Never use 10:00 or 18:00 
    - If `dueAt` is in the past or less than 20 minutes away, move it to the next free slot.
    - **No double posting:** skip it if that channel already has a scheduled or sent post with the same caption.
    - `upload_asset` with `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/robot-factory/<file>`, and wait until it's ready.
-   - `create_post` on both channels: `mode:'customScheduled'`, `schedulingType:'automatic'`, the caption, the video, and metadata (IG `{"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}`, TikTok `{"tiktok":{"isAiGenerated":true,"isBrandOrganic":true,"isBrandedContent":false}}`).
+   - Do each channel on its own: Instagram when `posts.instagram` is missing (at `dueAt`), TikTok when `posts.tiktok` is missing (at `dueAt_tiktok`). Reuse `asset` if the item has one.
+   - `create_post` on the channel(s) still missing: `mode:'customScheduled'`, `schedulingType:'automatic'`, the caption, the video, and metadata (IG `{"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}`, TikTok `{"tiktok":{"isAiGenerated":true,"isBrandOrganic":true,"isBrandedContent":false}}`).
    - Save the post ids in `posts` and set `status:'scheduled'`. If Buffer refuses, set `failed` with the exact error and carry on.
 3. **New reels** from the Producer are added to the end of `schedule.json` at the next free slots, then go through step 2.
 4. Commit `schedule.json` and push. Log line and status update (HQ if the tools are there).
