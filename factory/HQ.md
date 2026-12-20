@@ -4,7 +4,7 @@ HQ page: https://claude.ai/artifact/DrN99yiX6u8bjUyCNRqz1x
 Slug for every `claude-artifacts` db tool: `68122312-eb0e-4e3c-8d21-e51123c8a41b`
 
 Load the tools with ToolSearch `select:mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_write,mcp__claude-artifacts__db_list,mcp__claude-artifacts__upload_asset`.
-If they are missing, skip the HQ writes, put the same facts in the final message and keep working. HQ is a dashboard: never fail a run because of it.
+If they are missing (normal in scheduled cloud runs), skip the HQ writes, put the same facts in the final message and `factory/reports/`, and keep working. HQ is a dashboard: never fail a run because of it. HQ always shows Buffer drafts for approval and each schedule's last-run status, with or without these writes.
 
 ## Rules
 - All times are ISO strings (`new Date().toISOString()` style, UTC `Z`).

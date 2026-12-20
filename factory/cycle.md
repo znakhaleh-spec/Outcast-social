@@ -6,10 +6,12 @@ You are the OUTCAST marketing factory, running unattended in the cloud. Work thr
 - If the repo isn't checked out: `add_repo` (owner `znakhaleh-spec`, repo `Outcast-social`, access `push`) and clone it as that tool says. Then `git fetch origin claude/robot-factory && git checkout claude/robot-factory`.
 - Read `factory/HQ.md` and the skill `.claude/skills/outcast-growth-manager/SKILL.md` (brand facts and hard rules). Read a robot's file in `factory/robots/` only when you reach that robot.
 - Skills: the `ig-*`, `outcast-*`, `publish-reels` and `hyperframes` skills are synced from claude.ai, and `ad-creative`, `etsy-seo` and `outcast-growth-manager` are in this repo's `.claude/skills/`. `marketing-skill:*` is only on the user's machine: if it's missing, follow the steps in the robot file, which cover the same ground.
-- HQ: `db_get control/main`.
-  - If `campaign` isn't `running`, and this run wasn't started with "Run only this robot", write the log line "Campaign stopped, cycle skipped" and end.
-  - Skip any robot with `paused[id] == true`.
+- Controls (these work with or without the HQ database):
+  - The campaign is on when this run happened at all: HQ's Stop button turns this schedule off.
+  - Skip any robot named in a line "Paused robots (skip them): ..." in your prompt. HQ's Pause button writes that line.
   - If the message says "Run only this robot: X", run only X (plus step 0), then end.
+- HQ database: try the tools in `factory/HQ.md`. **Scheduled cloud runs usually don't have them** (tested 20 Dec 2026). If they're missing, skip every HQ write and don't retry. The Buffer drafts you make still show up in HQ's Approvals tab, because the page reads Buffer itself. Put the robot reports in your final message and in `factory/reports/YYYY-MM-DD.md` (committed with the reels).
+- Buffer: if the Buffer tools are missing, do steps 1–4 (videos are still made and pushed), skip Social, and say in the final message: "Add the Buffer connector to this routine".
 
 ## 1. Analytics Manager (`robots/analytics.md`)
 ## 2. Viral Researcher (`robots/researcher.md`)
