@@ -75,3 +75,12 @@ All real OUTCAST product images, usable by name in any format (`formats.py`, `st
 - Caps (added 21 Dec): `cap_black`, `cap_red`, `cap_blue`, `cap_grey`, `cap_white`, `cap_black_red`, `cap_black_grey`
 New photos: cut them with `factory/tools/cutout.py` into `reel-kit/cutouts/`; they load automatically.
 Every outfit reel should now use a full fit: top + bottom (sweats or shorts) + cap.
+
+## SALES PUSH: 22 Dec to 5 Jan (overrides the weekly mix until 5 Jan)
+Goal: first 5 Etsy sales. Playbook: `factory/sales/push-to-5.md`.
+- Every reel shows ONE real product, named in the first caption line (e.g. "The black OUTCAST hoodie.").
+- Every caption ends: "Link in bio → OUTCAST on Etsy. Sale ends 5 Jan." (drop the sale line after 5 Jan).
+- No sci-fi "What if" reels and no wildcards until 5 Jan. They got views but no buyers. Use fit, story, drop hype, colourway and "the only X" formats.
+- Full fits where possible: top + sweats or shorts + cap.
+- Any clip from the user goes first, edited the same day.
+- New products: caps and shorts. Feature each at least twice before 5 Jan.
