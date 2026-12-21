@@ -493,9 +493,12 @@
   "caption": "Dear Santa, this year I don't want what everyone else has.\n\nSale ends Jan 5, link in bio.\n\n#christmas #streetwear #hoodie #outcast",
   "dueAt": "2026-12-24T21:00:00+04:00",
   "dueAt_tiktok": "2026-12-25T12:00:00+04:00",
-  "status": "pending",
-  "posts": {},
-  "aiGenerated": true
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2907c1815e6951b4909148"
+  },
+  "aiGenerated": true,
+  "asset": "6b2907b9579f7d9eed1cea0a"
  },
  {
   "id": "w01",
