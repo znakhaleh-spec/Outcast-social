@@ -28,7 +28,8 @@ col = lambda c: np.float32(C[c] if isinstance(c, str) else c)
 GS = reel.garments()
 NAME = {"hoodie_black_back": "black hoodie", "hoodie_black_front": "black hoodie", "hoodie_pink_back": "pink hoodie",
         "hoodie_sand_back": "sand hoodie", "tee_em_black_back": "em tee", "pants_front": "white sweats", "pants_back": "white sweats",
-        "stay-different-back": "stay different tee", "stay-different-front": "stay different tee"}
+        "stay-different-back": "stay different tee", "stay-different-front": "stay different tee",
+        **{f"shorts_{c}": f"{c} shorts" for c in ("black", "cream", "grey")}, **{f"cap_{c}": f"{c.replace('_', '/')} cap" for c in ("black", "black_red", "black_grey", "grey", "blue", "white", "red")}}
 
 # ---------- drawing helpers (frames are float32 BGR, H x W x 3) ----------
 ease = lambda u: 0 if u <= 0 else 1 if u >= 1 else 1 - (1 - u) ** 3

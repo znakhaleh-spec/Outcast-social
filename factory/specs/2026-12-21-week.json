@@ -133,5 +133,51 @@
   ],
   "voice": "af_heart",
   "hook": "POV: a small streetwear\nbrand writes to Santa"
+ },
+ "w02": {
+  "fmt": "drophype",
+  "d": 8,
+  "bass": 63,
+  "garments": [
+   "cap_black",
+   "cap_red",
+   "cap_blue",
+   "cap_grey",
+   "cap_white",
+   "cap_black_red",
+   "cap_black_grey",
+   "cap_black",
+   "cap_red",
+   "cap_blue",
+   "cap_grey",
+   "cap_black"
+  ],
+  "headline": "7 colours.\none cap.",
+  "stamp": "LINK IN BIO",
+  "stampc": "white",
+  "stamp_at": 1.2
+ },
+ "w03": {
+  "fmt": "drophype",
+  "d": 8,
+  "bass": 63,
+  "garments": [
+   "shorts_black",
+   "shorts_cream",
+   "shorts_grey",
+   "shorts_black",
+   "shorts_cream",
+   "shorts_grey",
+   "shorts_black",
+   "shorts_cream",
+   "shorts_grey",
+   "shorts_black",
+   "shorts_cream",
+   "shorts_grey"
+  ],
+  "headline": "baggy shorts\nare here",
+  "stamp": "LINK IN BIO",
+  "stampc": "pink",
+  "stamp_at": 1.2
  }
 }

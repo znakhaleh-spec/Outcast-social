@@ -65,3 +65,13 @@ Every reel follows these rules. Skills to read: `shot-composition`, `animation-p
   - Energetic (snappy, overshoot): drop hype, wildcards.
   - Premium (slow, smooth, no bounce): "the only X", stories, versus.
 - Check: after rendering, pull 4–6 frames with ffmpeg, tile them with `.claude/skills/_motion-design-skills/contact-sheet.sh sheet.png f1.png f2.png ...`, and look for text outside the band.
+
+## Products available to reels
+All real OUTCAST product images, usable by name in any format (`formats.py`, `stories.py`, `reel.py`):
+- Hoodies: `hoodie_black_back`, `hoodie_black_front`, `hoodie_pink_back`, `hoodie_sand_back`
+- Tees: `stay-different-back`, `stay-different-front`, `tee_em_black_back`
+- Sweats: `pants_front`, `pants_back` (originals in `reel-kit/photos/`)
+- Baggy shorts (added 21 Dec, from the listing drawings): `shorts_black`, `shorts_cream`, `shorts_grey`
+- Caps (added 21 Dec): `cap_black`, `cap_red`, `cap_blue`, `cap_grey`, `cap_white`, `cap_black_red`, `cap_black_grey`
+New photos: cut them with `factory/tools/cutout.py` into `reel-kit/cutouts/`; they load automatically.
+Every outfit reel should now use a full fit: top + bottom (sweats or shorts) + cap.

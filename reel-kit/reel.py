@@ -1,6 +1,7 @@
 """python3 reel.py reels.json ID out.mp4        render one reel (1080x1920, 30 fps, original beat)
 python3 reel.py reels.json ID out.png 1.8    one still
 Needs: numpy pillow opencv-python-headless imageio-ffmpeg. x/y are canvas pixels from the top left, w is garment width."""
+import glob
 import sys, json, math, os, subprocess, tempfile, wave
 import numpy as np, cv2, imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont
@@ -19,6 +20,11 @@ def garments():
         g = cv2.copyMakeBorder(sheet[y:y+h, x:x+w], 70, 70, 70, 70, cv2.BORDER_CONSTANT, value=(0, 0, 0, 0)).astype(np.float32)
         a = cv2.GaussianBlur(cv2.erode(g[..., 3], np.ones((7, 7))), (0, 0), 1.6) / 255   # trims the cutout halo
         out[n] = (g[..., :3] * a[..., None], a, cv2.GaussianBlur(a, (0, 0), 16) * .6, w)
+    for f in sorted(glob.glob(HERE + "/cutouts/*.png")):      # extra real product cutouts (shorts, caps), made by factory/tools/cutout.py
+        c = cv2.imread(f, cv2.IMREAD_UNCHANGED); s = 1000 / max(c.shape[:2]); c = cv2.resize(c, None, fx=s, fy=s, interpolation=cv2.INTER_AREA)
+        w = c.shape[1]; g = cv2.copyMakeBorder(c, 70, 70, 70, 70, cv2.BORDER_CONSTANT, value=(0, 0, 0, 0)).astype(np.float32)
+        a = cv2.GaussianBlur(cv2.erode(g[..., 3], np.ones((3, 3))), (0, 0), 1.2) / 255
+        out[os.path.basename(f)[:-4]] = (g[..., :3] * a[..., None], a, cv2.GaussianBlur(a, (0, 0), 16) * .6, w)
     return out
 
 def floor(kind):
