@@ -42,3 +42,10 @@ If a schedule item has `aiGenerated: false` (real footage of the user, e.g. the 
 - Instagram: 2 a day at 12:00 and 21:00 Dubai, plus at most one wildcard a week at 16:00. TikTok: max 3 a day.
 - `status: "parked"` means do not post on any channel. Skip it.
 - After scheduling new items, run `python3 factory/tools/reslot.py` only if you added items to its ORDER lists; otherwise pick the next free 12:00/21:00 IG slot and next free TikTok slot (3 a day) by hand.
+
+## Sales stories (daily until 5 Jan, then every 2 days)
+- Every cycle, make sure an Instagram **story** is booked for 20:30 Dubai on each of the next 2 days. Stories come before reels: if the 10-post Buffer limit is tight, book the story first.
+- Image: rotate `factory/sales/cards/01..06*.png` in order (upload by raw GitHub URL). Skip `06_sale_jan5` after 5 Jan.
+- `create_post` with `metadata.instagram = {"type":"story","shouldShareToFeed":false,"link":"https://www.etsy.com/shop/OutcastClothings"}`. The link sticker is the whole point: never book a story without it.
+- For a card with a product (03 caps, 04 shorts) the link stays the shop URL unless a listing URL for that product is in this repo.
+- Log each one in `factory/schedule.json` with id `story-YYYY-MM-DD`.

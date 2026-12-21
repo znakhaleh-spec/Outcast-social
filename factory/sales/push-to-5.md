@@ -56,10 +56,11 @@ Make sure the Instagram and TikTok bio link goes straight to `etsy.com/shop/Outc
 
 ---
 
-## What I'm doing automatically
+## What Claude does automatically (no action needed)
 - Reels switch to **selling mode** until 5 Jan: each one shows one real product and names it, ends with "link in bio → Etsy", and mentions the sale ends 5 Jan. No more sci-fi reach reels.
 - The cap and shorts drops are scheduled for 29 and 30 Dec.
 - New story cards whenever you send new photos.
+- An Instagram story with a **link sticker to the Etsy shop** every evening at 20:30 Dubai time, rotating the 6 cards.
 
 ## Honest bit
 I can't promise 5 sales: nobody can. In 10 days, the step most likely to get them is **you personally messaging the 20 to 30 people above**. Everything else adds more people who might buy.
