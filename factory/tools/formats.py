@@ -23,6 +23,7 @@ for k, v in list(FONT.items()):
     if not os.path.exists(v): FONT[k] = reel.font.path
 C = {"black": (16, 16, 16), "white": (250, 250, 250), "cream": (228, 238, 243), "pink": (196, 172, 244), "sand": (160, 192, 214),
      "red": (64, 60, 232), "green": (110, 205, 80), "blue": (246, 132, 10), "grey": (60, 60, 60), "yellow": (40, 210, 250)}
+SAFE_TOP, SAFE_BOT = 250, 1555   # 9:16 title-safe band (motion-design-skills/shot-composition): app UI covers top ~13% and bottom ~19%
 col = lambda c: np.float32(C[c] if isinstance(c, str) else c)
 GS = reel.garments()
 NAME = {"hoodie_black_back": "black hoodie", "hoodie_black_front": "black hoodie", "hoodie_pink_back": "pink hoodie",
@@ -430,7 +431,7 @@ def versus(t, P):
         box(f, W / 2 - 3, 0, W / 2 + 3, H, "white")
         garment(f, plain, 285, 900, 500, -3); garment(f, g, 795, 900, 500, 3)
         say(f, P.get("left", "other brands"), 285, 1300, 64, op=clamp(t * 4)); say(f, P.get("right", "outcast"), 795, 1300, 64, op=clamp((t - .6) * 4))
-        say(f, P["title"], W / 2, 330, 76, op=clamp(t * 3))
+        say(f, P["title"], W / 2, 370, 76, op=clamp(t * 3))
         if t > T:   # the right side takes over the screen
             e = ease((t - T) / .6); f2 = floor(P.get("bg", "tile")) * .9; garment(f2, g, 795 - 255 * e, 900, 500 + 400 * e, 3 * (1 - e))
             f = f * (1 - e) + f2 * e
@@ -438,30 +439,36 @@ def versus(t, P):
     garment(f, g, W / 2, 920, 900, 0, shadow=.5)
     if t < T + .5:
         e = ease((t - T) / .45); garment(f, plain, W / 2, 900 - 1500 * e, 960, -12 * e, shadow=.4)
-    if t < T: say(f, P["title"], W / 2, 330, 78, op=clamp(t * 3))
+    if t < T: say(f, P["title"], W / 2, 370, 78, op=clamp(t * 3))
     else:
         f += 255 * max(0, 1 - (t - T) / .18)
-        say(f, P["reveal"], W / 2, 1640, 96, scale=pop((t - T - .2) / .35))
+        say(f, P["reveal"], W / 2, 1480, 96, scale=pop((t - T - .2) / .35))
     return f
 
 FORMATS["versus"] = versus
 
 def drophype(t, P):
     """Drop / restock hype: hard cuts every `cut` seconds, punch zoom and shake on each cut, white flash, pinned headline."""
-    seq = P["garments"]; cut = P.get("cut", .5); i, u = seg(t, cut); n = seq[i % len(seq)]
+    seq = P["garments"]
+    # pacing arc (beat-sync-editing): establish 1 s, develop 0.5 s, climax 0.25 s, then hold. 120 bpm so all on the beat grid.
+    plan = P.get("cuts", [1.0, 1.0, .5, .5, .5, .5, .25, .25, .25, .25, 99]); acc = 0; i, u, cut = 0, t, 1
+    for k, c in enumerate(plan):
+        if t < acc + c: i, u, cut = k, t - acc, c; break
+        acc += c
+    n = seq[i % len(seq)]
     f = solid(P.get("bgc", "black")) if i % 2 else floor(P.get("bg", "tile")) * .55
     z = 1 + .35 * max(0, 1 - u / .18); rng = np.random.default_rng(i)
     sh = 18 * max(0, 1 - u / .2); dx, dy = rng.uniform(-sh, sh), rng.uniform(-sh, sh)
     garment(f, n, W / 2 + dx, 1000 + dy, 860 * z, rng.uniform(-6, 6), shadow=.5)
-    f += 255 * max(0, 1 - u / .08) * .8
-    box(f, 0, 150, W, 400, "black", .55)
-    say(f, P["headline"], W / 2 + dx * .3, 275, 92, scale=1 + .08 * max(0, 1 - u / .15))
+    if cut <= .25 or i == 0 or cut > 5: f += 255 * max(0, 1 - u / .08) * .8   # flash only on the climax cuts (one wow moment)
+    box(f, 0, 270, W, 520, "black", .55)
+    say(f, P["headline"], W / 2 + dx * .3, 395, 92, scale=1 + .08 * max(0, 1 - u / .15))
     st = P.get("stamp", "OUT NOW"); k = clamp((t - P.get("stamp_at", 1.0)) / .25)
     if k > 0:
         im = text_img(st, 120, "black", "black", 0); pad = np.zeros((im.shape[0] + 50, im.shape[1] + 80, 4), np.float32)
         pad[..., :3] = col(P.get("stampc", "yellow")); pad[..., 3] = 255
         y0, x0 = 25, 40; a = im[..., 3:] / 255; pad[y0:y0 + im.shape[0], x0:x0 + im.shape[1], :3] = pad[y0:y0 + im.shape[0], x0:x0 + im.shape[1], :3] * (1 - a) + im[..., :3] * a
-        put(f, pad, W / 2, 1640, 1, (2.2 - 1.2 * pop(k)) if k < 1 else 1, -6)
+        put(f, pad, W / 2, 1440, 1, (2.2 - 1.2 * pop(k)) if k < 1 else 1, -6)
     return f
 
 def onlyone(t, P):
@@ -480,10 +487,10 @@ def onlyone(t, P):
     else:                          # slow turn to the front and back again
         ph = math.pi * (t - b) / 2.2; sx = math.cos(ph); side = int(((ph + math.pi / 2) // math.pi)) % 2
         garment(f, (front or back) if side else back, W / 2, 960, 800, 0, sx=sx, shadow=.5)
-    say(f, P["title"], W / 2, 260, 76, op=clamp(t * 1.5))
+    say(f, P["title"], W / 2, 340, 76, op=clamp(t * 1.5))
     for k, (at, line) in enumerate(P.get("notes", [])):
         op = clamp((t - at) * 2) * clamp((at + 2.2 - t) * 2)
-        say(f, line, W / 2, 1680, 84, op=op, font="bold")
+        say(f, line, W / 2, 1490, 84, op=op, font="bold")
     return f
 
 FORMATS.update(drophype=drophype, onlyone=onlyone)
@@ -496,24 +503,24 @@ def select(t, P):
     for x in range(0, W, 60): box(f, x, 0, x + 2, H, (60, 40, 30))
     cards = P["cards"]; pick = P.get("pick", 1); T = P.get("pick_at", 3.6)
     hops = P.get("hops", [0, 1, 2, 1, 0, 2, pick]); cur = hops[min(int(t / (T / len(hops))), len(hops) - 1)] if t < T else pick
-    say(f, P.get("title", "SELECT YOUR FIT"), W / 2, 200, 96, "yellow", font="mono", stroke=0)
-    if t < T: say(f, P.get("sub", "PLAYER 1"), W / 2, 300, 48, "white", font="mono", stroke=0, op=.5 + .5 * (int(t * 3) % 2))
+    if t < T + .25: say(f, P.get("title", "SELECT YOUR FIT"), W / 2, 310, 96, "yellow", font="mono", stroke=0)
+    if t < T: say(f, P.get("sub", "PLAYER 1"), W / 2, 405, 48, "white", font="mono", stroke=0, op=.5 + .5 * (int(t * 3) % 2))
     if t < T + .25:
         for k, (n, name, _) in enumerate(cards):
             x = 190 + k * 350; on = k == cur
-            box(f, x - 160, 480, x + 160, 1080, "yellow" if on else (70, 50, 40), r=24)
-            box(f, x - 150, 490, x + 150, 1070, (40, 26, 20), r=20)
-            garment(f, n, x, 760, 280 * (1.08 if on else 1), 0, shadow=.3)
-            say(f, name, x, 1000, 44, "yellow" if on else "white", font="mono", stroke=0)
+            box(f, x - 160, 560, x + 160, 1160, "yellow" if on else (70, 50, 40), r=24)
+            box(f, x - 150, 570, x + 150, 1150, (40, 26, 20), r=20)
+            garment(f, n, x, 840, 280 * (1.08 if on else 1), 0, shadow=.3)
+            say(f, name, x, 1080, 44, "yellow" if on else "white", font="mono", stroke=0)
         if t > T - .05: f += 255 * clamp(1 - (t - T) / .25) * .9
-        say(f, "< PRESS TO SELECT >", W / 2, 1250, 52, "white", font="mono", stroke=0, op=(int(t * 2.5) % 2))
+        say(f, "< PRESS TO SELECT >", W / 2, 1320, 52, "white", font="mono", stroke=0, op=(int(t * 2.5) % 2))
     else:
         u = t - T; n, name, stats = cards[pick]
-        garment(f, n, W / 2, 820, 720 * (1 + .25 * clamp(1 - u / .4)), 0, shadow=.4)
-        say(f, name, W / 2, 400, 110, "yellow", font="mono", stroke=0, scale=pop(u / .35))
-        say(f, "SELECTED", W / 2, 510, 60, "white", font="mono", stroke=0, op=int(u * 4) % 2)
+        garment(f, n, W / 2, 870, 640 * (1 + .25 * clamp(1 - u / .4)), 0, shadow=.4)
+        say(f, name, W / 2, 330, 110, "yellow", font="mono", stroke=0, scale=pop(u / .35))
+        say(f, "SELECTED", W / 2, 440, 60, "white", font="mono", stroke=0, op=int(u * 4) % 2)
         for k, (label, val) in enumerate(stats):
-            y = 1330 + k * 120; e = ease((u - .5 - k * .35) / .6)
+            y = 1250 + k * 110; e = ease((u - .5 - k * .35) / .6)
             put(f, text_img(label, 50, "white", "mono", 0), 110, y, anchor="l")
             box(f, 470, y - 22, 970, y + 22, (70, 50, 40)); box(f, 470, y - 22, 470 + 500 * val / 100 * e, y + 22, "yellow")
             say(f, str(int(val * e)), 1020, y, 44, "white", font="mono", stroke=0)
@@ -523,7 +530,7 @@ def letter(t, P):
     """Timely: a typed 'Dear Santa' letter on paper. When a line that names a piece lands, that piece drops in below the letter."""
     f = solid((205, 225, 238)); L = 84
     box(f, 130, 160, 133, H - 120, (120, 120, 220))
-    cps = P.get("cps", 22); t0 = .3; y = 225; shown_g, g_at = None, 0
+    cps = P.get("cps", 22); t0 = .3; y = 300; shown_g, g_at = None, 0
     for k, (line, g) in enumerate(P["lines"]):
         n = int(max(0, t - t0) * cps)
         if n: put(f, text_img(line[:n], 50, (40, 40, 40), "mono", 0), 155, y, anchor="l")

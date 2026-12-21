@@ -7,7 +7,7 @@ U = "/root/.claude/uploads/49213d7e-af26-5f31-b757-6748f6934901/"
 c1, c2, c3, c4, c5 = (U + n for n in ["a24d27bd-WhatsApp_Video_2026-12-20_at_21.25.30.mp4", "5cb408e6-WhatsApp_Video_2026-12-20_at_21.25.34.mp4",
                                      "e9314f4e-WhatsApp_Video_2026-12-20_at_21.25.36.mp4", "2956000a-WhatsApp_Video_2026-12-20_at_21.25.41.mp4",
                                      "0f6eb021-WhatsApp_Video_2026-12-20_at_21.25.48.mp4"])
-def T(s, at=.05, dur=None, size=96, y=.78): return {"s": s, "at": at, "dur": dur, "size": size, "y": y}
+def T(s, at=.05, dur=None, size=96, y=.66): return {"s": s, "at": at, "dur": dur, "size": size, "y": y}
 def seg(src, ss, dur, text=None, **fx):
     d = {"src": src, "ss": ss, "dur": dur}
     for k in ("speed", "push"):

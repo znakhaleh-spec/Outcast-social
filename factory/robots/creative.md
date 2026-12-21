@@ -50,3 +50,6 @@ Products we have real photos of: hoodies (black, pink, sand), tees (Stay Differe
 - Each week aim for: 5 real-footage edits (only if the user sent new clips; never reuse the same clip moment twice in a week), 3 retention stories (factory/tools/stories.py), 3 proven formats (drophype / onlyone / versus), 2 timely, 1 wildcard from the bank (new look every week; add the function to formats.py).
 - First frame must move and carry the hook text. Captions never over white clothes.
 - The sale "ends Jan 5" may be mentioned in captions only (the user posted it on 20 Dec), and never after Jan 5.
+
+## Motion language
+Follow the "Motion language" section of `factory/plan/content-plan.md` (safe band 250–1555 px, pacing arc, cut on the 0.5 s grid, one wow moment, one focal point, one motion personality). Skills: `.claude/skills/shot-composition`, `animation-principles`, `beat-sync-editing`, `motion-art-direction`. Never use iart.ai's paid agent.

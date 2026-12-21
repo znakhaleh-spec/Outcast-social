@@ -40,7 +40,7 @@ def biglogo():
     key = F._plain(HF, (150, 150, 150)); f = F.floor("tile") * .7; F.garment(f, key, F.W / 2, 960, 820, 0, shadow=.5)
     F.box(f, 300, 700, 780, 960, "white", r=30); F.say(f, "BIG LOGO", F.W / 2, 830, 96, "black", stroke=0)
     return png(f)
-def S(src, dur, text=None, size=90, y=.78, vo=None, **fx):
+def S(src, dur, text=None, size=90, y=.66, vo=None, **fx):
     d = {"src": src, "dur": dur, "vo": vo}
     if "push" in fx: d["push"] = fx.pop("push")
     if fx: d["fx"] = fx
@@ -72,35 +72,35 @@ def s03():
     return [
      S(trio(), 3.0, "PICK ONE.\nDON'T OVERTHINK IT.", 82, .2, "Pick one. Don't overthink it.", punch=.12, flash=.08, push=.06),
      S(trio(numbers=True), 4.0, "REMEMBER\nYOUR NUMBER.", 96, .2, "Your pick says something about you. Remember your number.", punch=.08, push=.05),
-     S(one(HB, w=900), 5.0, "1. BLACK", 120, vo="One. Black. You don't explain yourself. You don't need to.", impact=.06, flash=.1, punch=.16, push=.06),
-     S(one(HP, w=900, bg="wood"), 5.0, "2. PINK", 120, vo="Two. Pink. You wear what you like, and you don't care who's looking.", flash=.1, punch=.16, push=.06),
-     S(one(HS, w=900), 3.6, "3. SAND", 120, vo="Three. Sand. Calm outside. Nobody knows what you're thinking.", flash=.1, punch=.16, push=.06),
+     S(one(HB, w=900), 5.0, "1. BLACK", 120, .14, vo="One. Black. You don't explain yourself. You don't need to.", impact=.06, flash=.1, punch=.16, push=.06),
+     S(one(HP, w=900, bg="wood"), 5.0, "2. PINK", 120, .14, vo="Two. Pink. You wear what you like, and you don't care who's looking.", flash=.1, punch=.16, push=.06),
+     S(one(HS, w=900), 3.6, "3. SAND", 120, .14, vo="Three. Sand. Calm outside. Nobody knows what you're thinking.", flash=.1, punch=.16, push=.06),
      S("black_q.png", 2.4, "BUT THERE'S\nA FOURTH ONE.", 100, .46, "But there's a fourth one.", rgb=[12, .2]),
-     S(one(SB, w=900, bg="wood", blur=45), 2.4, "ALMOST NOBODY\nPICKS IT.", 90, vo="Almost nobody picks it.", punch=.12, push=.06),
+     S(one(SB, w=900, bg="wood", blur=45), 2.4, "ALMOST NOBODY\nPICKS IT.", 90, .14, vo="Almost nobody picks it.", punch=.12, push=.06),
      S(macro(SB, 1700, 540, 1250, 30, "wood"), 1.6, None, punch=.08, push=.08, rgb=[10, .15]),
      S(macro(SB, 1700, 540, 1250, 15, "wood"), 1.5, "THE ONES WHO\nDON'T FOLLOW.", 86, .2, "They don't follow anything.", punch=.08, push=.08),
      S("black_q.png", .5),
-     S(one(SB, w=920, bg="wood"), 3.0, "4. STAY\nDIFFERENT.", 110, vo="Four. It says it on the back.", impact=.08, flash=.12, punch=.2, push=.05),
+     S(one(SB, w=920, bg="wood"), 3.0, "4. STAY\nDIFFERENT.", 110, .13, vo="Four. It says it on the back.", impact=.08, flash=.12, punch=.2, push=.05),
      S(trio(numbers=True), 2.5, "COMMENT\nYOUR NUMBER.", 100, .2, "Comment your number.", punch=.12, flash=.06),
     ]
 
 def s04():
     return [
-     S(one(PF, w=540, cy=1130, bg="wood"), 3.0, "ONE PAIR OF\nWHITE SWEATS.", 90, .07, "One pair of white sweats. Four different fits.", punch=.12, flash=.08, push=.08),
-     S(outfit(TE, PB, blur=0, silhouette=True), 4.0, "ONLY ONE IS\nMY FAVOURITE.", 90, .07, "Only one of them is the one I actually wear. Guess which.", push=.06, rgb=[10, .12]),
-     S(outfit(HF, PF), 5.0, "FIT 1", 130, .07, "Fit one. Black hoodie. Easy. You can't get it wrong.", impact=.05, flash=.1, punch=.16, push=.05),
-     S(outfit(HP, PB, bg="tile"), 5.0, "FIT 2", 130, .07, "Fit two. Pink hoodie. Loud, but it works with white.", flash=.1, punch=.16, push=.05),
-     S(outfit(HS, PB), 3.5, "FIT 3", 130, .07, "Fit three. Sand. The quiet one.", flash=.1, punch=.16, push=.05),
+     S(one(PF, w=540, cy=1130, bg="wood"), 3.0, "ONE PAIR OF\nWHITE SWEATS.", 90, .14, "One pair of white sweats. Four different fits.", punch=.12, flash=.08, push=.08),
+     S(outfit(TE, PB, blur=0, silhouette=True), 4.0, "ONLY ONE IS\nMY FAVOURITE.", 90, .14, "Only one of them is the one I actually wear. Guess which.", push=.06, rgb=[10, .12]),
+     S(outfit(HF, PF), 5.0, "FIT 1", 130, .14, "Fit one. Black hoodie. Easy. You can't get it wrong.", impact=.05, flash=.1, punch=.16, push=.05),
+     S(outfit(HP, PB, bg="tile"), 5.0, "FIT 2", 130, .14, "Fit two. Pink hoodie. Loud, but it works with white.", flash=.1, punch=.16, push=.05),
+     S(outfit(HS, PB), 3.5, "FIT 3", 130, .14, "Fit three. Sand. The quiet one.", flash=.1, punch=.16, push=.05),
      S("black_q.png", 2.5, "NONE OF THESE\nIS MY FAVOURITE.", 90, .46, "None of these is my favourite.", rgb=[12, .2]),
-     S(outfit(SB, PB, bg="tile", silhouette=True), 2.4, "FIT 4.", 130, .07, "Fit four is the one I grab every time.", punch=.12, push=.06),
+     S(outfit(SB, PB, bg="tile", silhouette=True), 2.4, "FIT 4.", 130, .14, "Fit four is the one I grab every time.", punch=.12, push=.06),
      S(outfit(SB, PB, blur=28, bg="tile"), 1.6, None, punch=.08, push=.08, rgb=[10, .15]),
-     S(outfit(SB, PB, blur=12, bg="tile"), 1.4, "WHITE ON WHITE.", 96, .07, punch=.08, push=.08),
+     S(outfit(SB, PB, blur=12, bg="tile"), 1.4, "WHITE ON WHITE.", 96, .14, punch=.08, push=.08),
      S("black_q.png", .5),
-     S(outfit(SB, PB, bg="tile"), 3.0, "AND THE BACK\nSAYS IT.", 96, .07, "White on white. And the back says it for you.", impact=.08, flash=.12, punch=.2, push=.05),
-     S(outfit(HF, PF), .8, "1", 160, .07, "Which fit are you? One, two, three or four?", punch=.14),
-     S(outfit(HP, PB, bg="tile"), .8, "2", 160, .07, punch=.14),
-     S(outfit(HS, PB), .8, "3", 160, .07, punch=.14),
-     S(outfit(SB, PB, bg="tile"), .9, "4", 160, .07, punch=.14),
+     S(outfit(SB, PB, bg="tile"), 3.0, "THE BACK SAYS IT.", 84, .15, "White on white. And the back says it for you.", impact=.08, flash=.12, punch=.2, push=.05),
+     S(outfit(HF, PF), .8, "1", 160, .14, "Which fit are you? One, two, three or four?", punch=.14),
+     S(outfit(HP, PB, bg="tile"), .8, "2", 160, .14, punch=.14),
+     S(outfit(HS, PB), .8, "3", 160, .14, punch=.14),
+     S(outfit(SB, PB, bg="tile"), .9, "4", 160, .14, punch=.14),
     ]
 
 def kokoro():

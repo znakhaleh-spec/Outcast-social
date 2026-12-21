@@ -51,3 +51,17 @@ Lessons:
 ## Review
 - Every night (analytics routine): log views and watch time per post.
 - Every Sunday: keep the top 2 types, drop the bottom one, write the change here.
+
+## Motion language (from motion-design-skills, installed in `.claude/skills/`)
+
+Every reel follows these rules. Skills to read: `shot-composition`, `animation-principles`, `beat-sync-editing`, `motion-art-direction`, `color-motion`.
+
+- **Safe band:** keep all text between y 250 and y 1555 px (in edit.py terms, captions use y between .13 and .70). Instagram and TikTok UI covers the top ~13% and bottom ~19%. Formula constant: `SAFE_TOP, SAFE_BOT` in `formats.py`.
+- **Pacing arc:** establish (slow), develop, climax (fastest cuts), resolve (hold on the logo). Never one flat speed.
+- **Cut on the grid:** music is 120 BPM, so cut on 0.5 s steps (0.25 s in the climax).
+- **One wow moment** per reel. Flashes and shakes only there, not on every cut.
+- **One focal point** per frame. Hierarchy by size, then contrast, then colour.
+- **Enters ease out, exits ease in.** One motion personality per reel:
+  - Energetic (snappy, overshoot): drop hype, wildcards.
+  - Premium (slow, smooth, no bounce): "the only X", stories, versus.
+- Check: after rendering, pull 4–6 frames with ffmpeg, tile them with `.claude/skills/_motion-design-skills/contact-sheet.sh sheet.png f1.png f2.png ...`, and look for text outside the band.
