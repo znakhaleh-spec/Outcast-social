@@ -64,3 +64,6 @@ Make sure the Instagram and TikTok bio link goes straight to `etsy.com/shop/Outc
 
 ## Honest bit
 I can't promise 5 sales: nobody can. In 10 days, the step most likely to get them is **you personally messaging the 20 to 30 people above**. Everything else adds more people who might buy.
+
+## Log
+- 21 Dec: 2 link-sticker stories booked (21 and 22 Dec, 20:30). All 17 queued Buffer posts rewritten with a clear way to buy + #dubaistreetwear. New reel w04 (whole catalogue) for 30 Dec. Instagram music not possible: the account isn't connected through Facebook Login.

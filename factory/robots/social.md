@@ -49,3 +49,4 @@ If a schedule item has `aiGenerated: false` (real footage of the user, e.g. the 
 - `create_post` with `metadata.instagram = {"type":"story","shouldShareToFeed":false,"link":"https://www.etsy.com/shop/OutcastClothings"}`. The link sticker is the whole point: never book a story without it.
 - For a card with a product (03 caps, 04 shorts) the link stays the shop URL unless a listing URL for that product is in this repo.
 - Log each one in `factory/schedule.json` with id `story-YYYY-MM-DD`.
+- TikTok captions say "Search OutcastClothings on Etsy" (TikTok may not show a bio link); Instagram captions say "Link in bio → OUTCAST on Etsy". Use `caption_tiktok` when an item has one.
