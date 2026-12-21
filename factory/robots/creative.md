@@ -44,3 +44,9 @@ Cycle through the whole video: HOOK, OPEN LOOP, ESCALATION, MICRO-PAYOFF, NEW LO
 Rules: no dead scenes, something new every 2-3 s, never reveal the payoff early, no fake promises or misleading hooks, no generic motivational lines, story first and product second.
 Write every scene with: timestamp, what we see, camera move, edit/transition, sound, voiceover, and the reason to keep watching.
 Products we have real photos of: hoodies (black, pink, sand), tees (Stay Different, black graphic), white sweats. Baggy shorts and the cap need photos from the user before they can appear.
+
+## Content plan (21 Dec, overrides older mix rules): read factory/plan/content-plan.md first
+- Evidence: real footage of a person ~1,000+ views and 8 s average watch; code-drawn product graphics ~120 views, 2 s watch.
+- Each week aim for: 5 real-footage edits (only if the user sent new clips; never reuse the same clip moment twice in a week), 3 retention stories (factory/tools/stories.py), 3 proven formats (drophype / onlyone / versus), 2 timely, 1 wildcard from the bank (new look every week; add the function to formats.py).
+- First frame must move and carry the hook text. Captions never over white clothes.
+- The sale "ends Jan 5" may be mentioned in captions only (the user posted it on 20 Dec), and never after Jan 5.

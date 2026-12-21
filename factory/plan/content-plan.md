@@ -1,0 +1,53 @@
+# OUTCAST content plan (from 21 Dec 2026; Claude runs Instagram + TikTok, auto-approve on)
+
+## What the numbers say (Buffer, 21 Dec)
+| post | type | views | avg watch |
+|---|---|---|---|
+| "A good fit gets worn again and again" | user's real video | 1,381 | 8.4 s |
+| "ALL I WANT FOR CHRISTMAS IS OUTCAST" | user's real video, timely | 954 IG / 311 TT | 8.4 s |
+| "The mask stays. The fit changes." | user's clips, edited | 143 (8.9% engagement, 3 shares, 3 comments) | 6.0 s |
+| 18 code-drawn format reels (20 Dec) | product graphics | 75-138 each | 1.5-3.7 s |
+
+Lessons:
+1. Real people on camera beat product graphics roughly 10x. Graphics lose people in about 2 seconds.
+2. Timely hooks work (Christmas).
+3. 20+ posts in one day (20 Dec) spread reach thin. Post less, post better.
+
+## Cadence
+- Instagram: 2 a day (12:00 and 21:00 Dubai), plus at most 1 extra "wildcard" a week at 16:00.
+- TikTok: max 3 a day (API limit), same videos 2 days after Instagram.
+- Never 10:00 or 18:00 (old Metricool posts until 26 Dec).
+
+## Weekly mix (14 Instagram posts)
+| slots | type | why |
+|---|---|---|
+| 5 | real footage edits (user's clips: masked character, hood pulls, fits outside) | best views and shares |
+| 3 | retention stories, 30-40 s (hook > loops > payoff > OUTCAST) | watch time |
+| 3 | proven viral formats: drop hype, "the only X you'll ever need", plain vs ours | 10+ viral examples each in the niche |
+| 2 | timely (Christmas, New Year, sale ending Jan 5 as the user posted it) | Christmas post did 954 |
+| 1 | WILDCARD: one video that looks like nothing else on the feed | stand out, test new shapes |
+
+## Rules for every video
+- First frame moves and has the hook written on it. No slow logo intros.
+- Real product only, real logo, no other brands, no invented prices, stats or scarcity.
+- Code only (no AI video). Kokoro voice is fine.
+- One clear ask: comment a number, or "link in bio".
+
+## Wildcard bank (one a week, never repeat a look)
+1. Character select screen: three fits as playable characters with stat bars, cursor picks one.
+2. Museum exhibit: the hoodie in a gallery frame with a placard, "Untitled (Stay Different), 2026".
+3. Wanted poster for the masked guy: "Last seen wearing...".
+4. Weather forecast for fits: "Dubai tonight: hoodie weather".
+5. Loading screen: "Downloading new fit... 99%" that glitches at 99.
+6. Receipt-free "outfit autopsy": a fit labelled like a diagram, part by part.
+7. Lost and found: "Found: one hoodie. Owner: probably different."
+8. Silent film: black and white, title cards, piano-free beat.
+9. Group chat leak, part 2 (the chat format got watched longest of the graphics).
+10. Split-screen "how you think it fits / how it fits" with the real clips.
+
+## Needed from the user (the one thing automation can't do)
+5-10 short clips a week of someone wearing the pieces (any phone video, vertical). Real footage is what's working. Without new clips the factory falls back to graphics and stories.
+
+## Review
+- Every night (analytics routine): log views and watch time per post.
+- Every Sunday: keep the top 2 types, drop the bottom one, write the change here.

@@ -37,3 +37,8 @@ If Buffer returns that TikTok error again: delete the failed TikTok post, push e
 
 ## AI label (20 Dec)
 If a schedule item has `aiGenerated: false` (real footage of the user, e.g. the mask skits v10-v12 and story s01), send `isAiGenerated: false` on both Instagram and TikTok. Otherwise keep `isAiGenerated: true` (code-drawn reels).
+
+## Content plan cadence (21 Dec, factory/plan/content-plan.md)
+- Instagram: 2 a day at 12:00 and 21:00 Dubai, plus at most one wildcard a week at 16:00. TikTok: max 3 a day.
+- `status: "parked"` means do not post on any channel. Skip it.
+- After scheduling new items, run `python3 factory/tools/reslot.py` only if you added items to its ORDER lists; otherwise pick the next free 12:00/21:00 IG slot and next free TikTok slot (3 a day) by hand.

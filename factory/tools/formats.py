@@ -489,6 +489,57 @@ def onlyone(t, P):
 FORMATS.update(drophype=drophype, onlyone=onlyone)
 
 
+def select(t, P):
+    """WILDCARD: game-style character select. Three fits as playable characters, cursor hops, one gets picked, stat bars fill."""
+    f = solid((24, 14, 10)); 
+    for y in range(0, H, 60): box(f, 0, y, W, y + 2, (60, 40, 30))
+    for x in range(0, W, 60): box(f, x, 0, x + 2, H, (60, 40, 30))
+    cards = P["cards"]; pick = P.get("pick", 1); T = P.get("pick_at", 3.6)
+    hops = P.get("hops", [0, 1, 2, 1, 0, 2, pick]); cur = hops[min(int(t / (T / len(hops))), len(hops) - 1)] if t < T else pick
+    say(f, P.get("title", "SELECT YOUR FIT"), W / 2, 200, 96, "yellow", font="mono", stroke=0)
+    if t < T: say(f, P.get("sub", "PLAYER 1"), W / 2, 300, 48, "white", font="mono", stroke=0, op=.5 + .5 * (int(t * 3) % 2))
+    if t < T + .25:
+        for k, (n, name, _) in enumerate(cards):
+            x = 190 + k * 350; on = k == cur
+            box(f, x - 160, 480, x + 160, 1080, "yellow" if on else (70, 50, 40), r=24)
+            box(f, x - 150, 490, x + 150, 1070, (40, 26, 20), r=20)
+            garment(f, n, x, 760, 280 * (1.08 if on else 1), 0, shadow=.3)
+            say(f, name, x, 1000, 44, "yellow" if on else "white", font="mono", stroke=0)
+        if t > T - .05: f += 255 * clamp(1 - (t - T) / .25) * .9
+        say(f, "< PRESS TO SELECT >", W / 2, 1250, 52, "white", font="mono", stroke=0, op=(int(t * 2.5) % 2))
+    else:
+        u = t - T; n, name, stats = cards[pick]
+        garment(f, n, W / 2, 820, 720 * (1 + .25 * clamp(1 - u / .4)), 0, shadow=.4)
+        say(f, name, W / 2, 400, 110, "yellow", font="mono", stroke=0, scale=pop(u / .35))
+        say(f, "SELECTED", W / 2, 510, 60, "white", font="mono", stroke=0, op=int(u * 4) % 2)
+        for k, (label, val) in enumerate(stats):
+            y = 1330 + k * 120; e = ease((u - .5 - k * .35) / .6)
+            put(f, text_img(label, 50, "white", "mono", 0), 110, y, anchor="l")
+            box(f, 470, y - 22, 970, y + 22, (70, 50, 40)); box(f, 470, y - 22, 470 + 500 * val / 100 * e, y + 22, "yellow")
+            say(f, str(int(val * e)), 1020, y, 44, "white", font="mono", stroke=0)
+    return f
+
+def letter(t, P):
+    """Timely: a typed 'Dear Santa' letter on paper. When a line that names a piece lands, that piece drops in below the letter."""
+    f = solid((205, 225, 238)); L = 84
+    box(f, 130, 160, 133, H - 120, (120, 120, 220))
+    cps = P.get("cps", 22); t0 = .3; y = 225; shown_g, g_at = None, 0
+    for k, (line, g) in enumerate(P["lines"]):
+        n = int(max(0, t - t0) * cps)
+        if n: put(f, text_img(line[:n], 50, (40, 40, 40), "mono", 0), 155, y, anchor="l")
+        box(f, 70, y + 38, W - 70, y + 40, (170, 190, 205))
+        done = t0 + len(line) / cps
+        if g and t >= done: shown_g, g_at = g, done
+        t0 = done + .35; y += L
+    if P.get("hook") and (not shown_g or t - g_at < .2):
+        say(f, P["hook"], W / 2, 1450, 72, "black", stroke=0, scale=pop(t / .3))
+    if shown_g:
+        u = t - g_at; garment(f, shown_g, W / 2, 1480 - 40 * (1 - ease(u / .4)), 640, -4, op=clamp(u * 5), shadow=.4)
+    return f
+
+FORMATS.update(select=select, letter=letter)
+
+
 if __name__ == "__main__":
     P = json.load(open(sys.argv[1]))[sys.argv[2]]; out = sys.argv[3]
     if len(sys.argv) > 4: cv2.imwrite(out, frame(P, float(sys.argv[4]))); sys.exit()

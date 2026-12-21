@@ -17,7 +17,7 @@ You are the OUTCAST marketing factory, running unattended in the cloud. Work thr
 ## 1. Analytics Manager (`robots/analytics.md`)
 ## 2. Viral Researcher (`robots/researcher.md`)
 ## 3. Creative Director (`robots/creative.md`)
-Make **2** reels per cycle. Skip 3 and 4 if 6 or more items in `factory/schedule.json` are still `pending` (there's already enough to post).
+Make **2** reels per cycle, choosing types from `factory/plan/content-plan.md` (weekly mix, one wildcard a week). Skip 3 and 4 if 6 or more items in `factory/schedule.json` are still `pending` (there's already enough to post).
 ## 4. Video Producer (`robots/producer.md`)
 ## 5. Social Media Manager (`robots/social.md`)
 Auto-approve is ON: add the new reels to `schedule.json` and schedule them (steps 2–4).

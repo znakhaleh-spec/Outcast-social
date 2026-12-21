@@ -1,0 +1,137 @@
+{
+ "w01": {
+  "fmt": "select",
+  "d": 11,
+  "bass": 58,
+  "pick_at": 4.2,
+  "pick": 0,
+  "cards": [
+   [
+    "hoodie_black_back",
+    "SHADOW",
+    [
+     [
+      "STEALTH",
+      99
+     ],
+     [
+      "NOISE",
+      12
+     ],
+     [
+      "DRIP",
+      94
+     ]
+    ]
+   ],
+   [
+    "hoodie_pink_back",
+    "ROSE",
+    [
+     [
+      "STEALTH",
+      20
+     ],
+     [
+      "NOISE",
+      88
+     ],
+     [
+      "DRIP",
+      91
+     ]
+    ]
+   ],
+   [
+    "hoodie_sand_back",
+    "DUNE",
+    [
+     [
+      "STEALTH",
+      64
+     ],
+     [
+      "NOISE",
+      40
+     ],
+     [
+      "DRIP",
+      89
+     ]
+    ]
+   ]
+  ],
+  "vo": [
+   [
+    0.2,
+    "Select your fit."
+   ],
+   [
+    4.3,
+    "Shadow. Stealth ninety nine."
+   ]
+  ],
+  "voice": "am_michael"
+ },
+ "t01": {
+  "fmt": "letter",
+  "d": 15,
+  "bass": 44,
+  "calm": true,
+  "cps": 20,
+  "lines": [
+   [
+    "Dear Santa,",
+    null
+   ],
+   [
+    "this year I don't want",
+    null
+   ],
+   [
+    "what everyone else has.",
+    null
+   ],
+   [
+    "no logo across my chest.",
+    "hoodie_black_front"
+   ],
+   [
+    "no trend that dies by March.",
+    null
+   ],
+   [
+    "just this.",
+    "hoodie_black_back"
+   ],
+   [
+    "and maybe the pink one.",
+    "hoodie_pink_back"
+   ],
+   [
+    "- stay different",
+    "stay-different-back"
+   ]
+  ],
+  "vo": [
+   [
+    0.3,
+    "Dear Santa. This year I don't want what everyone else has."
+   ],
+   [
+    4.2,
+    "No logo across my chest. No trend that dies by March."
+   ],
+   [
+    7.6,
+    "Just this."
+   ],
+   [
+    8.5,
+    "And maybe the pink one."
+   ]
+  ],
+  "voice": "af_heart",
+  "hook": "POV: a small streetwear\nbrand writes to Santa"
+ }
+}
