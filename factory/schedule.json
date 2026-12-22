@@ -570,5 +570,17 @@
   "status": "pending",
   "posts": {},
   "aiGenerated": true
+ },
+ {
+  "id": "story-2026-12-23",
+  "format": "IG story + link sticker",
+  "file": "factory/sales/cards/02_pick_hoodie.png",
+  "caption": "Pick your hoodie. Sale ends 5 Jan. Tap the link.",
+  "dueAt": "2026-12-23T20:30:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2a237a57f52dcb1109bcb7"
+  },
+  "aiGenerated": false
  }
 ]
