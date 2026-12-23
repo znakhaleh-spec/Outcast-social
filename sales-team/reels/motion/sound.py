@@ -142,4 +142,53 @@ pink=lambda p:groove(p,136,11,0,19,(6,7),[36,34,36,41],[(60,63,67),(58,62,65),(6
 desert=lambda p:groove(p,110,11.6,4,16,(),[33,33,29,31],[Am,(57,62,65),F_,G_],'half',[('sand',0,1.6),('riser',2,.6),('whoosh',.2,.6),('boom',4,1.2),('crash',4,.9),('whoosh',4.85,.8),('whoosh',5.85,.8),('whoosh',6.85,.8),('sand',7.8,2),('whoosh',7.9,1.2),('whoosh',9.8,1),('boom',10,.8),('tear',11.75,.9),('boom',12,1),('boom',13,.6),('glint',14,.7)],False)
 week=lambda p:groove(p,124,10.4,0,15,(7,),[36,41,43,36],[C_,(57,60,65),(59,62,67),C_],'house',[('scratch',i+.84,1.4) for i in R(7)]+[('thud',i,.4) for i in R(7)]+[('scratch',7+i*.12,1) for i in R(7)]+[('boom',8,1.1),('crash',8,.8)]+[('whoosh',7.9+i*.5,.6) for i in R(8)]+[('boom',12,.9)]+[('pop',12+i*.14,.7) for i in R(7)],False)
 nofit=lambda p:groove(p,132,9.9,7,15,(),[33,29,31,28],[Am,F_,G_,(56,59,64)],'half',[('click',i*.25,1.6) for i in R(12)]+[('thud',i,.6) for i in R(3)]+[('whoosh',2.6,.7),('boom',3,.8),('whoosh',3.7,.7),('boom',4,.9),('riser',4.6,.8),('boom',7,1.3),('crash',7,1),('whoosh',8.85,1),('tear',9.7,1),('whoosh',10.85,1),('tear',11.75,1),('boom',12,.9),('boom',12.5,.8),('boom',13,.9)],True)
+# 8-bit voices for the two game reels, and the card pack
+def sq(m,d,duty=.5,v=.16): t=T(d); return np.where((hz(m)*t)%1<duty,1.,-1.)*np.minimum(1,t/.002)*np.minimum(1,(d-t)/.004)*(.35+.65*np.exp(-t/(d*.6)))*v
+def tri(m,d): t=T(d); return (2*np.abs(2*((hz(m)*t)%1)-1)-1)*np.minimum(1,(d-t)/.01)*.42
+def nz(d=.05): t=T(d); return np.repeat(r.choice([-1.,1.],int(t.size/6)+1),6)[:t.size]*np.exp(-t/(d*.35))*.2
+def seq(ms,d,duty=.25,v=.2): return np.concatenate([sq(x,d,duty,v) for x in ms])
+def jump(): t=T(.2); return np.sign(np.sin(2*np.pi*np.cumsum(260+900*(t/.2)**1.5)/SR))*np.minimum(1,(.2-t)/.05)*.15
+def coin(): return np.concatenate([sq(83,.07,.5,.2),sq(88,.42,.5,.2)])
+def chip(m,B,b0,b1,mel,ba,kick_=True):
+    for b in range(b0,b1):
+        for j in range(4):
+            n=mel[((b-b0)*4+j)%len(mel)]
+            if n: m.add(sq(n,B/4*.9,.25,.13),(b+j/4)*B,1,.2)
+            m.add(nz(.03 if j%2 else .06),(b+j/4)*B,.6 if j%2==0 else .3,-.2)
+        R=ba[(b-b0)//2%len(ba)]
+        for o,n in ((0,0),(.5,12),(.75,7)): m.add(tri(R+n,B*.24),(b+o)*B,.9)
+        if kick_: m.k(b*B,.75)
+        if b%2: m.add(nz(.16),b*B,1.3); m.add(clap(),b*B,.35,fx=True)
+MEL=[72,0,76,79,0,76,72,0,74,0,77,81,0,77,74,0,76,0,79,83,0,79,76,0,77,81,84,81,79,77,76,74]
+def pixel(p):
+    B=60/140; m=Mix(17*B+3.5); a=lambda x,b,g=1,**k: m.add(x,b*B,g,fx=True,**k)
+    chip(m,B,0,9,MEL,[48,50,52,53]); a(seq([60,64,67,72],.055),0,1)
+    for i in range(6): a(jump(),2.55+i,.9); a(coin(),3+i,1); a(kick(),3+i,.5)
+    a(tear(.2),8.6,1)
+    for i in range(4): a(boom(),9+i,.7+.1*i); a(seq([60+i*3,64+i*3,67+i*3,72+i*3,76+i*3],.06),9+i,1.2); [a(nz(.05),9+i+j/8,.5+.1*i) for j in range(8)]
+    a(riser(2*B),11,.7); a(boom(),13,1.2); a(crash(),13,1)
+    Ch=[(60,64,67),(65,69,72)]
+    for b in range(13,17): m.k(b*B); m.add(e808([36,41][(b-13)//2],B*.9),b*B,.7); a(clap(),b,.7) if b%2==0 else None; [m.add(stab(Ch[(b-13)//2],.2,3200),(b+o)*B,1.4) for o in(.5,.75)]; [a(hat(),b+j/4,.5) for j in range(4)]; [m.add(sq(MEL[((b-13)*4+j)%16] or 72,B/4*.8,.25,.1),(b+j/4)*B,1) for j in range(4)]
+    a(boom(),17,1); m.add(stab((60,64,67,72),1.8,2600),17*B,1.6); m.add(bass(36,1.4),17*B,.7); end(m,17*B-.22); m.save(p)
+def select(p):
+    B=60/128; m=Mix(18*B+3.5); a=lambda x,b,g=1,**k: m.add(x,b*B,g,fx=True,**k); mel=[69,0,72,76,0,76,74,72,67,0,71,74,0,74,72,71,65,0,69,72,0,72,71,69,64,68,71,76,0,71,68,64]
+    a(boom(),0,.8); a(seq([57,60,64,69,72,76],.05),0,1); [a(sq(81,.06,.5,.12),i*.5,.8) for i in range(3)]; a(coin(),1.5,1.1)
+    chip(m,B,2,14,mel,[45,43,41,40])
+    for i in range(5): a(whoosh(.3),1.8+2*i,.6); a(seq([72+i*2,79+i*2],.05),2+2*i,1.3); a(boom(),2+2*i,.5); a(whoosh(.25),3+2*i,.7); [a(sq(60+j*3+i,.03,.5,.12),2.15+2*i+j*.07,.7) for j in range(9)]
+    for i in range(10): a(sq(84-(i%5)*2,.04,.5,.16),12+i/7,1)
+    a(riser(B*1.6),12.3,.6); a(boom(),14,1.3); a(crash(),14,1); a(seq([69,73,76,81,85,88],.06),14,1.5)
+    for b in range(14,18): m.k(b*B); m.add(e808([33,29][(b-14)//2],B*.9),b*B,.8); a(clap(),b,.8) if b%2 else None; [a(hat(),b+j/4,.55) for j in range(4)]; [m.add(lead([69,72,76,72][j],.14),(b+j/4)*B,.9) for j in range(4)]
+    a(boom(),15,.8); a(pop(76),15,.8); a(whoosh(.45),16,1); a(boom(),18,.9); a(crash(),18,.5); m.add(stab((57,60,64,69),1.8,2200),18*B,1.6); m.add(bass(33,1.4),18*B,.7); end(m,18*B-.22); m.save(p)
+def cards(p):
+    B=.5; m=Mix(16*B+3.5); a=lambda x,b,g=1,**k: m.add(x,b*B,g,fx=True,**k); crinkle=lambda d:flt(r.normal(size=int(SR*d))*np.repeat(r.random(int(d*200)+1)>.55,221)[:int(SR*d)],'high',3000)*.35; rip=lambda:flt(r.normal(size=int(.38*SR)),'band',[900,7500])*(.5+.5*np.sign(np.sin(2*np.pi*70*T(.38))))*np.sin(np.pi*T(.38)/.38)**.6*.9
+    a(whoosh(.35),0,.7); [ (a(kick(),i,.8),a(crinkle(.3),i,1)) for i in range(3)]; a(rip(),3,1.3); a(riser(.9),2.2,.6); a(glint(),3.3,.8)
+    Ch=[Am,F_,C_,G_]; Ro=[33,29,36,31]; a(boom(),4,1.2); a(crash(),4,.9)
+    for b in range(4,16):
+        q=(b//4-1)%3; C=Ch[(b-4)//2%4]; m.k(b*B,.9); a(clap(),b,.7) if b%2 else None
+        for o,n,d in((0,0,.3),(.5,12,.12),(.75,0,.12)): m.add(bass(Ro[(b-4)//2%4]+n,d),(b+o)*B,.8)
+        for j in range(4): a(hat(.05 if j==2 else .018),b+j/4,.55 if j%2==0 else .3); m.add(pluck(C[(b+j)%3]+12,.25),(b+j/4)*B,.38,.3*(-1)**j)
+        m.add(stab(C,.2,2600),(b+.5)*B,1.2)
+    for i in range(5): t=4+1.6*i; a(whoosh(.3),t-.1,1); a(kick(),t,.5); a(pop(64+i*3),t+.8,.8); a(glint(),t+.8,.55)
+    for i in range(5): a(whoosh(.2),12+i*.16,.5); a(pop(60+i*4),12.2+i*.16,.8)
+    a(glint(),13.6,.9); a(boom(),12,.7); a(boom(),16,.9); a(crash(),16,.5); m.add(stab((57,60,64,69),1.8,2200),16*B,1.6); m.add(bass(33,1.4),16*B,.7); end(m,16*B-.22); m.save(p)
 globals()[sys.argv[1]](sys.argv[2])

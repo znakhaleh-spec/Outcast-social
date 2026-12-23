@@ -4,6 +4,7 @@ const { createCanvas, loadImage, GlobalFonts } = require(ROOT + '/node_modules/@
 const { spawn } = require('child_process'), fs = require('fs');
 const I = '/usr/share/fonts/opentype/inter/InterDisplay-';
 for (const [k, f] of [['Blk', 'Black'], ['Xb', 'ExtraBold'], ['Sb', 'SemiBold']]) GlobalFonts.registerFromPath(I + f + '.otf', k);
+GlobalFonts.registerFromPath('/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf', 'Mono');
 const W = 1080, H = 1920, FPS = 30, cv = createCanvas(W, H), c = cv.getContext('2d'), IMG = {};
 const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), lerp = (a, b, u) => a + (b - a) * u;
 const pr = (t, a, d) => cl((t - a) / d);
