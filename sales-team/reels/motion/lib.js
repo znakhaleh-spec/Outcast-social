@@ -102,7 +102,7 @@ function glow(n, x, y, w, rot, col, blur, o = {}) { const h = w * IMG[n].height 
 async function run(dur, scene, names) {
   const N = Math.round(dur * FPS); if (process.argv[2] === 'len') return console.log(N);
   await load(names); const out = process.argv[2], seg = process.argv[3] === 'seg', ts = !seg && process.argv[3], F0 = +process.argv[4], F1 = Math.min(N, +process.argv[5]);
-  if (ts) { const L = ts.split(',').map(Number), k = .3, sheet = createCanvas(W * k * L.length, H * k), s = sheet.getContext('2d'); L.forEach((t, i) => { c.setTransform(1, 0, 0, 1, 0, 0); scene(t); s.drawImage(cv, i * W * k, 0, W * k, H * k); }); fs.writeFileSync(out, sheet.toBuffer('image/png')); return; }
+  if (ts) { const L = ts.split(',').map(Number), k = +process.env.K || .3, sheet = createCanvas(W * k * L.length, H * k), s = sheet.getContext('2d'); L.forEach((t, i) => { c.setTransform(1, 0, 0, 1, 0, 0); scene(t); s.drawImage(cv, i * W * k, 0, W * k, H * k); }); fs.writeFileSync(out, sheet.toBuffer('image/png')); return; }
   const SUB = 12, p = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', '' + FPS, '-i', '-',
     '-vf', 'noise=alls=3:allf=t,scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const acc = new Uint16Array(W * H * 4), buf = Buffer.alloc(W * H * 4);
