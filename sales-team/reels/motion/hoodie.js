@@ -36,7 +36,7 @@ function sand(t) {
       else { const q = pr(t, x / W * .28 + a * .22, .62), u = 1 - E.io(q); px = x + 1250 * u * (.6 + b); py = y + u * (420 * (e - .35) + 90 * Math.sin(x * .02 + t * 7)); al = 1 - u * .25; }
       c.globalAlpha = al; const z = 6.2 - 1.8 * a; c.fillRect(px, py, z, z); } c.globalAlpha = 1; }
   if (solid > 0 && blow <= 0) text('SAND', SX, SY, SZ, col, { ls: -.03, a: solid });
-  const lw = 275, lh = lw * 786 / 2118, { IMG } = require('./lib.js'); c.save(); c.globalAlpha = E.soft(pr(t, 1, .4)); c.drawImage(IMG.logo_white, X(52), Y(1365) - lh / 2, lw, lh); c.restore();
+  const lw = 275, { IMG } = require('./lib.js'), lh = lw * IMG.logo_white.height / IMG.logo_white.width; c.save(); c.globalAlpha = E.soft(pr(t, 1, .4)); c.drawImage(IMG.logo_white, X(52), Y(1365) - lh / 2, lw, lh); c.restore();
   text('Classic Hoodie', X(667), Y(1385), 46, '#fff', { f: 'Sb', ls: -.01, mask: 1, each: up(t, 1.0, 46, .014) });
 }
 function pick(t) {                                                       // Pick your side.
