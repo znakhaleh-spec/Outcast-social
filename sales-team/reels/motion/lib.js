@@ -70,7 +70,7 @@ async function run(dur, scene, names) {
   await load(names); const out = process.argv[2], seg = process.argv[3] === 'seg', ts = !seg && process.argv[3], F0 = +process.argv[4], F1 = Math.min(N, +process.argv[5]);
   if (ts) { const L = ts.split(',').map(Number), k = .3, sheet = createCanvas(W * k * L.length, H * k), s = sheet.getContext('2d'); L.forEach((t, i) => { c.setTransform(1, 0, 0, 1, 0, 0); scene(t); s.drawImage(cv, i * W * k, 0, W * k, H * k); }); fs.writeFileSync(out, sheet.toBuffer('image/png')); return; }
   const SUB = 8, p = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', '' + FPS, '-i', '-',
-    '-vf', 'noise=alls=3:allf=t', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    '-vf', 'noise=alls=3:allf=t,scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const acc = new Uint16Array(W * H * 4), buf = Buffer.alloc(W * H * 4);
   for (let f = F0; f < F1; f++) { acc.fill(0); for (let k = 0; k < SUB; k++) { c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; scene((f + k / SUB * .55) / FPS); const d = cv.data(); for (let i = 0; i < acc.length; i++) acc[i] += d[i]; }
     for (let i = 0; i < acc.length; i++) buf[i] = acc[i] >> 3; if (!p.stdin.write(Buffer.from(buf))) await new Promise(r => p.stdin.once('drain', r)); }
