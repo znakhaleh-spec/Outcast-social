@@ -238,4 +238,29 @@ def souls(p):
         n(stab((k+24,k+27 if i//2 in(0,1,4) else k+28,k+31),.3,3000),t+i*B,1.1)
     for i in range(7): a(pop([74,64,69,70,72,67,60][i]+12),17.55+i*.07,.6,pan=.4*(-1)**i)
     a(boom(),17.5,.8); a(whoosh(.4),19.2,.9); a(boom(),19.5,1); a(crash(),19.5,.6); m.add(stab((60,63,67,72),1.8,2400),19.5,1.6); m.add(bass(36,1.4),19.5,.7); end(m,19.28); m.save(p)
+def cow(m,d=.32): t=T(d); f=hz(m); x=np.sign(np.sin(2*np.pi*f*t))+.8*np.sign(np.sin(2*np.pi*f*1.482*t)); return np.tanh(flt(x,'band',[max(200,f*.7),min(9000,f*6)])*1.6)*env(t,.001,d*.36)*np.minimum(1,(d-t)/.02)*.3
+def choir(ms,d): t=T(d); return sum(flt(((hz(m)*(1+e)*t+.3*k)%1)*2-1,'low',950) for m in ms for k,e in enumerate((-.006,0,.005)))*np.minimum(1,t/.05)*np.minimum(1,(d-t)/.12)*.07
+def toll(m=41): t=T(2.4); return sum(np.sin(2*np.pi*hz(m)*q*t)*np.exp(-t*(.9+q*.45))*g for q,g in ((1,.6),(2,.5),(2.4,.4),(3.01,.3),(4.2,.25),(5.4,.15)))*np.minimum(1,t/.002)*.6
+def sins(p):
+    """Dark, heavy original track in F minor for the seven sins reel: 75 BPM, hits on every white flash, cowbell riff written for this reel."""
+    m=Mix(23.9); a=lambda x,t,g=1,**k: m.add(x,t,g,fx=True,**k); n=lambda x,t,g=1,pan=0: m.add(x,t,g,pan); st=.2
+    a(toll(),0,1); a(boom(),0,.8); a(toll(44),.8,.9); a(boom(),.8,.8); n(choir((41,48,56),1.6),0,1); a(riser(.75),.85,.8); [a(tear(.05),.8+i*.114,.4) for i in range(6)]
+    root=[29,25,32,27,29,25,24]; third=[(41,44,48),(37,41,44),(44,48,51),(39,43,46),(41,44,48),(37,41,44),(36,40,43)]
+    riff=[[72,0,72,75,0,72,79,77,0,75,72,70],[73,0,72,73,0,68,80,0,77,75,73,72],[75,0,75,79,0,75,82,80,0,79,75,72],[70,0,70,74,0,77,79,0,77,74,70,67]]
+    for i in range(7):
+        t=1.6+2.4*i; k=root[i]; R=riff[(0,1,2,3,0,1,3)[i]] if i<6 else [72,0,67,0,76,0,79,76,0,72,70,67]
+        a(crash(),t,.55 if i%2 else .8)
+        for h in (0,.8): a(boom(),t+h,.75); a(whoosh(.22),t+h-.14,.5); m.k(t+h,1)
+        for h in (.5,1.3,1.6,2.0): m.k(t+h,.85)
+        for h in (.4,1.2,1.8,2.2): a(clap(),t+h,.85); a(nz(.09),t+h,.35)
+        for h,d in ((0,.48),(.5,.28),(.8,.48),(1.3,.28),(1.6,.38),(2.0,.36)): n(np.tanh(1.7*e808(k+(12 if h==1.3 else 0),d)),t+h,.95)
+        for j in range(24): a(hat(.05 if j%4==2 else .014),t+j*.1,.5 if j%2==0 else .27,pan=.25*(-1)**j)
+        for j,x in enumerate(R):
+            if x: n(cow(x),t+j*st,1.25,.22*(-1)**j); n(cow(x-12,.2),t+j*st,.45)
+        n(choir([x+12 for x in third[i]],2.38),t,1.05)
+        a(shot(),t+1.6,.4); a(shot(),t+2.0,.4); a(whoosh(.3),t+2.12,.7)
+    t=18.4; a(boom(),t,1.2); a(crash(),t,1); a(toll(41),t,.8); n(choir((53,56,60,65),2),t,1.2); n(e808(29,1.2),t,.9)
+    for i in range(7): a(pop(65+[0,3,5,7,10,12,15][i]),t+.05+i*.06,.5,pan=.4*(-1)**i)
+    for i in range(5): a(kick(),t+i*.4,.7)
+    a(riser(.8),t+1.2,.7); t=20.4; a(boom(),t,1.2); a(crash(),t,.8); n(stab((53,56,60,65),2,1800),t,1.6); n(e808(29,1.8),t,.8); a(toll(41),t,.5); end(m,t-.22); m.save(p)
 globals()[sys.argv[1]](sys.argv[2])
