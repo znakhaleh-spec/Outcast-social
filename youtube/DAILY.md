@@ -1,0 +1,52 @@
+# Daily "In this town" Roblox-style story for YouTube
+
+One new video every day on the user's channel **Crazy Town Creations** (`UCg0by8lEIhhwyRSUtwaIukA`). The user asked for this on 24 Dec 2026: "every single day you make at least one Roblox story video and then you post it onto YouTube", in the same style as their older videos.
+
+## Rules
+- These videos go to **YouTube only**. Never Instagram, TikTok or Pinterest. Never OUTCAST, a shop, a logo or a product in them.
+- Made with this code only. No AI image or video generators. Spend nothing: if any tool asks for payment, an upgrade or a new plan, stop and report it.
+- One upload per Dubai date, never two. No upload if a check below fails: report it instead.
+- Every story is new and made up by you. No real people, brands, songs or known characters. Do not claim to be Roblox or show its logo.
+- Family friendly and kind: nobody is hurt, no weapons, no scary gore, no dangerous stunts a child might copy, no jokes about looks, skin, religion or money problems.
+- Work and push only on branch `claude/loving-feynman-ruzumi`. Never touch `main` or `media`, no pull requests.
+
+## Steps (about 25 minutes)
+1. `D=$(TZ=Asia/Dubai date +%F)`. If `log.json` already has an entry for D **with a `youtube` link**, stop: today is done. If it has an entry for D with only `uploading: true`, an earlier run may have uploaded: look at the channel feed (step 8) and do not upload again unless the title is certainly not there after 10 minutes.
+2. `W=/tmp/town; ./engine/setup.sh $W` (from this folder).
+3. If `videos/$D.mp4` already exists, it was made and checked before: go to step 6. If `stories/$D.json` exists, use it. If not, write it (see below). Read `log.json` first and do not repeat a rule, twist or ending already used.
+4. `./engine/make.sh stills stories/$D.json $W`, then **look at** every `$W/sheet*.jpg` (Read tool). One picture per shot, in order. Fix and redraw until each is clearly right: nobody cut off or hidden, the picture shows what the words say, sizes make sense, captions do not cover a face.
+5. `./engine/make.sh video stories/$D.json $W videos/$D.mp4` in the background (about 8 minutes).
+6. Check: `./engine/check.sh videos/$D.mp4 stories/$D.json $W` must end in `ALL OK`, and look at `$W/check.jpg`.
+7. Remove videos older than 3 days from `videos/`, add `{"date","title","rule","ending","uploading":true}` to `log.json`, commit and push story, video and log.
+8. Upload with the Zapier connector: app `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video` (use `inspect_zapier_actions` once if needed). Params: `title`, `description`, `tags` from the story; `video` = `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/loving-feynman-ruzumi/youtube/videos/$D.mp4`; `privacy_status` "public"; `category_id` "1"; `made_for_kids` false; `default_language` and `default_audio_language` "en". First open the raw URL with `curl -sI` and wait for 200. If the call errors or times out, **do not call it again** until the feed shows the title is not there: `curl -s "https://www.youtube.com/feeds/videos.xml?channel_id=UCg0by8lEIhhwyRSUtwaIukA"`. Keep Zapier calls to 3 a day: the free plan has a small monthly limit.
+9. Check the link opens (`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=ID` gives 200 and the channel name). Put `youtube` (the /shorts/ link) in the log entry, remove `uploading`, commit and push.
+10. Last message to the user, in plain short words: the title and the link, or what went wrong and the one thing they need to do.
+
+## The story recipe (from the user's best video, 1.2K views)
+150 to 185 words, which gives 42 to 55 seconds, never over 59. Short sentences, first person, told by a kid.
+1. **Rule**, in the first 3 seconds: "In this town, every time you ..., ... ." One everyday habit, one silly thing you can SEE (size, floating, colour, things appearing). The first shot is the town from above, then the rule happening.
+2. Small example, big example.
+3. Two or three townspeople who broke the rule, each with a visual joke (mayor, dad, grandma, teacher, baker).
+4. "Me? I never ..."
+5. Then one day it goes too far: the whole town has the problem. Use `musicTense`.
+6. The kid fixes it with something kind and simple, shown in 2 or 3 quick shots.
+7. Everybody cheers. "Now everybody ..."
+8. Last line is a small joke that breaks the rule again: "Except my dad. He ..."
+
+Title: `In this town, <rule> 😳` (under 90 letters). Description: 2 or 3 story lines that stop before the ending, a question for the comments, then `#inthistown #roblox #shorts`.
+
+## Story file
+Copy the shape of `stories/2026-12-25.json`. Top: `title, description, tags, voice` (am_puck), `musicTense` [first line, last line], `tail` (seconds held at the end), `cast` (new people: `{"like":"friend","hairc":"#..."}`), `lines`.
+Line: `say`, `key` (words shown in yellow), `pause`, `shots` (1 to 3; aim for a new shot every 1.5 to 2.5 seconds, 24 to 32 in all).
+Any number can be `[from, to]` to move during the shot.
+- **Shot**: `place`, `cam`, `cast`, `props`, `len` (share of the line), `sfx`, `sfxAt` (0 to 1), `fx`, `night` (0 to 1), `focus` (follow one person), `lookX`, `lookY` (height to aim at), `dist` (0.5 = twice as near), `up`, `orbit`, `push`, `pull`, `shake`, `crop`, `capY`.
+- **place**: street home hall school shop bedroom beach park square playground sky void
+- **cam**: close face mid full wide low high top aerial side. Groups are framed by themselves. For tiny people use `full` with `dist` about 0.5 and `lookY` at their height (an adult is 5.3 tall, times `size`).
+- **cast**: `who, x, y, z, pose, face` (or two faces `["bored","shocked"]`), `talk` (mouth moves), `size`, `head`, `headTall`, `headWide`, `wide`, `tall`, `turn`, `spin`, `float`, `shake`, `pop`, `tint` (head colour), `hold` (prop), `wear` (props on the head: `{"name":"plant","pos":[0,1.2,0],"scale":0.8}`, or `"on":"body"`), `look` (change clothes), `extra` (ignore when framing).
+- **who**: kid dad mom grandma grandpa mayor friend girl bully teacher baker police doctor farmer boss v1 v2 v3 v4 v5 v6
+- **pose**: stand wave cheer shrug point hold think talk run walk sit panic sad dance lie fly carry hug cry cover
+- **face**: happy smile neutral worried shocked scared sad cry angry smug bored laugh grin sleepy love dizzy money sick
+- **hair**: none swoop short long pony bun puffs curly spiky. **hat**: none top cap flat chef police beanie crown party helmet bow headband. **shirt**: plain stripes stars hoodie suit floral apron overalls police heart coat (colours `a`, `b`, `hairc`, `hatc`, `legs`, `shoes`, `skin`)
+- **props**: car bus phone umbrella sofa bed table chair desk tv book clock trophy coin cash gift cake pizza icecream burger apple ball balloon bucket broom rope key camera mic ladder door crown box letter heart star bulb bomb rocket dog cat egg chicken cloud sun moon rock cone lamp cage tree plant, plus sign, banner and screen with `text`. Each takes `x, y, z, scale, turn, spin, rx, rz, color, pop, fall, float`.
+- Anything else: `{"make":[{"shape":"box","size":[2,1,1],"pos":[0,0.5,0],"color":"#f00"}, ...]}` with box [w,h,d], ball [r], cyl [top r, bottom r, height], cone [r, h], ring [r, thickness], `rot`, `glow`.
+- **sfx**: pop whoosh boing grow shrink thud ding magic sad crowd rumble splash alarm phone zap cash step gasp door. **fx**: confetti rain flash lines
