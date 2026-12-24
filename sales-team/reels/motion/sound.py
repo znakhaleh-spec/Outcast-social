@@ -191,4 +191,51 @@ def cards(p):
     for i in range(5): t=4+1.6*i; a(whoosh(.3),t-.1,1); a(kick(),t,.5); a(pop(64+i*3),t+.8,.8); a(glint(),t+.8,.55)
     for i in range(5): a(whoosh(.2),12+i*.16,.5); a(pop(60+i*4),12.2+i*.16,.8)
     a(glint(),13.6,.9); a(boom(),12,.7); a(boom(),16,.9); a(crash(),16,.5); m.add(stab((57,60,64,69),1.8,2200),16*B,1.6); m.add(bass(33,1.4),16*B,.7); end(m,16*B-.22); m.save(p)
+def bell(m,d=1.6): t=T(d); f=hz(m); return (np.sin(2*np.pi*f*t)*np.exp(-t/.6)+.4*np.sin(2*np.pi*f*2.76*t)*np.exp(-t/.18))*np.minimum(1,t/.003)*np.minimum(1,(d-t)/.05)*.3
+def twang(m,d=.6):
+    n=int(SR/hz(m)); b=r.uniform(-1,1,n); o=np.empty(int(SR*d))
+    for i in range(0,o.size,n): o[i:i+n]=b[:o[i:i+n].size]; b=.5*(b+np.roll(b,1))*.995
+    return o*np.minimum(1,(d-T(d)[:o.size])/.03)*.5
+def shot(): t=T(.3); return np.tanh(flt(r.normal(size=t.size),'low',3800)*env(t,.0005,.05)*3)*.6
+def souls(p):
+    """Seven short original themes, one per trait, 2 s each. All melodies written for this reel."""
+    m=Mix(23); a=lambda x,t,g=1,**k: m.add(x,t,g,fx=True,**k); n=lambda x,t,g=1,pan=0: m.add(x,t,g,pan)
+    for i in range(9): a(sq([62,64,66,67,69,71,73,74,76][i],.05,.5,.13),i*.111,.9)          # intro: hearts circling
+    for i in range(4): n(bass(38,.3),i*.5,.7); a(kick(),i*.5,.7); a(nz(.05),i*.5+.25,.7)
+    a(riser(.9),1.1,.6)
+    def talk(t,k,c): [a(sq(m0,.022,.5,.09),t+i*.035,1) for i,m0 in enumerate([c]*k)]
+    for i,(k,c_) in enumerate(((8,78),(7,64),(9,72),(12,67),(8,77),(7,69))): talk(2+2*i,k,c_); i and a(tear(.09),1.9+2*i,.5)
+    t=2                                                                                       # PATIENCE: slow bells, D
+    for x in (50,57,62,66): n(tri(x,2)*np.minimum(1,T(2)/.5),t,.38)
+    for o,x in ((0,78),(.5,73),(1,76),(1.75,69)): n(bell(x),t+o,1.5,.3 if o%1 else -.3); n(bell(x-12),t+o,.6)
+    t=4; B=.4                                                                                 # BRAVERY: gallop and fanfare, E minor
+    a(boom(),t,.7); a(whoosh(.4),t-.1,.9)
+    for i in range(5): a(kick(),t+i*B,.9); a(clap(),t+(i+.5)*B,.6); [n(bass(x,.12),t+(i+o)*B,.8) for o,x in ((0,40),(.5,40),(.75,47))]; [a(nz(.03),t+(i+j/4)*B,.6) for j in range(4)]
+    for o,x,d in ((0,71,.5),(.75,71,.25),(1,76,.75),(2,79,.5),(2.5,78,.5),(3,74,1),(4,83,.9)): n(sq(x,d*B,.25,.24),t+o*B); n(sq(x-5,d*B,.5,.12),t+o*B)
+    t=6                                                                                       # INTEGRITY: two mirrored voices, A flat
+    a(boom(),t+.22,.6)
+    for i,x in enumerate((68,72,75,77,80,77,75,72)): n(pluck(x+0,.4),t+i*.25,.85,-.6); n(pluck(136-x,.4),t+i*.25,.8,.6)
+    for i,x in enumerate((44,41,37,39)): n(tri(x,.48),t+i*.5,.9); a(kick(),t+i*.5,.6); a(hat(),t+i*.5+.25,.8)
+    t=8                                                                                       # PERSEVERANCE: three falls, always one step higher
+    for q in (.15,.6,1.05): a(boom(),t+q,.55); a(shot(),t+q,.35)
+    for i in range(16): n(sq([55,58,62,58][i%4]+[0,2,4,7][i//4],.11,.25,.17),t+i*.125,1,.3*(-1)**i); n(bass([31,33,35,38][i//4],.1),t+i*.125,.55) if i%2==0 else None
+    for i,x in enumerate((74,77,79,82,86)): n(lead(x,.3),t+[0,.45,.9,1.4,1.7][i],.9)
+    t=10; B=1/3                                                                               # KINDNESS: a small waltz, F
+    for i in range(6): n(tri([41,57,60,46,58,62][i],.3),t+i*B,.8 if i%3==0 else .4); a(hat(),t+i*B,.3)
+    for o,x in ((0,81),(1,79),(1.5,77),(2,72),(3,74),(4,77),(5,79),(5.5,84)): n(bell(x,.9),t+o*B,1.2,.2); n(pluck(x-12,.4),t+o*B,.6,-.2)
+    t=12                                                                                      # JUSTICE: twangy strings and four shots, A minor
+    for o,x in ((0,57),(.25,64),(.375,63),(.5,64),(.75,67),(1,69),(1.25,67),(1.5,60),(1.75,59)): n(twang(x),t+o,1.2,-.15); n(twang(x-12),t+o,.6,.2)
+    for i in range(4): n(bass([33,33,31,28][i],.2),t+i*.5,.8); a(kick(),t+i*.5,.6); a(shot(),t+.5+i*.25,.8,pan=.5*(-1)**(i+1)); a(clap(),t+i*.5+.25,.3)
+    t=14                                                                                      # DETERMINATION: heartbeat, break, silence, all in
+    a(kick(),t,1); a(kick(),t+.16,.6); a(tear(.08),t+.32,1); a(shot(),t+.32,.7); a(glint(),t+.95,.5); a(riser(.38),t+.72,.6)
+    t=15.1; B=.4; a(boom(),t,1.3); a(crash(),t,1); talk(t,13,60)
+    R=[36,36,39,34,41,43]; M=[72,0,75,79,0,77,75,0,74,0,75,70,0,72,74,75,79,0,84,82,0,79,77,79]
+    for i in range(11):
+        k=R[i//2]; m.k(t+i*B,.95); a(clap(),t+(i+.5)*B,.75); n(e808(k,B*.6),t+i*B,.6); n(bass(k+12,.1),t+(i+.5)*B,.7); n(bass(k,.1),t+(i+.75)*B,.7)
+        for j in range(4):
+            a(hat(),t+(i+j/4)*B,.55); x=M[(i*4+j)//2%24] if (i*4+j)%2==0 else 0
+            if x: n(sq(x,.17,.25,.22),t+(i+j/4)*B); n(lead(x,.17),t+(i+j/4)*B,.7)
+        n(stab((k+24,k+27 if i//2 in(0,1,4) else k+28,k+31),.3,3000),t+i*B,1.1)
+    for i in range(7): a(pop([74,64,69,70,72,67,60][i]+12),17.55+i*.07,.6,pan=.4*(-1)**i)
+    a(boom(),17.5,.8); a(whoosh(.4),19.2,.9); a(boom(),19.5,1); a(crash(),19.5,.6); m.add(stab((60,63,67,72),1.8,2400),19.5,1.6); m.add(bass(36,1.4),19.5,.7); end(m,19.28); m.save(p)
 globals()[sys.argv[1]](sys.argv[2])
