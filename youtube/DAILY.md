@@ -1,24 +1,28 @@
-# Daily "In this town" Roblox-style story for YouTube
+# Two "In this town" Roblox stories a day for YouTube
 
-One new video every day on the user's channel **Crazy Town Creations** (`UCg0by8lEIhhwyRSUtwaIukA`). The user asked for this on 24 Dec 2026: "every single day you make at least one Roblox story video and then you post it onto YouTube", in the same style as their older videos.
+**Two** new videos every day, from 25 Dec 2026, on the user's channel **Crazy Town Creations** (`UCg0by8lEIhhwyRSUtwaIukA`). The user asked for this on 24 Dec 2026: "every single day you make at least one Roblox story video and then you post it onto YouTube", in the same style as their older videos. Then, the same day: "make 2 videos per day for YouTube", "use real Roblox characters", "don't make it look flat", and "fix the hair the eyes the expression".
+
+**Slots:** `a` is posted about 1 pm Dubai, `b` about 5 pm. Each run makes and posts only its own slot.
+
+**The look (built into the engine, keep it):** Roblox's own official blocky body, thick streaky hair locks, bold classic faces, cameras at an angle, bending elbows and knees, soft shadows, blurred background. Do not send test videos to the user or the channel.
 
 ## Rules
 - These videos go to **YouTube only**. Never Instagram, TikTok or Pinterest. Never OUTCAST, a shop, a logo or a product in them.
 - Made with this code only. No AI image or video generators. Spend nothing: if any tool asks for payment, an upgrade or a new plan, stop and report it.
-- One upload per Dubai date, never two. No upload if a check below fails: report it instead.
+- One upload per slot per Dubai date, never two for the same slot. No upload if a check below fails: report it instead.
 - Every story is new and made up by you. No real people, brands, songs or known characters. Do not claim to be Roblox or show its logo.
 - Family friendly and kind: nobody is hurt, no weapons, no scary gore, no dangerous stunts a child might copy, no jokes about looks, skin, religion or money problems.
 - Work and push only on branch `claude/loving-feynman-ruzumi`. Never touch `main` or `media`, no pull requests.
 
 ## Steps (about 25 minutes)
-1. `D=$(TZ=Asia/Dubai date +%F)`. If `log.json` already has an entry for D **with a `youtube` link**, stop: today is done. If it has an entry for D with only `uploading: true`, an earlier run may have uploaded: look at the channel feed (step 8) and do not upload again unless the title is certainly not there after 10 minutes.
+1. `D=$(TZ=Asia/Dubai date +%F)`, `S=a` or `S=b` (the scheduled message says which), `N=$D-$S`. If `log.json` already has an entry for D and this `slot` **with a `youtube` link**, stop: this slot is done. If that entry has only `uploading: true`, an earlier run may have uploaded: look at the channel feed (step 8) and do not upload again unless the title is certainly not there after 10 minutes.
 2. `W=/tmp/town; ./engine/setup.sh $W` (from this folder).
-3. If `videos/$D.mp4` already exists, it was made and checked before: go to step 6. If `stories/$D.json` exists, use it. If not, write it (see below). Read `log.json` first and do not repeat a rule, twist or ending already used.
-4. `./engine/make.sh stills stories/$D.json $W`, then **look at** every `$W/sheet*.jpg` (Read tool). One picture per shot, in order. Fix and redraw until each is clearly right: nobody cut off or hidden, the picture shows what the words say, sizes make sense, captions do not cover a face.
-5. `./engine/make.sh video stories/$D.json $W videos/$D.mp4` in the background (about 8 minutes).
-6. Check: `./engine/check.sh videos/$D.mp4 stories/$D.json $W` must end in `ALL OK`, and look at `$W/check.jpg`.
-7. Remove videos older than 3 days from `videos/`, add `{"date","title","rule","ending","uploading":true}` to `log.json`, commit and push story, video and log.
-8. Upload with the Zapier connector: app `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video` (use `inspect_zapier_actions` once if needed). Params: `title`, `description`, `tags` from the story; `video` = `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/loving-feynman-ruzumi/youtube/videos/$D.mp4`; `privacy_status` "public"; `category_id` "1"; `made_for_kids` false; `default_language` and `default_audio_language` "en". First open the raw URL with `curl -sI` and wait for 200. If the call errors or times out, **do not call it again** until the feed shows the title is not there: `curl -s "https://www.youtube.com/feeds/videos.xml?channel_id=UCg0by8lEIhhwyRSUtwaIukA"`. Keep Zapier calls to 3 a day: the free plan has a small monthly limit.
+3. If `videos/$N.mp4` already exists, it was made and checked before: go to step 6. If `stories/$N.json` exists, use it. If not, write it (see below). Read `log.json` first and do not repeat a rule, twist or ending already used.
+4. `./engine/make.sh stills stories/$N.json $W`, then **look at** every `$W/sheet*.jpg` (Read tool). One picture per shot, in order. Fix and redraw until each is clearly right: nobody cut off or hidden, hats sit on the hair, the picture shows what the words say, sizes make sense, captions do not cover a face.
+5. `./engine/make.sh video stories/$N.json $W videos/$N.mp4` in the background (about 8 minutes).
+6. Check: `./engine/check.sh videos/$N.mp4 stories/$N.json $W` must end in `ALL OK`, and look at `$W/check.jpg`.
+7. Remove videos older than 3 days from `videos/`, add `{"date","slot","title","rule","ending","uploading":true}` to `log.json`, commit and push story, video and log.
+8. Upload with the Zapier connector: app `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video` (use `inspect_zapier_actions` once if needed). Params: `title`, `description`, `tags` from the story; `video` = `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/loving-feynman-ruzumi/youtube/videos/$N.mp4`; `privacy_status` "public"; `category_id` "1"; `made_for_kids` false; `default_language` and `default_audio_language` "en". First open the raw URL with `curl -sI` and wait for 200. If the call errors or times out, **do not call it again** until the feed shows the title is not there: `curl -s "https://www.youtube.com/feeds/videos.xml?channel_id=UCg0by8lEIhhwyRSUtwaIukA"`. **One Zapier call per upload and no other Zapier calls**: the free plan has 100 a month and two videos a day use about 62.
 9. Check the link opens (`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=ID` gives 200 and the channel name). Put `youtube` (the /shorts/ link) in the log entry, remove `uploading`, commit and push.
 10. Last message to the user, in plain short words: the title and the link, or what went wrong and the one thing they need to do.
 
@@ -36,10 +40,10 @@ One new video every day on the user's channel **Crazy Town Creations** (`UCg0by8
 Title: `In this town, <rule> 😳` (under 90 letters). Description: 2 or 3 story lines that stop before the ending, a question for the comments, then `#inthistown #roblox #shorts`.
 
 ## Story file
-Copy the shape of `stories/2026-12-25.json`. Top: `title, description, tags, voice` (am_puck), `musicTense` [first line, last line], `tail` (seconds held at the end), `cast` (new people: `{"like":"friend","hairc":"#..."}`), `lines`.
+Copy the shape of `stories/2026-12-25-a.json`. Top: `title, description, tags, voice` (am_puck), `musicTense` [first line, last line], `tail` (seconds held at the end), `cast` (new people: `{"like":"friend","hairc":"#..."}`), `lines`.
 Line: `say`, `key` (words shown in yellow), `pause`, `shots` (1 to 3; aim for a new shot every 1.5 to 2.5 seconds, 24 to 32 in all).
 Any number can be `[from, to]` to move during the shot.
-- **Shot**: `place`, `cam`, `cast`, `props`, `len` (share of the line), `sfx`, `sfxAt` (0 to 1), `fx`, `night` (0 to 1), `focus` (follow one person), `lookX`, `lookY` (height to aim at), `dist` (0.5 = twice as near), `up`, `orbit`, `push`, `pull`, `shake`, `crop`, `capY`.
+- **Shot**: `place`, `cam`, `cast`, `props`, `len` (share of the line), `sfx`, `sfxAt` (0 to 1), `fx`, `night` (0 to 1), `focus` (follow one person), `lookX`, `lookY` (height to aim at), `dist` (0.5 = twice as near), `up`, `orbit` (camera angle; it is angled by default, 0 is straight on), `push`, `pull`, `shake`, `crop`, `capY`.
 - **place**: street home hall school shop bedroom beach park square playground sky void
 - **cam**: close face mid full wide low high top aerial side. Groups are framed by themselves. For tiny people use `full` with `dist` about 0.5 and `lookY` at their height (an adult is 5.3 tall, times `size`).
 - **cast**: `who, x, y, z, pose, face` (or two faces `["bored","shocked"]`), `talk` (mouth moves), `size`, `head`, `headTall`, `headWide`, `wide`, `tall`, `turn`, `spin`, `float`, `shake`, `pop`, `tint` (head colour), `hold` (prop), `wear` (props on the head: `{"name":"plant","pos":[0,1.2,0],"scale":0.8}`, or `"on":"body"`), `look` (change clothes), `extra` (ignore when framing).

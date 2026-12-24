@@ -10,7 +10,7 @@ s=json.load(open('$W/timeline.json'))['shots']
 for g in range(4):
     q=[str(round(x['t0']+(x['t1']-x['t0'])*.72,2)) for x in s[g::4]]
     if q: print(','.join(q),'$W/s%d_'%g)" | xargs -P 4 -L 1 node "$E/render.js" "$W" stills
-  n=0; for i in $(seq -w 0 40); do for g in 0 1 2 3; do f="$W/s${g}_$i.jpg"; [ -f "$f" ] && { cp "$f" "$W/s_$(printf %02d $n).jpg"; n=$((n+1)); }; done; done; true
+  n=0; for i in $(seq -w 0 40 | sed "s/^\(.\)$/0\1/"); do for g in 0 1 2 3; do f="$W/s${g}_$i.jpg"; [ -f "$f" ] && { cp "$f" "$W/s_$(printf %02d $n).jpg"; n=$((n+1)); }; done; done; true
   ffmpeg -y -loglevel error -i "$W/s_%02d.jpg" -vf "scale=360:-1,tile=6x2:padding=6" "$W/sheet%d.jpg"; ls "$W"/sheet*.jpg; exit; fi
 N=$(python3 -c "import json;print(int(json.load(open('$W/timeline.json'))['dur']*30))"); P=12; K=$(( (N+P-1)/P )); rm -f "$W"/part*.mp4; : > "$W/list.txt"
 node "$E/render.js" "$W" stills 0.5 "$W/warm_"
