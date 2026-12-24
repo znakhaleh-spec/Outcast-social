@@ -4,7 +4,7 @@
 
 **Slots:** `a` is posted about 1 pm Dubai, `b` about 5 pm. Each run makes and posts only its own slot.
 
-**The look (built into the engine, keep it):** Roblox's own official blocky body, thick streaky hair locks, bold classic faces, cameras at an angle, bending elbows and knees, soft shadows, blurred background. Do not send test videos to the user or the channel.
+**The look (built into the engine, keep it):** Roblox's own official blocky body, thick streaky hair locks, bold classic faces, cameras at an angle, bending elbows and knees, soft shadows, blurred background. Do not send test videos to the user or the channel. The user saw all 21 characters on 24 Dec 2026 and said "keep them like that": do not change how they look unless the user asks.
 
 ## Rules
 - These videos go to **YouTube only**. Never Instagram, TikTok or Pinterest. Never OUTCAST, a shop, a logo or a product in them.
