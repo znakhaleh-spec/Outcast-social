@@ -54,25 +54,14 @@ bad = sorted({e for e, _ in sfx if e not in FX})
 if bad: sys.exit(f'unknown sfx {bad}; use one of {sorted(FX)}')
 for e, t in sfx: x = FX[e](); add(fx, x / np.abs(x).max(), t, .2)
 for s in shots[1:]: add(fx, FX['whoosh'](), s['t0'] - .13, .05)
-# a cheerful plucked tune written by this script, different for every title; mood "tense" from st.musicTense [line, line]
-bpm = float(rng.integers(108, 126)); B = 60 / bpm; root = int(rng.integers(0, 6)) + 57
-PR = [[0, 7, 9, 5], [0, 5, 7, 5], [0, 9, 5, 7], [0, 4, 5, 7]][rng.integers(4)]; SC = [0, 2, 4, 7, 9, 12, 14, 16]
-def pluck(m, d=.6, br=.5):
-    f = 440 * 2 ** ((m - 69) / 12); t = tt(d); return sum(np.sin(2 * np.pi * f * k * t) * np.exp(-t * (3.2 + 2.6 * k)) / k ** (1.7 - br) for k in range(1, 7)) * np.minimum(1, t / .003)
-mel = [[SC[i] if rng.random() < .62 else None for i in np.clip(np.cumsum(rng.integers(-2, 3, 8)) + 3, 0, 7)] for _ in range(2)]; mel = [mel[0], mel[1], mel[0], mel[1][::-1]]
-tl = st.get('musicTense'); tz = (0, 0)
-if tl: b0 = [s for s in shots if tl[0] <= s['line'] <= tl[1]]; tz = (b0[0]['t0'], b0[-1]['t1'])
-for b in range(int(D / (4 * B)) + 1):
-    for q in range(8):
-        t = (b * 4 + q / 2) * B; tense = tz[0] <= t < tz[1]; r = root + PR[b % 4]; third = 3 if tense or PR[b % 4] in (9, 4) else 4
-        if tense: r = root - 3 + (1 if b % 2 else 0)
-        if q % 2 == 0: add(mus, pluck(r - 24 if q % 4 == 0 else r - 17, .7, .2), t, .5)
-        if q % 2 == 1 and not tense: [add(mus, pluck(r + i, .3), t + j * .012, .16) for j, i in enumerate((0, third, 7))]
-        if tense and q % 2 == 1: add(mus, pluck(r + (0, 3, 6, 3)[q // 2], .5, .1), t, .25)
-        m = mel[b % 4][q]
-        if m is not None and not tense and b >= 1: add(mus, pluck(root + 12 + m, .7, .4), t, .24)
-        if b >= 1 and not tense: add(mus, nz(.05, 'high', 6000, .012), t, .05 if q % 2 else .025); q % 4 == 2 and add(mus, nz(.12, 'band', [900, 4000], .03), t, .12)
-ir = rng.standard_normal(int(.7 * SR)) * np.exp(-tt(.7) / .13); ir /= np.sqrt((ir ** 2).sum()); mus = mus + .25 * fftconvolve(mus, ir)[:N]; mus /= np.sqrt((mus ** 2).mean()) + 1e-9
+# music: the channel's own dreamcore theme (theme.py), the same in every video; during st.musicTense [line, line] it turns dark and far away
+import subprocess, os
+if not os.path.exists(W + '/theme.wav'): subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'theme.py'), W + '/theme.wav'], check=True)
+th = wavfile.read(W + '/theme.wav')[1].astype(float).mean(1) / 32768; th = th[int(5.4 * SR):]; assert len(th) >= N, 'theme is shorter than the story'
+mus = th[:N]; mus = mus / (np.sqrt((mus ** 2).mean()) + 1e-9); tl = st.get('musicTense')
+if tl:
+    b0 = [s for s in shots if tl[0] <= s['line'] <= tl[1]]; t = np.arange(N) / SR; m = np.clip((t - b0[0]['t0']) / .3, 0, 1) * np.clip((b0[-1]['t1'] - t) / .3, 0, 1); mus = mus * (1 - m) + flt(mus, 'low', 420) * 1.25 * m
+ir = rng.standard_normal(int(.7 * SR)) * np.exp(-tt(.7) / .13); ir /= np.sqrt((ir ** 2).sum())  # small room for the effects
 env = np.convolve(np.abs(voc), np.ones(7200) / 7200, 'same'); duck = 1 - .5 * np.clip(env / .04, 0, 1); t = np.arange(N) / SR; fade = np.clip((D - t) / .6, 0, 1)
-x = np.tanh((voc * 1.75 + fx + .3 * fftconvolve(fx, ir)[:N] * .5 + mus * .045 * duck) * fade * 1.1)
+x = np.tanh((voc * 1.75 + fx + .3 * fftconvolve(fx, ir)[:N] * .5 + mus * .062 * duck) * fade * 1.1)
 wavfile.write(W + '/mix.wav', SR, (np.clip(x, -1, 1) * 30000).astype(np.int16)); print('seconds', round(D, 1), 'shots', len(shots), 'words', sum(len(L['say'].split()) for L in st['lines']))
