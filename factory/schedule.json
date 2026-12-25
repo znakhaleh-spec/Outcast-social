@@ -1,617 +1,652 @@
 [
-  {
-    "id": "v01",
-    "format": "plain vs ours reveal",
-    "file": "factory/out/2026-12-20-viral/v01.mp4",
-    "caption": "Imagine wearing a plain hoodie over this.\n\n#hoodie #backprint #streetwear #outcast",
-    "dueAt": "2026-12-22T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-24T12:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b28230e1ade8fa540b70b29",
-      "tiktok": "6b28d1ef69ca630ae27f3934"
-    },
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b282303437a3cfb8ff92ac5"
+ {
+  "id": "v01",
+  "format": "plain vs ours reveal",
+  "file": "factory/out/2026-12-20-viral/v01.mp4",
+  "caption": "Imagine wearing a plain hoodie over this.\n\n#hoodie #backprint #streetwear #outcast",
+  "dueAt": "2026-12-22T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-24T12:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b28230e1ade8fa540b70b29",
+   "tiktok": "6b28d1ef69ca630ae27f3934"
   },
-  {
-    "id": "v02",
-    "format": "drop hype",
-    "file": "factory/out/2026-12-20-viral/v02.mp4",
-    "caption": "Hardest hoodies we've made. Out now, link in bio.\n\n#newdrop #hoodie #streetwear #outcast",
-    "dueAt": "2026-12-22T16:00:00+04:00",
-    "dueAt_tiktok": "2026-12-24T16:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b28230fc7a6e541bd584a2f",
-      "tiktok": "6b28d1ef0a2e7b2b42c8b543"
-    },
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b282305cbd8112721686286"
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b282303437a3cfb8ff92ac5"
+ },
+ {
+  "id": "v02",
+  "format": "drop hype",
+  "file": "factory/out/2026-12-20-viral/v02.mp4",
+  "caption": "Hardest hoodies we've made. Out now, link in bio.\n\n#newdrop #hoodie #streetwear #outcast",
+  "dueAt": "2026-12-22T16:00:00+04:00",
+  "dueAt_tiktok": "2026-12-24T16:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b28230fc7a6e541bd584a2f",
+   "tiktok": "6b28d1ef0a2e7b2b42c8b543"
   },
-  {
-    "id": "v03",
-    "format": "the only X you'll ever need",
-    "file": "factory/out/2026-12-20-viral/v03.mp4",
-    "caption": "The only black hoodie you'll ever need.\n\n#blackhoodie #oversized #streetwear #outcast",
-    "dueAt": "2026-12-22T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-24T21:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b28230fc7a6e541bd584a65",
-      "tiktok": "6b28d1f01ade8fa540f2a384"
-    },
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b282306d7eb602cef3eb6fc"
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b282305cbd8112721686286"
+ },
+ {
+  "id": "v03",
+  "format": "the only X you'll ever need",
+  "file": "factory/out/2026-12-20-viral/v03.mp4",
+  "caption": "The only black hoodie you'll ever need.\n\n#blackhoodie #oversized #streetwear #outcast",
+  "dueAt": "2026-12-22T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-24T21:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b28230fc7a6e541bd584a65",
+   "tiktok": "6b28d1f01ade8fa540f2a384"
   },
-  {
-    "id": "s01",
-    "format": "retention story (hook > loops > payoff)",
-    "file": "factory/out/2026-12-21-story/s01.mp4",
-    "caption": "Nobody knows his name. The back says it anyway.\n\n#streetwear #masked #hoodie #outcast",
-    "dueAt": "2026-12-23T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-25T16:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b28d1eef2c012c1b7b10ca3",
-      "tiktok": "6b2b758514372923d984231e"
-    },
-    "aiGenerated": false,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b28d1dc7d05501a253d3dfb"
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b282306d7eb602cef3eb6fc"
+ },
+ {
+  "id": "s01",
+  "format": "retention story (hook > loops > payoff)",
+  "file": "factory/out/2026-12-21-story/s01.mp4",
+  "caption": "Nobody knows his name. The back says it anyway.\n\n#streetwear #masked #hoodie #outcast",
+  "dueAt": "2026-12-23T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-25T16:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b28d1eef2c012c1b7b10ca3",
+   "tiktok": "6b2b758514372923d984231e"
   },
-  {
-    "id": "v10",
-    "format": "outfit over looks skit",
-    "file": "factory/out/2026-12-20-viral/v10.mp4",
-    "caption": "It's not about your face. It's about the fit.\n\n#fitcheck #masked #streetwear #outcast",
-    "dueAt": "2026-12-23T16:00:00+04:00",
-    "dueAt_tiktok": "2026-12-25T21:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b28d1ee544619e1606ab46e",
-      "tiktok": "6b2cc696b187c1e57ca54bb5"
-    },
-    "aiGenerated": false,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b28d1df3bc763acbf493f81",
-    "caption_tiktok": "It's not about your face. It's about the fit.\n\nEvery piece is OUTCAST. Search OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#fitcheck #masked #streetwear #outcast"
+  "aiGenerated": false,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b28d1dc7d05501a253d3dfb"
+ },
+ {
+  "id": "v10",
+  "format": "outfit over looks skit",
+  "file": "factory/out/2026-12-20-viral/v10.mp4",
+  "caption": "It's not about your face. It's about the fit.\n\n#fitcheck #masked #streetwear #outcast",
+  "dueAt": "2026-12-23T16:00:00+04:00",
+  "dueAt_tiktok": "2026-12-25T21:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b28d1ee544619e1606ab46e",
+   "tiktok": "6b2cc696b187c1e57ca54bb5"
   },
-  {
-    "id": "v04",
-    "format": "plain vs ours reveal",
-    "file": "factory/out/2026-12-20-viral/v04.mp4",
-    "caption": "Why wear plain when this exists?\n\n#pinkhoodie #streetwear #outcast",
-    "dueAt": "2026-12-23T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-26T16:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b28d1ef1ade8fa540f2a380",
-      "tiktok": "6b2cc696cf4001168b5f55db"
-    },
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b28d1e115ed6f0fc06dc6a5",
-    "caption_tiktok": "Why wear plain when this exists?\n\nThe pink OUTCAST hoodie. Search OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#pinkhoodie #streetwear #outcast"
+  "aiGenerated": false,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b28d1df3bc763acbf493f81",
+  "caption_tiktok": "It's not about your face. It's about the fit.\n\nEvery piece is OUTCAST. Search OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#fitcheck #masked #streetwear #outcast"
+ },
+ {
+  "id": "v04",
+  "format": "plain vs ours reveal",
+  "file": "factory/out/2026-12-20-viral/v04.mp4",
+  "caption": "Why wear plain when this exists?\n\n#pinkhoodie #streetwear #outcast",
+  "dueAt": "2026-12-23T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-26T16:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b28d1ef1ade8fa540f2a380",
+   "tiktok": "6b2cc696cf4001168b5f55db"
   },
-  {
-    "id": "v05",
-    "format": "drop hype",
-    "file": "factory/out/2026-12-20-viral/v05.mp4",
-    "caption": "Every colour. The OUTCAST hoodie.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#hoodie #streetwear #dubaistreetwear #outcast",
-    "dueAt": "2026-12-25T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-27T16:00:00+04:00",
-    "status": "ig_posted",
-    "posts": {
-      "instagram": "6b2cc695f4651c6202df7f08"
-    },
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b2cc6872b17905d139dbcf7"
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b28d1e115ed6f0fc06dc6a5",
+  "caption_tiktok": "Why wear plain when this exists?\n\nThe pink OUTCAST hoodie. Search OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#pinkhoodie #streetwear #outcast"
+ },
+ {
+  "id": "v05",
+  "format": "drop hype",
+  "file": "factory/out/2026-12-20-viral/v05.mp4",
+  "caption": "Every colour. The OUTCAST hoodie.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#hoodie #streetwear #dubaistreetwear #outcast",
+  "dueAt": "2026-12-25T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-27T16:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b2cc695f4651c6202df7f08",
+   "tiktok": "6b2e18162b0a871074b7a8c3"
   },
-  {
-    "id": "v06",
-    "format": "the only X you'll ever need",
-    "file": "factory/out/2026-12-20-viral/v06.mp4",
-    "caption": "The only white tee you'll ever need.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#whitetee #graphictee #streetwear #outcast",
-    "dueAt": "2026-12-27T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-28T16:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b2cc6872b17905d139dbcf7"
+ },
+ {
+  "id": "v06",
+  "format": "the only X you'll ever need",
+  "file": "factory/out/2026-12-20-viral/v06.mp4",
+  "caption": "The only white tee you'll ever need.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#whitetee #graphictee #streetwear #outcast",
+  "dueAt": "2026-12-27T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-28T16:00:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2e18153b7750b7ea74057e"
   },
-  {
-    "id": "v11",
-    "format": "outfit over looks skit",
-    "file": "factory/out/2026-12-20-viral/v11.mp4",
-    "caption": "No face. Still the best dressed one here.\n\nEvery piece is OUTCAST. Link in bio → Etsy. Sale ends 5 Jan.\n\n#fitcheck #masked #streetwear #dubaistreetwear #outcast",
-    "dueAt": "2026-12-24T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-26T21:00:00+04:00",
-    "status": "ig_posted",
-    "posts": {
-      "instagram": "6b2b75847cc3158b4d2049de"
-    },
-    "aiGenerated": false,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b2b7579b7c0772934e25c29"
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b2e1805ba3fcb910bbb8383"
+ },
+ {
+  "id": "v11",
+  "format": "outfit over looks skit",
+  "file": "factory/out/2026-12-20-viral/v11.mp4",
+  "caption": "No face. Still the best dressed one here.\n\nEvery piece is OUTCAST. Link in bio → Etsy. Sale ends 5 Jan.\n\n#fitcheck #masked #streetwear #dubaistreetwear #outcast",
+  "dueAt": "2026-12-24T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-26T21:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b2b75847cc3158b4d2049de",
+   "tiktok": "6b2e18169150bd720a2509c9"
   },
-  {
-    "id": "s02",
-    "format": "retention story (hook > loops > payoff)",
-    "file": "factory/out/2026-12-21-story/s02.mp4",
-    "caption": "Why would a brand make its logo this small? Watch till the back.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #hoodie #minimal #outcast",
-    "dueAt": "2026-12-25T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-27T12:00:00+04:00",
-    "status": "ig_posted",
-    "posts": {
-      "instagram": "6b2cc694b187c1e57ca54bae"
-    },
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b2cc683a2e584b19b551923"
+  "aiGenerated": false,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b2b7579b7c0772934e25c29"
+ },
+ {
+  "id": "s02",
+  "format": "retention story (hook > loops > payoff)",
+  "file": "factory/out/2026-12-21-story/s02.mp4",
+  "caption": "Why would a brand make its logo this small? Watch till the back.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #hoodie #minimal #outcast",
+  "dueAt": "2026-12-25T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-27T12:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b2cc694b187c1e57ca54bae",
+   "tiktok": "6b2e18162b0a871074b7a7e5"
   },
-  {
-    "id": "v07",
-    "format": "plain vs ours reveal",
-    "file": "factory/out/2026-12-20-viral/v07.mp4",
-    "caption": "What other brands make vs what we make.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#graphictee #smallbrand #streetwear #outcast",
-    "dueAt": "2026-12-28T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-29T12:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b2cc683a2e584b19b551923"
+ },
+ {
+  "id": "v07",
+  "format": "plain vs ours reveal",
+  "file": "factory/out/2026-12-20-viral/v07.mp4",
+  "caption": "What other brands make vs what we make.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#graphictee #smallbrand #streetwear #outcast",
+  "dueAt": "2026-12-28T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-29T12:00:00+04:00",
+  "status": "pending",
+  "posts": {},
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+ },
+ {
+  "id": "v08",
+  "format": "drop hype",
+  "file": "factory/out/2026-12-20-viral/v08.mp4",
+  "caption": "The tee everyone asked about. Live on Etsy, link in bio.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#newdrop #graphictee #streetwear #outcast",
+  "dueAt": "2026-12-28T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-29T16:00:00+04:00",
+  "status": "pending",
+  "posts": {},
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+ },
+ {
+  "id": "v09",
+  "format": "the only X you'll ever need",
+  "file": "factory/out/2026-12-20-viral/v09.mp4",
+  "caption": "The only sand hoodie you'll ever need.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#hoodie #neutrals #streetwear #outcast",
+  "dueAt": "2026-12-29T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-29T21:00:00+04:00",
+  "status": "pending",
+  "posts": {},
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+ },
+ {
+  "id": "s03",
+  "format": "retention story (hook > loops > payoff)",
+  "file": "factory/out/2026-12-21-story/s03.mp4",
+  "caption": "Pick one. Comment your number.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #hoodie #whatsyourpick #outcast",
+  "dueAt": "2026-12-26T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-28T12:00:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2e18152b0a871074b7a7db"
   },
-  {
-    "id": "v08",
-    "format": "drop hype",
-    "file": "factory/out/2026-12-20-viral/v08.mp4",
-    "caption": "The tee everyone asked about. Live on Etsy, link in bio.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#newdrop #graphictee #streetwear #outcast",
-    "dueAt": "2026-12-28T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-29T16:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b2e1802c7a957245201e75a"
+ },
+ {
+  "id": "v12",
+  "format": "outfit over looks skit",
+  "file": "factory/out/2026-12-20-viral/v12.mp4",
+  "caption": "When the fit is this good nobody asks who's under the mask.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#fitcheck #masked #streetwear #outcast",
+  "dueAt": "2026-12-26T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-27T21:00:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2cc695b187c1e57ca54baf"
   },
-  {
-    "id": "v09",
-    "format": "the only X you'll ever need",
-    "file": "factory/out/2026-12-20-viral/v09.mp4",
-    "caption": "The only sand hoodie you'll ever need.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#hoodie #neutrals #streetwear #outcast",
-    "dueAt": "2026-12-29T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-29T21:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+  "aiGenerated": false,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
+  "asset": "6b2cc6862b17905d139dbcf4"
+ },
+ {
+  "id": "s04",
+  "format": "retention story (hook > loops > payoff)",
+  "file": "factory/out/2026-12-21-story/s04.mp4",
+  "caption": "One pair of white sweats, four fits. Which one are you?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#outfitideas #whitesweats #streetwear #outcast",
+  "dueAt": "2026-12-27T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-28T21:00:00+04:00",
+  "status": "pending",
+  "posts": {},
+  "aiGenerated": true,
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+ },
+ {
+  "id": "b01",
+  "format": "1 flat lay",
+  "voice": null,
+  "file": "factory/out/2026-12-20-batch/b01.mp4",
+  "caption": "Made for the ones who skip the trend. Link in bio.\n\n#streetwear #smallbrand #outcast",
+  "dueAt": "2026-12-20T23:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b2803fe1ade8fa540aa5e5a",
+   "tiktok": "6b28044b0a2e7b2b427f567d"
   },
-  {
-    "id": "s03",
-    "format": "retention story (hook > loops > payoff)",
-    "file": "factory/out/2026-12-21-story/s03.mp4",
-    "caption": "Pick one. Comment your number.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #hoodie #whatsyourpick #outcast",
-    "dueAt": "2026-12-26T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-28T12:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+  "dueAt_tiktok": "2026-12-22T21:00:00+04:00"
+ },
+ {
+  "id": "b02",
+  "format": "5 voiced question",
+  "voice": "af_heart",
+  "file": "factory/out/2026-12-20-batch/b02.mp4",
+  "caption": "Be honest. Which one would you steal?\n\n#streetwear #hoodie #outcast",
+  "dueAt": "2026-12-21T16:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b28044e0a2e7b2b427f5684",
+   "tiktok": "6b280450544619e160208771"
   },
-  {
-    "id": "v12",
-    "format": "outfit over looks skit",
-    "file": "factory/out/2026-12-20-viral/v12.mp4",
-    "caption": "When the fit is this good nobody asks who's under the mask.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#fitcheck #masked #streetwear #outcast",
-    "dueAt": "2026-12-26T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-27T21:00:00+04:00",
-    "status": "ig_posted",
-    "posts": {
-      "instagram": "6b2cc695b187c1e57ca54baf"
-    },
-    "aiGenerated": false,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
-    "asset": "6b2cc6862b17905d139dbcf4"
+  "dueAt_tiktok": "2026-12-23T21:00:00+04:00"
+ },
+ {
+  "id": "b03",
+  "format": "this or that vote",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b03.mp4",
+  "caption": "This or that? Comment 1 or 2.\n\n#thisorthat #streetwear #outcast",
+  "dueAt": "2026-12-22T12:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280914544619e1602248f3"
   },
-  {
-    "id": "s04",
-    "format": "retention story (hook > loops > payoff)",
-    "file": "factory/out/2026-12-21-story/s04.mp4",
-    "caption": "One pair of white sweats, four fits. Which one are you?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#outfitideas #whitesweats #streetwear #outcast",
-    "dueAt": "2026-12-27T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-28T21:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true,
-    "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md"
+  "asset": "6b2808f3437a3cfb8ff90e27",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2026-12-29T16:00:00+04:00"
+ },
+ {
+  "id": "b04",
+  "format": "turntable flip",
+  "voice": "am_michael",
+  "file": "factory/out/2026-12-20-formats/b04.mp4",
+  "caption": "Plain up front. Then it turns around.\n\n#backprint #streetwear #outcast",
+  "dueAt": "2026-12-22T14:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b28097dc7a6e541bd4d799b"
   },
-  {
-    "id": "b01",
-    "format": "1 flat lay",
-    "voice": null,
-    "file": "factory/out/2026-12-20-batch/b01.mp4",
-    "caption": "Made for the ones who skip the trend. Link in bio.\n\n#streetwear #smallbrand #outcast",
-    "dueAt": "2026-12-20T23:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b2803fe1ade8fa540aa5e5a",
-      "tiktok": "6b28044b0a2e7b2b427f567d"
-    },
-    "dueAt_tiktok": "2026-12-22T21:00:00+04:00"
+  "asset": "6b2808f4cbd811272168464b",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2026-12-29T21:00:00+04:00"
+ },
+ {
+  "id": "b05",
+  "format": "tier list",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b05.mp4",
+  "caption": "Ranking my own pieces. Would you change the S tier?\n\n#tierlist #streetwear #outcast",
+  "dueAt": "2026-12-22T16:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280a15cdca2b4c2a9bbc1c"
   },
-  {
-    "id": "b02",
-    "format": "5 voiced question",
-    "voice": "af_heart",
-    "file": "factory/out/2026-12-20-batch/b02.mp4",
-    "caption": "Be honest. Which one would you steal?\n\n#streetwear #hoodie #outcast",
-    "dueAt": "2026-12-21T16:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b28044e0a2e7b2b427f5684",
-      "tiktok": "6b280450544619e160208771"
-    },
-    "dueAt_tiktok": "2026-12-23T21:00:00+04:00"
+  "asset": "6b2808f680bc9dc34314b767",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2026-12-30T12:00:00+04:00"
+ },
+ {
+  "id": "b06",
+  "format": "kinetic type",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b06.mp4",
+  "caption": "No logo on the front. All on the back.\n\n#streetwear #minimal #outcast",
+  "dueAt": "2026-12-22T21:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280a2e1ade8fa540ac87fc"
   },
-  {
-    "id": "b03",
-    "format": "this or that vote",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b03.mp4",
-    "caption": "This or that? Comment 1 or 2.\n\n#thisorthat #streetwear #outcast",
-    "dueAt": "2026-12-22T12:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280914544619e1602248f3"
-    },
-    "asset": "6b2808f3437a3cfb8ff90e27",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2026-12-29T16:00:00+04:00"
+  "asset": "6b2808f7be1551a467d443ea",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2026-12-30T16:00:00+04:00"
+ },
+ {
+  "id": "b07",
+  "format": "countdown drop",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b07.mp4",
+  "caption": "Pink hoodie season never ends.\n\n#pinkhoodie #streetwear #outcast",
+  "dueAt": "2026-12-23T12:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280a98c7a6e541bd4e44be"
   },
-  {
-    "id": "b04",
-    "format": "turntable flip",
-    "voice": "am_michael",
-    "file": "factory/out/2026-12-20-formats/b04.mp4",
-    "caption": "Plain up front. Then it turns around.\n\n#backprint #streetwear #outcast",
-    "dueAt": "2026-12-22T14:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b28097dc7a6e541bd4d799b"
-    },
-    "asset": "6b2808f4cbd811272168464b",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2026-12-29T21:00:00+04:00"
+  "asset": "6b2808f9be1551a467d443eb",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2026-12-30T21:00:00+04:00"
+ },
+ {
+  "id": "b08",
+  "format": "group chat",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b08.mp4",
+  "caption": "Where'd you get that hoodie? Exactly.\n\n#streetwear #smallbrand #outcast",
+  "dueAt": "2026-12-23T14:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280ae00a2e7b2b4281d1bb"
   },
-  {
-    "id": "b05",
-    "format": "tier list",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b05.mp4",
-    "caption": "Ranking my own pieces. Would you change the S tier?\n\n#tierlist #streetwear #outcast",
-    "dueAt": "2026-12-22T16:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280a15cdca2b4c2a9bbc1c"
-    },
-    "asset": "6b2808f680bc9dc34314b767",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2026-12-30T12:00:00+04:00"
+  "asset": "6b2808fabe1551a467d443ee",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2026-12-31T12:00:00+04:00"
+ },
+ {
+  "id": "b09",
+  "format": "keep or nope swipe",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b09.mp4",
+  "caption": "Keep or nope? Swipe your own way in the comments.\n\n#fitcheck #streetwear #outcast",
+  "dueAt": "2026-12-23T16:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280af20a2e7b2b4281daee"
   },
-  {
-    "id": "b06",
-    "format": "kinetic type",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b06.mp4",
-    "caption": "No logo on the front. All on the back.\n\n#streetwear #minimal #outcast",
-    "dueAt": "2026-12-22T21:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280a2e1ade8fa540ac87fc"
-    },
-    "asset": "6b2808f7be1551a467d443ea",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2026-12-30T16:00:00+04:00"
+  "asset": "6b2808fc4068b6b35bd40b23",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2026-12-31T16:00:00+04:00"
+ },
+ {
+  "id": "b10",
+  "format": "magazine cover",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b10.mp4",
+  "caption": "Cover star: the plain white tee that isn't.\n\n#graphictee #streetwear #outcast",
+  "dueAt": "2026-12-23T21:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280b13c7a6e541bd4e7966"
   },
-  {
-    "id": "b07",
-    "format": "countdown drop",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b07.mp4",
-    "caption": "Pink hoodie season never ends.\n\n#pinkhoodie #streetwear #outcast",
-    "dueAt": "2026-12-23T12:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280a98c7a6e541bd4e44be"
-    },
-    "asset": "6b2808f9be1551a467d443eb",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2026-12-30T21:00:00+04:00"
+  "asset": "6b2808fd3bc763acbf48803f",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2026-12-31T21:00:00+04:00"
+ },
+ {
+  "id": "b11",
+  "format": "polaroid drop",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b11.mp4",
+  "caption": "Late night drive fit. Which piece are you grabbing?\n\n#nightfit #streetwear #outcast",
+  "dueAt": "2026-12-24T12:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280b200a2e7b2b4281f0b8"
   },
-  {
-    "id": "b08",
-    "format": "group chat",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b08.mp4",
-    "caption": "Where'd you get that hoodie? Exactly.\n\n#streetwear #smallbrand #outcast",
-    "dueAt": "2026-12-23T14:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280ae00a2e7b2b4281d1bb"
-    },
-    "asset": "6b2808fabe1551a467d443ee",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2026-12-31T12:00:00+04:00"
+  "asset": "6b2808ff437a3cfb8ff90e35",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2027-01-01T12:00:00+04:00"
+ },
+ {
+  "id": "b12",
+  "format": "glitch cuts",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b12.mp4",
+  "caption": "Not for everyone.\n\n#streetwear #darkwear #outcast",
+  "dueAt": "2026-12-24T14:00:00+04:00",
+  "status": "parked",
+  "posts": {
+   "instagram": "6b280b3778d95f3ab202126e"
   },
-  {
-    "id": "b09",
-    "format": "keep or nope swipe",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b09.mp4",
-    "caption": "Keep or nope? Swipe your own way in the comments.\n\n#fitcheck #streetwear #outcast",
-    "dueAt": "2026-12-23T16:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280af20a2e7b2b4281daee"
-    },
-    "asset": "6b2808fc4068b6b35bd40b23",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2026-12-31T16:00:00+04:00"
+  "asset": "6b2809004068b6b35bd40b29",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
+  "dueAt_tiktok": "2027-01-01T16:00:00+04:00"
+ },
+ {
+  "id": "b13",
+  "format": "POV typewriter",
+  "voice": "af_heart",
+  "file": "factory/out/2026-12-20-formats/b13.mp4",
+  "caption": "POV: you wore pink to school. Would you?\n\n#pov #pinkhoodie #outcast",
+  "dueAt": "2026-12-28T12:00:00+04:00",
+  "status": "parked",
+  "posts": {},
+  "dueAt_tiktok": "2027-01-01T21:00:00+04:00",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
+ },
+ {
+  "id": "b14",
+  "format": "colour flood",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b14.mp4",
+  "caption": "Black, sand or pink. Pick your colour.\n\n#hoodie #streetwear #outcast",
+  "dueAt": "2026-12-28T21:00:00+04:00",
+  "status": "parked",
+  "posts": {},
+  "dueAt_tiktok": "2027-01-02T12:00:00+04:00",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
+ },
+ {
+  "id": "b15",
+  "format": "fit equation",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b15.mp4",
+  "caption": "Sand hoodie plus white sweats. Quiet fit, loud back.\n\n#outfitideas #streetwear #outcast",
+  "dueAt": "2026-12-29T12:00:00+04:00",
+  "status": "parked",
+  "posts": {},
+  "dueAt_tiktok": "2027-01-02T16:00:00+04:00",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
+ },
+ {
+  "id": "b16",
+  "format": "zoom through",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b16.mp4",
+  "caption": "Look closer. The detail is on the back.\n\n#streetwear #backprint #outcast",
+  "dueAt": "2026-12-29T21:00:00+04:00",
+  "status": "parked",
+  "posts": {},
+  "dueAt_tiktok": "2027-01-02T21:00:00+04:00",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
+ },
+ {
+  "id": "b17",
+  "format": "starter pack checklist",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b17.mp4",
+  "caption": "Small brand starter pack. How many do you have?\n\n#starterpack #smallbrand #outcast",
+  "dueAt": "2026-12-30T12:00:00+04:00",
+  "status": "parked",
+  "posts": {},
+  "dueAt_tiktok": "2027-01-03T12:00:00+04:00",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
+ },
+ {
+  "id": "b18",
+  "format": "drip meter",
+  "voice": "am_michael",
+  "file": "factory/out/2026-12-20-formats/b18.mp4",
+  "caption": "Drip meter. Rate it yourself, be harsh.\n\n#fitcheck #streetwear #outcast",
+  "dueAt": "2026-12-30T21:00:00+04:00",
+  "status": "parked",
+  "posts": {},
+  "dueAt_tiktok": "2027-01-03T16:00:00+04:00",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
+ },
+ {
+  "id": "b19",
+  "format": "tile mosaic",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b19.mp4",
+  "caption": "Pink, but make it dark.\n\n#pinkhoodie #streetwear #outcast",
+  "dueAt": "2026-12-31T12:00:00+04:00",
+  "status": "parked",
+  "posts": {},
+  "dueAt_tiktok": "2027-01-03T21:00:00+04:00",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
+ },
+ {
+  "id": "b20",
+  "format": "marquee bands",
+  "voice": null,
+  "file": "factory/out/2026-12-20-formats/b20.mp4",
+  "caption": "The tee you wear when you don't try.\n\n#graphictee #streetwear #outcast",
+  "dueAt": "2026-12-31T21:00:00+04:00",
+  "status": "parked",
+  "posts": {},
+  "dueAt_tiktok": "2027-01-04T12:00:00+04:00",
+  "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
+ },
+ {
+  "id": "t01",
+  "format": "timely: Dear Santa letter",
+  "file": "factory/out/2026-12-21-week/t01.mp4",
+  "caption": "Dear Santa, this year I don't want what everyone else has.\n\nSale ends Jan 5, link in bio.\n\n#christmas #streetwear #hoodie #outcast",
+  "dueAt": "2026-12-24T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-25T12:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b2907c1815e6951b4909148",
+   "tiktok": "6b2cc696fbf01ead73f863de"
   },
-  {
-    "id": "b10",
-    "format": "magazine cover",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b10.mp4",
-    "caption": "Cover star: the plain white tee that isn't.\n\n#graphictee #streetwear #outcast",
-    "dueAt": "2026-12-23T21:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280b13c7a6e541bd4e7966"
-    },
-    "asset": "6b2808fd3bc763acbf48803f",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2026-12-31T21:00:00+04:00"
+  "aiGenerated": true,
+  "asset": "6b2907b9579f7d9eed1cea0a",
+  "caption_tiktok": "Dear Santa, this year I don't want what everyone else has.\n\nSale ends 5 Jan. Search OutcastClothings on Etsy.\n\n#christmas #streetwear #hoodie #outcast"
+ },
+ {
+  "id": "w01",
+  "format": "WILDCARD: character select",
+  "file": "factory/out/2026-12-21-week/w01.mp4",
+  "caption": "Select your fit. Who are you picking: Shadow, Rose or Dune?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #hoodie #gamer #outcast",
+  "dueAt": "2026-12-25T16:00:00+04:00",
+  "dueAt_tiktok": "2026-12-26T12:00:00+04:00",
+  "status": "pending",
+  "posts": {},
+  "aiGenerated": true
+ },
+ {
+  "id": "w02",
+  "format": "drop hype: colourways",
+  "file": "factory/out/2026-12-21-week/w02.mp4",
+  "caption": "7 colours. One cap. Which one's yours?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#snapback #cap #streetwear #outcast",
+  "dueAt": "2026-12-29T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-30T12:00:00+04:00",
+  "status": "pending",
+  "posts": {},
+  "aiGenerated": true,
+  "note": "real cap product photos sent 21 Dec"
+ },
+ {
+  "id": "w03",
+  "format": "drop hype: new product",
+  "file": "factory/out/2026-12-21-week/w03.mp4",
+  "caption": "Baggy shorts are here. Black, cream or grey?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#baggyshorts #shorts #streetwear #outcast",
+  "dueAt": "2026-12-30T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-30T16:00:00+04:00",
+  "status": "pending",
+  "posts": {},
+  "aiGenerated": true,
+  "note": "real shorts listing images sent 21 Dec"
+ },
+ {
+  "id": "story-2026-12-21",
+  "format": "IG story + link sticker",
+  "file": "factory/sales/cards/01_full_fit.png",
+  "caption": "",
+  "dueAt": "2026-12-21T20:30:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2926394241eed151a3151f"
   },
-  {
-    "id": "b11",
-    "format": "polaroid drop",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b11.mp4",
-    "caption": "Late night drive fit. Which piece are you grabbing?\n\n#nightfit #streetwear #outcast",
-    "dueAt": "2026-12-24T12:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280b200a2e7b2b4281f0b8"
-    },
-    "asset": "6b2808ff437a3cfb8ff90e35",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2027-01-01T12:00:00+04:00"
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2026-12-22",
+  "format": "IG story + link sticker",
+  "file": "factory/sales/cards/06_sale_jan5.png",
+  "caption": "",
+  "dueAt": "2026-12-22T20:30:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b29263a7c33a659f782dc65"
   },
-  {
-    "id": "b12",
-    "format": "glitch cuts",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b12.mp4",
-    "caption": "Not for everyone.\n\n#streetwear #darkwear #outcast",
-    "dueAt": "2026-12-24T14:00:00+04:00",
-    "status": "parked",
-    "posts": {
-      "instagram": "6b280b3778d95f3ab202126e"
-    },
-    "asset": "6b2809004068b6b35bd40b29",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan).",
-    "dueAt_tiktok": "2027-01-01T16:00:00+04:00"
+  "aiGenerated": false
+ },
+ {
+  "id": "w04",
+  "format": "drop hype: whole catalogue",
+  "file": "factory/out/2026-12-21-week/w04.mp4",
+  "caption": "Everything OUTCAST makes, in 9 seconds. Hoodies, tees, sweats, shorts, caps.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #dubaistreetwear #hoodie #outcast",
+  "caption_tiktok": "Everything OUTCAST makes, in 9 seconds.\n\nSearch OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#streetwear #dubaistreetwear #outcast",
+  "dueAt": "2026-12-30T21:00:00+04:00",
+  "dueAt_tiktok": "2026-12-30T21:00:00+04:00",
+  "status": "pending",
+  "posts": {},
+  "aiGenerated": true
+ },
+ {
+  "id": "story-2026-12-23",
+  "format": "IG story + link sticker",
+  "file": "factory/sales/cards/02_pick_hoodie.png",
+  "caption": "Pick your hoodie. Sale ends 5 Jan. Tap the link.",
+  "dueAt": "2026-12-23T20:30:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2a237a57f52dcb1109bcb7"
   },
-  {
-    "id": "b13",
-    "format": "POV typewriter",
-    "voice": "af_heart",
-    "file": "factory/out/2026-12-20-formats/b13.mp4",
-    "caption": "POV: you wore pink to school. Would you?\n\n#pov #pinkhoodie #outcast",
-    "dueAt": "2026-12-28T12:00:00+04:00",
-    "status": "parked",
-    "posts": {},
-    "dueAt_tiktok": "2027-01-01T21:00:00+04:00",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
-  },
-  {
-    "id": "b14",
-    "format": "colour flood",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b14.mp4",
-    "caption": "Black, sand or pink. Pick your colour.\n\n#hoodie #streetwear #outcast",
-    "dueAt": "2026-12-28T21:00:00+04:00",
-    "status": "parked",
-    "posts": {},
-    "dueAt_tiktok": "2027-01-02T12:00:00+04:00",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
-  },
-  {
-    "id": "b15",
-    "format": "fit equation",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b15.mp4",
-    "caption": "Sand hoodie plus white sweats. Quiet fit, loud back.\n\n#outfitideas #streetwear #outcast",
-    "dueAt": "2026-12-29T12:00:00+04:00",
-    "status": "parked",
-    "posts": {},
-    "dueAt_tiktok": "2027-01-02T16:00:00+04:00",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
-  },
-  {
-    "id": "b16",
-    "format": "zoom through",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b16.mp4",
-    "caption": "Look closer. The detail is on the back.\n\n#streetwear #backprint #outcast",
-    "dueAt": "2026-12-29T21:00:00+04:00",
-    "status": "parked",
-    "posts": {},
-    "dueAt_tiktok": "2027-01-02T21:00:00+04:00",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
-  },
-  {
-    "id": "b17",
-    "format": "starter pack checklist",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b17.mp4",
-    "caption": "Small brand starter pack. How many do you have?\n\n#starterpack #smallbrand #outcast",
-    "dueAt": "2026-12-30T12:00:00+04:00",
-    "status": "parked",
-    "posts": {},
-    "dueAt_tiktok": "2027-01-03T12:00:00+04:00",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
-  },
-  {
-    "id": "b18",
-    "format": "drip meter",
-    "voice": "am_michael",
-    "file": "factory/out/2026-12-20-formats/b18.mp4",
-    "caption": "Drip meter. Rate it yourself, be harsh.\n\n#fitcheck #streetwear #outcast",
-    "dueAt": "2026-12-30T21:00:00+04:00",
-    "status": "parked",
-    "posts": {},
-    "dueAt_tiktok": "2027-01-03T16:00:00+04:00",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
-  },
-  {
-    "id": "b19",
-    "format": "tile mosaic",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b19.mp4",
-    "caption": "Pink, but make it dark.\n\n#pinkhoodie #streetwear #outcast",
-    "dueAt": "2026-12-31T12:00:00+04:00",
-    "status": "parked",
-    "posts": {},
-    "dueAt_tiktok": "2027-01-03T21:00:00+04:00",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
-  },
-  {
-    "id": "b20",
-    "format": "marquee bands",
-    "voice": null,
-    "file": "factory/out/2026-12-20-formats/b20.mp4",
-    "caption": "The tee you wear when you don't try.\n\n#graphictee #streetwear #outcast",
-    "dueAt": "2026-12-31T21:00:00+04:00",
-    "status": "parked",
-    "posts": {},
-    "dueAt_tiktok": "2027-01-04T12:00:00+04:00",
-    "note": "parked 21 Dec: old graphic format, ~120 views on IG. Not reposted (content plan)."
-  },
-  {
-    "id": "t01",
-    "format": "timely: Dear Santa letter",
-    "file": "factory/out/2026-12-21-week/t01.mp4",
-    "caption": "Dear Santa, this year I don't want what everyone else has.\n\nSale ends Jan 5, link in bio.\n\n#christmas #streetwear #hoodie #outcast",
-    "dueAt": "2026-12-24T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-25T12:00:00+04:00",
-    "status": "scheduled",
-    "posts": {
-      "instagram": "6b2907c1815e6951b4909148",
-      "tiktok": "6b2cc696fbf01ead73f863de"
-    },
-    "aiGenerated": true,
-    "asset": "6b2907b9579f7d9eed1cea0a",
-    "caption_tiktok": "Dear Santa, this year I don't want what everyone else has.\n\nSale ends 5 Jan. Search OutcastClothings on Etsy.\n\n#christmas #streetwear #hoodie #outcast"
-  },
-  {
-    "id": "w01",
-    "format": "WILDCARD: character select",
-    "file": "factory/out/2026-12-21-week/w01.mp4",
-    "caption": "Select your fit. Who are you picking: Shadow, Rose or Dune?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #hoodie #gamer #outcast",
-    "dueAt": "2026-12-25T16:00:00+04:00",
-    "dueAt_tiktok": "2026-12-26T12:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true
-  },
-  {
-    "id": "w02",
-    "format": "drop hype: colourways",
-    "file": "factory/out/2026-12-21-week/w02.mp4",
-    "caption": "7 colours. One cap. Which one's yours?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#snapback #cap #streetwear #outcast",
-    "dueAt": "2026-12-29T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-30T12:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true,
-    "note": "real cap product photos sent 21 Dec"
-  },
-  {
-    "id": "w03",
-    "format": "drop hype: new product",
-    "file": "factory/out/2026-12-21-week/w03.mp4",
-    "caption": "Baggy shorts are here. Black, cream or grey?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#baggyshorts #shorts #streetwear #outcast",
-    "dueAt": "2026-12-30T12:00:00+04:00",
-    "dueAt_tiktok": "2026-12-30T16:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true,
-    "note": "real shorts listing images sent 21 Dec"
-  },
-  {
-    "id": "story-2026-12-21",
-    "format": "IG story + link sticker",
-    "file": "factory/sales/cards/01_full_fit.png",
-    "caption": "",
-    "dueAt": "2026-12-21T20:30:00+04:00",
-    "status": "ig_posted",
-    "posts": {
-      "instagram": "6b2926394241eed151a3151f"
-    },
-    "aiGenerated": false
-  },
-  {
-    "id": "story-2026-12-22",
-    "format": "IG story + link sticker",
-    "file": "factory/sales/cards/06_sale_jan5.png",
-    "caption": "",
-    "dueAt": "2026-12-22T20:30:00+04:00",
-    "status": "ig_posted",
-    "posts": {
-      "instagram": "6b29263a7c33a659f782dc65"
-    },
-    "aiGenerated": false
-  },
-  {
-    "id": "w04",
-    "format": "drop hype: whole catalogue",
-    "file": "factory/out/2026-12-21-week/w04.mp4",
-    "caption": "Everything OUTCAST makes, in 9 seconds. Hoodies, tees, sweats, shorts, caps.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #dubaistreetwear #hoodie #outcast",
-    "caption_tiktok": "Everything OUTCAST makes, in 9 seconds.\n\nSearch OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#streetwear #dubaistreetwear #outcast",
-    "dueAt": "2026-12-30T21:00:00+04:00",
-    "dueAt_tiktok": "2026-12-30T21:00:00+04:00",
-    "status": "pending",
-    "posts": {},
-    "aiGenerated": true
-  },
-  {
-    "id": "story-2026-12-23",
-    "format": "IG story + link sticker",
-    "file": "factory/sales/cards/02_pick_hoodie.png",
-    "caption": "Pick your hoodie. Sale ends 5 Jan. Tap the link.",
-    "dueAt": "2026-12-23T20:30:00+04:00",
-    "status": "ig_posted",
-    "posts": {
-      "instagram": "6b2a237a57f52dcb1109bcb7"
-    },
-    "aiGenerated": false
-  },
-  {
-    "id": "story-2026-12-24",
-    "format": "sales story",
-    "file": "factory/sales/cards/03_caps.png",
-    "caption": "The Classic Cap. Link in bio → OUTCAST on Etsy. Sale ends 5 Jan.",
-    "dueAt": "2026-12-24T20:30:00+04:00",
-    "dueAt_tiktok": null,
-    "status": "ig_posted",
-    "posts": {
-      "instagram": "6b2b75846975143abe50fd28"
-    }
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2026-12-24",
+  "format": "sales story",
+  "file": "factory/sales/cards/03_caps.png",
+  "caption": "The Classic Cap. Link in bio → OUTCAST on Etsy. Sale ends 5 Jan.",
+  "dueAt": "2026-12-24T20:30:00+04:00",
+  "dueAt_tiktok": null,
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2b75846975143abe50fd28"
   }
+ },
+ {
+  "id": "story-2026-12-25",
+  "format": "sales story",
+  "file": "factory/sales/cards/04_shorts.png",
+  "caption": "The Baggy Shorts. Sale ends 5 Jan.",
+  "dueAt": "2026-12-25T20:30:00+04:00",
+  "dueAt_tiktok": null,
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2e18149150bd720a250974"
+  },
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2026-12-26",
+  "format": "sales story",
+  "file": "factory/sales/cards/05_how_to_order.png",
+  "caption": "How to order from OUTCAST on Etsy. Sale ends 5 Jan.",
+  "dueAt": "2026-12-26T20:30:00+04:00",
+  "dueAt_tiktok": null,
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2e18151190b2fe847d371c"
+  },
+  "aiGenerated": false
+ }
 ]
