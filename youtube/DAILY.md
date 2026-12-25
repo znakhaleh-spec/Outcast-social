@@ -1,0 +1,67 @@
+# Two "In this town" Roblox stories a day for YouTube
+
+**Two** new videos every day, from 25 Dec 2026, on the user's channel **Crazy Town Creations** (`UCg0by8lEIhhwyRSUtwaIukA`). The user asked for this on 24 Dec 2026: "every single day you make at least one Roblox story video and then you post it onto YouTube", in the same style as their older videos. Then, the same day: "make 2 videos per day for YouTube", "use real Roblox characters", "don't make it look flat", and "fix the hair the eyes the expression".
+
+**Slots:** `a` goes up at 1 pm Dubai (13:00), `b` at 5 pm (17:00). Runs start about 40 minutes earlier to make the video. Each run makes and posts only its own slot.
+
+**The look (built into the engine, keep it):** Roblox's own official blocky body, thick streaky hair locks, bold classic faces, cameras at an angle, bending elbows and knees, soft shadows, blurred background. Do not send test videos to the user or the channel. **Music:** always the channel's own dreamcore theme (`engine/theme.py`, original, added automatically). The user chose it on 25 Dec 2026. Never use the song "Numbers" by TEMPOREX or a copy of it. The user saw all 21 characters on 24 Dec 2026 and said "keep them like that": do not change how they look unless the user asks.
+
+## Rules
+- These videos go to **YouTube only**. Never Instagram, TikTok or Pinterest. Never OUTCAST, a shop, a logo or a product in them.
+- Made with this code only. No AI image or video generators. Spend nothing: if any tool asks for payment, an upgrade or a new plan, stop and report it.
+- One upload per slot per Dubai date, never two for the same slot. No upload if a check below fails: report it instead.
+- Every story is new and made up by you. No real people, brands, songs or known characters. Do not claim to be Roblox or show its logo.
+- Family friendly and kind: nobody is hurt, no weapons, no scary gore, no dangerous stunts a child might copy, no jokes about looks, skin, religion or money problems.
+- Work and push only on branch `claude/loving-feynman-ruzumi`. Never touch `main` or `media`, no pull requests.
+
+## Study what went viral, then make more of it
+The user, 24 Dec 2026: "study which ones went viral. And then whatever went viral, you like make the same theme of that question, so viewers can keep engaging."
+- Every run, before writing: `python3 engine/study.py`. It ranks all videos by views and marks a **HIT** (a day old, 500+ views, 3 times the middle video).
+- **Slot a = more of the winner.** Take the strongest hit of the last 14 days (if none, the best hit so far). Write a NEW story with the same theme and the same shape: same kind of rule, same kind of title, same kind of thing to see. Never the same rule, joke or ending, and never a "part 2": those got 3 and 7 views.
+- **Slot b = a new idea**, to find the next winner. If two different themes are hits, slot b uses the second one, but at least 2 slot b videos a week stay brand new ideas.
+- A theme is worn out when its last 3 videos were each a day old and got under a fifth of the hit's views: go to the next best hit, or a new idea.
+- Judge only videos over a day old. Do not guess why something worked beyond what the numbers and the video show.
+- What worked so far: "every broken promise makes your head bigger" got 1,236 views when the other videos had 3 to 7. Theme: **a bad habit changes your body in a silly way you can see.**
+- Describe the theme in the story file and in the log (`"theme"`), in the same words each time, so the ranking can group them.
+- Sundays, slot a: add two lines to the final message: the week's best video with its views, and what theme comes next.
+
+## Steps (about 25 minutes)
+1. `D=$(TZ=Asia/Dubai date +%F)`, `S=a` or `S=b` (the scheduled message says which), `N=$D-$S`. If `log.json` already has an entry for D and this `slot` **with a `youtube` link**, stop: this slot is done. If that entry has only `uploading: true`, an earlier run may have uploaded: look at the channel feed (step 8) and do not upload again unless the title is certainly not there after 10 minutes.
+2. `W=/tmp/town; ./engine/setup.sh $W` (from this folder).
+3. If `videos/$N.mp4` already exists, it was made and checked before: go to step 6. If `stories/$N.json` exists, use it. If not, write it (see below). Run the study above, pick the theme for this slot, then read `log.json` and do not repeat a rule, twist or ending already used.
+4. `./engine/make.sh stills stories/$N.json $W`, then **look at** every `$W/sheet*.jpg` (Read tool). One picture per shot, in order. Fix and redraw until each is clearly right: nobody cut off or hidden, hats sit on the hair, the picture shows what the words say, sizes make sense, captions do not cover a face.
+5. `./engine/make.sh video stories/$N.json $W videos/$N.mp4` in the background (about 8 minutes).
+6. Check: `./engine/check.sh videos/$N.mp4 stories/$N.json $W` must end in `ALL OK`, and look at `$W/check.jpg`.
+7. Remove videos older than 3 days from `videos/`, add `{"date","slot","title","theme","rule","ending","uploading":true}` to `log.json`, commit and push story, video, log and `views.json`.
+8. **Wait for the time**: do not upload before 13:00 (slot a) or 17:00 (slot b) Dubai. If it is earlier, wait with one background command that sleeps until then. If it is later, upload at once. Upload with the Zapier connector: app `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video` (use `inspect_zapier_actions` once if needed). Params: `title`, `description`, `tags` from the story; `video` = `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/loving-feynman-ruzumi/youtube/videos/$N.mp4`; `privacy_status` "public"; `category_id` "1"; `made_for_kids` false; `default_language` and `default_audio_language` "en". First open the raw URL with `curl -sI` and wait for 200. If the call errors or times out, **do not call it again** until the feed shows the title is not there: `curl -s "https://www.youtube.com/feeds/videos.xml?channel_id=UCg0by8lEIhhwyRSUtwaIukA"`. **One Zapier call per upload and no other Zapier calls**: the free plan has 100 a month and two videos a day use about 62.
+9. Check the link opens (`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=ID` gives 200 and the channel name). Put `youtube` (the /shorts/ link) in the log entry, remove `uploading`, commit and push.
+10. Last message to the user, in plain short words: the title and the link, or what went wrong and the one thing they need to do.
+
+## The story recipe (from the user's best video, 1.2K views)
+150 to 185 words, which gives 42 to 55 seconds, never over 59. Short sentences, first person, told by a kid.
+1. **Rule**, in the first 3 seconds: "In this town, every time you ..., ... ." One everyday habit, one silly thing you can SEE (size, floating, colour, things appearing). The first shot is the town from above, then the rule happening.
+2. Small example, big example.
+3. Two or three townspeople who broke the rule, each with a visual joke (mayor, dad, grandma, teacher, baker).
+4. "Me? I never ..."
+5. Then one day it goes too far: the whole town has the problem. Use `musicTense`.
+6. The kid fixes it with something kind and simple, shown in 2 or 3 quick shots.
+7. Everybody cheers. "Now everybody ..."
+8. Last line is a small joke that breaks the rule again: "Except my dad. He ..."
+
+Title: `In this town, <rule> 😳` (under 90 letters). Description: 2 or 3 story lines that stop before the ending, a question for the comments, then `#inthistown #roblox #shorts`.
+
+## Story file
+Copy the shape of `stories/2026-12-25-a.json`. Top: `title, theme, description, tags, voice` (am_puck), `musicTense` [first line, last line], `tail` (seconds held at the end), `cast` (new people: `{"like":"friend","hairc":"#..."}`), `lines`.
+Line: `say`, `key` (words shown in yellow), `pause`, `shots` (1 to 3; aim for a new shot every 1.5 to 2.5 seconds, 24 to 32 in all).
+Any number can be `[from, to]` to move during the shot.
+- **Shot**: `place`, `cam`, `cast`, `props`, `len` (share of the line), `sfx`, `sfxAt` (0 to 1), `fx`, `night` (0 to 1), `focus` (follow one person), `lookX`, `lookY` (height to aim at), `dist` (0.5 = twice as near), `up`, `orbit` (camera angle; it is angled by default, 0 is straight on), `push`, `pull`, `shake`, `crop`, `capY`.
+- **place**: street home hall school shop bedroom beach park square playground sky void
+- **cam**: close face mid full wide low high top aerial side. Groups are framed by themselves. For tiny people use `full` with `dist` about 0.5 and `lookY` at their height (an adult is 5.3 tall, times `size`).
+- **cast**: `who, x, y, z, pose, face` (or two faces `["bored","shocked"]`), `talk` (mouth moves), `size`, `head`, `headTall`, `headWide`, `wide`, `tall`, `turn`, `spin`, `float`, `shake`, `pop`, `tint` (head colour), `hold` (prop), `wear` (props on the head: `{"name":"plant","pos":[0,1.2,0],"scale":0.8}`, or `"on":"body"`), `look` (change clothes), `extra` (ignore when framing).
+- **who**: kid dad mom grandma grandpa mayor friend girl bully teacher baker police doctor farmer boss v1 v2 v3 v4 v5 v6
+- **pose**: stand wave cheer shrug point hold think talk run walk sit panic sad dance lie fly carry hug cry cover
+- **face**: happy smile neutral worried shocked scared sad cry angry smug bored laugh grin sleepy love dizzy money sick
+- **hair**: none swoop short long pony bun puffs curly spiky. **hat**: none top cap flat chef police beanie crown party helmet bow headband. **shirt**: plain stripes stars hoodie suit floral apron overalls police heart coat (colours `a`, `b`, `hairc`, `hatc`, `legs`, `shoes`, `skin`)
+- **props**: car bus phone umbrella sofa bed table chair desk tv book clock trophy coin cash gift cake pizza icecream burger apple ball balloon bucket broom rope key camera mic ladder door crown box letter heart star bulb bomb rocket dog cat egg chicken cloud sun moon rock cone lamp cage tree plant, plus sign, banner and screen with `text`. Each takes `x, y, z, scale, turn, spin, rx, rz, color, pop, fall, float`.
+- Anything else: `{"make":[{"shape":"box","size":[2,1,1],"pos":[0,0.5,0],"color":"#f00"}, ...]}` with box [w,h,d], ball [r], cyl [top r, bottom r, height], cone [r, h], ring [r, thickness], `rot`, `glow`.
+- **sfx**: pop whoosh boing grow shrink thud ding magic sad crowd rumble splash alarm phone zap cash step gasp door. **fx**: confetti rain flash lines

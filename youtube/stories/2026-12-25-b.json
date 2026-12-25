@@ -1,0 +1,756 @@
+{
+ "title": "In this town, every time you complain, you shrink 😳",
+ "theme": "a bad habit changes your body",
+ "description": "In this town, every time you complain, you get smaller. The mayor fits in a teacup. I never complain. Until my little brother ate my cake... 👀\n\nPart of my In This Town stories. Which rule should the town get next?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "blocky story",
+  "funny story",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  10,
+  12
+ ],
+ "tail": 1,
+ "cast": {
+  "bro": {
+   "like": "friend",
+   "skin": "#f3cfa6",
+   "hair": "swoop",
+   "hairc": "#5a2f1c",
+   "shirt": "stripes",
+   "a": "#f0b52c",
+   "b": "#fff6d0",
+   "freckles": 1,
+   "size": 0.62
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, every time you complain, you shrink.",
+   "key": [
+    "complain",
+    "shrink"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "aerial",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": -2
+      },
+      {
+       "who": "v1",
+       "x": -6,
+       "z": -4
+      },
+      {
+       "who": "v2",
+       "x": 6,
+       "z": -4
+      }
+     ],
+     "len": 0.7
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "x": 0,
+       "size": [
+        1,
+        0.25
+       ],
+       "face": [
+        "angry",
+        "shocked"
+       ],
+       "pose": "shrug"
+      }
+     ],
+     "sfx": "shrink",
+     "sfxAt": 0.35,
+     "lookY": 3
+    }
+   ]
+  },
+  {
+   "say": "A small complaint, a small shrink.",
+   "key": [
+    "small"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "v3",
+       "x": -1.8,
+       "face": "bored",
+       "size": [
+        1,
+        0.8
+       ],
+       "pose": "shrug"
+      },
+      {
+       "who": "v2",
+       "x": 1.8,
+       "face": "shocked"
+      }
+     ],
+     "lookX": 0
+    }
+   ]
+  },
+  {
+   "say": "A big complaint, you need a ladder to reach the sofa.",
+   "key": [
+    "ladder",
+    "sofa"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v1",
+       "x": 0,
+       "z": -1.6,
+       "size": 0.22,
+       "y": [
+        0,
+        1.3
+       ],
+       "face": "worried",
+       "pose": "cheer"
+      }
+     ],
+     "props": [
+      {
+       "name": "ladder",
+       "x": 0,
+       "z": -2.6,
+       "scale": 0.35
+      }
+     ],
+     "lookY": 1.6,
+     "dist": 0.5
+    }
+   ]
+  },
+  {
+   "say": "The mayor said the coffee was too cold.",
+   "key": [
+    "coffee",
+    "cold"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "bored",
+       "talk": true,
+       "pose": "hold",
+       "hold": {
+        "name": "cup",
+        "make": [
+         {
+          "shape": "cyl",
+          "size": [
+           0.5,
+           0.4,
+           0.8
+          ],
+          "pos": [
+           0,
+           0.4,
+           0
+          ],
+          "color": "#ffffff"
+         },
+         {
+          "shape": "ring",
+          "size": [
+           0.25,
+           0.07
+          ],
+          "pos": [
+           0.55,
+           0.4,
+           0
+          ],
+          "color": "#ffffff"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Now he lives inside the cup.",
+   "key": [
+    "inside",
+    "cup"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mayor",
+       "size": 0.3,
+       "y": 0.6,
+       "face": "scared",
+       "pose": "panic"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          1.3,
+          1,
+          1.5
+         ],
+         "pos": [
+          0,
+          0.75,
+          0
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ring",
+         "size": [
+          0.5,
+          0.14
+         ],
+         "pos": [
+          1.35,
+          0.8,
+          0
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": 0
+      }
+     ],
+     "lookY": 1.4,
+     "dist": 0.6,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "say": "My teacher said Mondays are the worst.",
+   "key": [
+    "mondays",
+    "worst"
+   ],
+   "shots": [
+    {
+     "place": "school",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "teacher",
+       "face": "angry",
+       "talk": true,
+       "pose": "talk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She teaches from a pencil box now.",
+   "key": [
+    "pencil"
+   ],
+   "shots": [
+    {
+     "place": "school",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "teacher",
+       "size": 0.25,
+       "y": 2.2,
+       "z": 0.2,
+       "face": "smug",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "name": "desk",
+       "z": 0
+      },
+      {
+       "make": [
+        {
+         "size": [
+          1.8,
+          0.35,
+          0.9
+         ],
+         "color": "#2f6fd0"
+        }
+       ],
+       "y": 2.2,
+       "z": -0.6
+      }
+     ],
+     "lookY": 2.8,
+     "dist": 0.42,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Me? I never complain.",
+   "key": [
+    "never"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "smug",
+       "talk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I am the tallest kid in town.",
+   "key": [
+    "tallest"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "low",
+     "cast": [
+      {
+       "who": "kid",
+       "size": 1.5,
+       "pose": "cheer",
+       "face": "grin",
+       "x": 0
+      },
+      {
+       "who": "girl",
+       "x": -4,
+       "z": -1,
+       "size": 0.5,
+       "face": "shocked"
+      },
+      {
+       "who": "friend",
+       "x": 4,
+       "z": -1,
+       "size": 0.5,
+       "face": "shocked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then one day, my little brother ate my birthday cake. The whole cake.",
+   "key": [
+    "brother",
+    "cake",
+    "whole"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "bro",
+       "face": "happy",
+       "pose": "hold",
+       "hold": {
+        "name": "cake",
+        "scale": 0.7
+       }
+      }
+     ]
+    },
+    {
+     "place": "home",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "shocked"
+      }
+     ],
+     "sfx": "gasp",
+     "len": 0.7
+    }
+   ]
+  },
+  {
+   "say": "I tried to stay quiet.",
+   "key": [
+    "quiet"
+   ],
+   "pause": 0.35,
+   "shots": [
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "worried",
+       "shake": 1,
+       "pose": "cover"
+      }
+     ],
+     "shake": 0.5
+    }
+   ]
+  },
+  {
+   "say": "But I complained for one whole hour.",
+   "key": [
+    "complained",
+    "hour"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "angry",
+       "talk": true,
+       "pose": "panic"
+      }
+     ],
+     "fx": "lines"
+    }
+   ]
+  },
+  {
+   "say": "I got so small, the cat thought I was a toy.",
+   "key": [
+    "small",
+    "cat",
+    "toy"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "size": [
+        1,
+        0.12
+       ],
+       "face": "shocked",
+       "pose": "panic"
+      }
+     ],
+     "lookY": 1.8,
+     "sfx": "shrink",
+     "dist": 0.7
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "size": 0.14,
+       "x": [
+        0.6,
+        -0.9
+       ],
+       "z": 1.6,
+       "pose": "run",
+       "face": "scared",
+       "turn": -0.7
+      }
+     ],
+     "props": [
+      {
+       "name": "cat",
+       "x": 1.4,
+       "z": 0.4,
+       "turn": -1.0,
+       "scale": 1.1
+      }
+     ],
+     "lookX": 0.2,
+     "lookY": 1.3,
+     "dist": 0.55
+    }
+   ]
+  },
+  {
+   "say": "So I tried something new. I said thank you.",
+   "key": [
+    "new",
+    "thank",
+    "you"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "low",
+     "cast": [
+      {
+       "who": "kid",
+       "size": 0.14,
+       "face": "happy",
+       "talk": true
+      }
+     ],
+     "lookY": 0.42,
+     "dist": 0.17
+    }
+   ]
+  },
+  {
+   "say": "Thank you for my brother. Thank you for the crumbs.",
+   "key": [
+    "brother",
+    "crumbs"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.5,
+       "size": [
+        0.14,
+        0.6
+       ],
+       "face": "smile",
+       "talk": true
+      },
+      {
+       "who": "bro",
+       "x": 1.5,
+       "face": "love"
+      }
+     ],
+     "lookX": 0,
+     "lookY": 2,
+     "dist": 0.62,
+     "sfx": "grow"
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.5,
+       "size": [
+        0.6,
+        1
+       ],
+       "face": "happy",
+       "talk": true,
+       "pose": "cheer"
+      },
+      {
+       "who": "bro",
+       "x": 1.5,
+       "face": "laugh",
+       "pose": "cheer"
+      }
+     ],
+     "lookX": 0,
+     "lookY": 2.4,
+     "dist": 0.72,
+     "sfx": "magic"
+    }
+   ]
+  },
+  {
+   "say": "And I grew right back. So the whole town tried it.",
+   "key": [
+    "grew",
+    "whole"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "size": [
+        1,
+        1.25
+       ],
+       "pose": "cheer",
+       "face": "grin"
+      }
+     ],
+     "fx": "confetti",
+     "lookY": 3
+    },
+    {
+     "place": "square",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": -3.4,
+       "size": [
+        0.3,
+        1
+       ],
+       "pose": "cheer",
+       "face": "happy"
+      },
+      {
+       "who": "teacher",
+       "x": 0,
+       "size": [
+        0.3,
+        1
+       ],
+       "pose": "cheer",
+       "face": "grin"
+      },
+      {
+       "who": "dad",
+       "x": 3.4,
+       "size": [
+        0.3,
+        1
+       ],
+       "pose": "cheer",
+       "face": "laugh"
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "grow",
+      "crowd"
+     ],
+     "lookY": 3.2,
+     "dist": 0.85
+    }
+   ]
+  },
+  {
+   "say": "Now everybody in this town is normal again.",
+   "key": [
+    "normal"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": -3.3,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "who": "kid",
+       "x": 0,
+       "pose": "wave",
+       "face": "smile"
+      },
+      {
+       "who": "teacher",
+       "x": 3.3,
+       "pose": "wave",
+       "face": "happy"
+      }
+     ],
+     "lookY": 3
+    }
+   ]
+  },
+  {
+   "say": "Except my brother. He said the cake was too small.",
+   "key": [
+    "except",
+    "brother",
+    "small"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "smug",
+       "talk": true
+      }
+     ],
+     "len": 0.7
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "bro",
+       "size": [
+        1,
+        0.2
+       ],
+       "face": [
+        "bored",
+        "shocked"
+       ],
+       "pose": "shrug"
+      }
+     ],
+     "lookY": 1.4,
+     "dist": 0.45,
+     "sfx": "shrink",
+     "sfxAt": 0.4
+    }
+   ]
+  }
+ ]
+}
