@@ -16,7 +16,7 @@
 
 ## Study what went viral, then make more of it
 The user, 24 Dec 2026: "study which ones went viral. And then whatever went viral, you like make the same theme of that question, so viewers can keep engaging."
-- Every run, before writing: `python3 engine/study.py`. It ranks all videos by views and marks a **HIT** (a day old, 500+ views, 3 times the middle video).
+- Every run, before writing: `python3 engine/study.py`. It ranks all videos by views and marks a **HIT** (a day old, 500+ views, and either 3 times the middle video or 1,000+ views).
 - **Slot a = more of the winner.** Take the strongest hit of the last 14 days (if none, the best hit so far). Write a NEW story with the same theme and the same shape: same kind of rule, same kind of title, same kind of thing to see. Never the same rule, joke or ending, and never a "part 2": those got 3 and 7 views.
 - **Slot b = a new idea**, to find the next winner. If two different themes are hits, slot b uses the second one, but at least 2 slot b videos a week stay brand new ideas.
 - A theme is worn out when its last 3 videos were each a day old and got under a fifth of the hit's views: go to the next best hit, or a new idea.

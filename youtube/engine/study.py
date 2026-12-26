@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """study.py: read the channel's public view counts (free, no login), remember them in views.json and say which videos are hits.
-A hit: at least 24 hours old, 500 views or more, and 3 times the channel's middle video. YouTube's feed lists only the newest 15 videos, so older ones keep their last count."""
+A hit: at least 24 hours old, 500 views or more, and either 3 times the middle video or 1,000 views (so hits still count once most videos do well). YouTube's feed lists only the newest 15 videos, so older ones keep their last count."""
 import json, os, statistics, sys, urllib.request, xml.etree.ElementTree as X
 from datetime import datetime, timezone
 D = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); F = D + '/views.json'; now = datetime.now(timezone.utc)
@@ -21,6 +21,6 @@ age = lambda v: (now - datetime.fromisoformat(v['published'])).total_seconds() /
 old = [v['counts'][-1][1] for v in db.values() if age(v) >= 24]; mid = statistics.median(old) if old else 0; hits = 0
 print(f'middle video: {mid:.0f} views')
 for i, v in sorted(db.items(), key=lambda x: -x[1]['counts'][-1][1]):
-    n, likes = v['counts'][-1][1:]; a = age(v); v['hit'] = a >= 24 and n >= 500 and n >= 3 * mid; hits += v['hit']; e = log.get(i, {})
+    n, likes = v['counts'][-1][1:]; a = age(v); v['hit'] = a >= 24 and n >= 500 and (n >= 3 * mid or n >= 1000); hits += v['hit']; e = log.get(i, {})
     print(f"{'HIT ' if v['hit'] else 'new ' if a < 24 else '    '}{n:>7} views {likes:>4} likes {a / 24:5.1f} days  {v['title']}  [theme: {e.get('theme', '?')}]")
 json.dump(db, open(F, 'w'), indent=1, ensure_ascii=False); print('hits:', hits)
