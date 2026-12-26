@@ -203,9 +203,10 @@
   "caption": "Pick one. Comment your number.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#streetwear #hoodie #whatsyourpick #outcast",
   "dueAt": "2026-12-26T21:00:00+04:00",
   "dueAt_tiktok": "2026-12-28T12:00:00+04:00",
-  "status": "ig_posted",
+  "status": "scheduled",
   "posts": {
-   "instagram": "6b2e18152b0a871074b7a7db"
+   "instagram": "6b2e18152b0a871074b7a7db",
+   "tiktok": "6b2f69636a8dfd2bf71bf279"
   },
   "aiGenerated": true,
   "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
@@ -646,6 +647,19 @@
   "status": "ig_posted",
   "posts": {
    "instagram": "6b2e18151190b2fe847d371c"
+  },
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2026-12-27",
+  "format": "sales story",
+  "file": "factory/sales/cards/06_sale_jan5.png",
+  "caption": "Sale ends 5 Jan. Tap the link.",
+  "dueAt": "2026-12-27T20:30:00+04:00",
+  "dueAt_tiktok": null,
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b2f69631190b2fe84eb2cd5"
   },
   "aiGenerated": false
  }
