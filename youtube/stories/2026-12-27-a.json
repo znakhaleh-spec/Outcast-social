@@ -1,0 +1,1862 @@
+{
+ "title": "In this town, you NEVER wave back 😨",
+ "theme": "a rule you must never break",
+ "description": "In this town, if he waves at you, you never wave back. My neighbor did it once. Last night, my dad forgot one curtain... 👀\n\nWhat would you do?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "scary story",
+  "mystery",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  3,
+  16
+ ],
+ "tail": 0.15,
+ "lines": [
+  {
+   "say": "In this town, if he waves at you, you never wave back.",
+   "key": [
+    "never",
+    "wave"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "z": 0,
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.09,
+          0.13,
+          9
+         ],
+         "pos": [
+          0,
+          4.5,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.14,
+          0.14
+         ],
+         "pos": [
+          0.8,
+          9,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.9,
+          0.5,
+          0.7
+         ],
+         "pos": [
+          1.6,
+          8.75,
+          0
+         ],
+         "color": "#ffe9a8",
+         "glow": 1.6
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          2.6,
+          2.6,
+          0.03
+         ],
+         "pos": [
+          1.9,
+          0.03,
+          0
+         ],
+         "color": "#9db84a",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.9,
+       "z": -0.8
+      }
+     ],
+     "night": 1,
+     "sfx": "sad",
+     "sfxAt": 0.02,
+     "push": 0.35,
+     "dist": 1.45,
+     "lookX": 0
+    },
+    {
+     "place": "street",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.09,
+          0.13,
+          9
+         ],
+         "pos": [
+          0,
+          4.5,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.14,
+          0.14
+         ],
+         "pos": [
+          0.8,
+          9,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.9,
+          0.5,
+          0.7
+         ],
+         "pos": [
+          1.6,
+          8.75,
+          0
+         ],
+         "color": "#ffe9a8",
+         "glow": 1.6
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          2.6,
+          2.6,
+          0.03
+         ],
+         "pos": [
+          1.9,
+          0.03,
+          0
+         ],
+         "color": "#9db84a",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.9,
+       "z": -0.8
+      }
+     ],
+     "night": 1,
+     "sfx": "rumble",
+     "push": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Every night at nine, he stands under the street light.",
+   "key": [
+    "nine"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "street",
+     "cam": "high",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "stand",
+       "z": 0,
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.09,
+          0.13,
+          9
+         ],
+         "pos": [
+          0,
+          4.5,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.14,
+          0.14
+         ],
+         "pos": [
+          0.8,
+          9,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.9,
+          0.5,
+          0.7
+         ],
+         "pos": [
+          1.6,
+          8.75,
+          0
+         ],
+         "color": "#ffe9a8",
+         "glow": 1.6
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          2.6,
+          2.6,
+          0.03
+         ],
+         "pos": [
+          1.9,
+          0.03,
+          0
+         ],
+         "color": "#9db84a",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.9,
+       "z": -0.8
+      }
+     ],
+     "night": 1,
+     "sfx": "phone",
+     "dist": 1.7,
+     "lookX": 0
+    },
+    {
+     "place": "street",
+     "cam": "low",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "stand",
+       "z": 0,
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.09,
+          0.13,
+          9
+         ],
+         "pos": [
+          0,
+          4.5,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.14,
+          0.14
+         ],
+         "pos": [
+          0.8,
+          9,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.9,
+          0.5,
+          0.7
+         ],
+         "pos": [
+          1.6,
+          8.75,
+          0
+         ],
+         "color": "#ffe9a8",
+         "glow": 1.6
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          2.6,
+          2.6,
+          0.03
+         ],
+         "pos": [
+          1.9,
+          0.03,
+          0
+         ],
+         "color": "#9db84a",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.9,
+       "z": -0.8
+      }
+     ],
+     "night": 1,
+     "pull": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Yellow coat. Too many teeth. He just waves.",
+   "key": [
+    "yellow",
+    "teeth",
+    "waves"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.09,
+          0.13,
+          9
+         ],
+         "pos": [
+          0,
+          4.5,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.14,
+          0.14
+         ],
+         "pos": [
+          0.8,
+          9,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.9,
+          0.5,
+          0.7
+         ],
+         "pos": [
+          1.6,
+          8.75,
+          0
+         ],
+         "color": "#ffe9a8",
+         "glow": 1.6
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          2.6,
+          2.6,
+          0.03
+         ],
+         "pos": [
+          1.9,
+          0.03,
+          0
+         ],
+         "color": "#9db84a",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.9,
+       "z": -0.8
+      }
+     ],
+     "night": 1,
+     "sfx": "step"
+    },
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.09,
+          0.13,
+          9
+         ],
+         "pos": [
+          0,
+          4.5,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.14,
+          0.14
+         ],
+         "pos": [
+          0.8,
+          9,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.9,
+          0.5,
+          0.7
+         ],
+         "pos": [
+          1.6,
+          8.75,
+          0
+         ],
+         "color": "#ffe9a8",
+         "glow": 1.6
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          2.6,
+          2.6,
+          0.03
+         ],
+         "pos": [
+          1.9,
+          0.03,
+          0
+         ],
+         "color": "#9db84a",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.9,
+       "z": -0.8
+      }
+     ],
+     "night": 1,
+     "push": 0.25
+    }
+   ]
+  },
+  {
+   "say": "My neighbor waved back once.",
+   "key": [
+    "neighbor",
+    "once"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v1",
+       "face": [
+        "happy",
+        "worried"
+       ],
+       "x": 2.3,
+       "pose": "wave"
+      },
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "x": -2.6,
+       "z": -1.5,
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "lookX": 0,
+     "dist": 1.5
+    }
+   ]
+  },
+  {
+   "say": "In the morning, his house was empty. His toast was still warm.",
+   "key": [
+    "empty",
+    "warm"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "street",
+     "cam": "wide",
+     "cast": [],
+     "props": [
+      {
+       "name": "sign",
+       "text": "EMPTY",
+       "x": 0,
+       "z": 1,
+       "scale": 1.2
+      }
+     ],
+     "night": 0,
+     "lookX": 0,
+     "lookY": 3,
+     "sfx": "door"
+    },
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [],
+     "night": 0.1,
+     "lookX": 0,
+     "lookY": 2.6,
+     "dist": 1.5,
+     "sfx": "ding",
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.4,
+          0.3,
+          2.6
+         ],
+         "pos": [
+          0,
+          2,
+          0
+         ],
+         "color": "#a8652f"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          2,
+          0.3
+         ],
+         "pos": [
+          -1.9,
+          1,
+          0.9
+         ],
+         "color": "#8a4f22"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          2,
+          0.3
+         ],
+         "pos": [
+          1.9,
+          1,
+          0.9
+         ],
+         "color": "#8a4f22"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          1,
+          0.8,
+          0.12
+         ],
+         "pos": [
+          0,
+          2.22,
+          0.2
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.05,
+          0.2,
+          1.05
+         ],
+         "pos": [
+          0,
+          2.4,
+          0.2
+         ],
+         "color": "#b9742f"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.86,
+          0.06,
+          0.86
+         ],
+         "pos": [
+          0,
+          2.52,
+          0.2
+         ],
+         "color": "#f0c472"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          0.1,
+          0.3
+         ],
+         "pos": [
+          0.05,
+          2.6,
+          0.25
+         ],
+         "color": "#ffe45c"
+        }
+       ],
+       "x": 0,
+       "z": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So every night, my dad closes my curtains.",
+   "key": [
+    "dad",
+    "curtains"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "bedroom",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "worried",
+       "x": 1.6,
+       "pose": "point"
+      },
+      {
+       "who": "kid",
+       "face": "worried",
+       "x": -1.4,
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "lookX": 0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "Last night, he forgot one.",
+   "key": [
+    "forgot",
+    "one"
+   ],
+   "pause": 0.3,
+   "shots": [
+    {
+     "place": "bedroom",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "kid",
+       "face": [
+        "neutral",
+        "shocked"
+       ]
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "sfx": "gasp",
+     "push": 0.3
+    }
+   ]
+  },
+  {
+   "say": "I looked. He was right there. He waved.",
+   "key": [
+    "right",
+    "waved"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "street",
+     "cam": "high",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "z": 0,
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.09,
+          0.13,
+          9
+         ],
+         "pos": [
+          0,
+          4.5,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.14,
+          0.14
+         ],
+         "pos": [
+          0.8,
+          9,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.9,
+          0.5,
+          0.7
+         ],
+         "pos": [
+          1.6,
+          8.75,
+          0
+         ],
+         "color": "#ffe9a8",
+         "glow": 1.6
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          2.6,
+          2.6,
+          0.03
+         ],
+         "pos": [
+          1.9,
+          0.03,
+          0
+         ],
+         "color": "#9db84a",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.9,
+       "z": -0.8
+      }
+     ],
+     "night": 1,
+     "sfx": "sad",
+     "dist": 2,
+     "lookX": 0
+    },
+    {
+     "place": "street",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "sfx": "rumble",
+     "shake": 0.3,
+     "push": 0.35
+    }
+   ]
+  },
+  {
+   "say": "I put my hands behind my back. I did not wave.",
+   "key": [
+    "not"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "bedroom",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "scared",
+       "shake": 0.12
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "push": 0.2
+    },
+    {
+     "place": "bedroom",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "scared"
+      }
+     ],
+     "props": [],
+     "night": 1
+    }
+   ]
+  },
+  {
+   "say": "I was safe.",
+   "key": [
+    "safe"
+   ],
+   "pause": 0.3,
+   "shots": [
+    {
+     "place": "bedroom",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "happy"
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "say": "I ran to my dad. Dad! He waved at me, and I didn't wave back!",
+   "key": [
+    "dad",
+    "didn't"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": [
+        -3.4,
+        -1.2
+       ],
+       "face": "grin",
+       "pose": "run",
+       "turn": 1
+      },
+      {
+       "who": "dad",
+       "x": 1.6,
+       "face": "happy",
+       "turn": -0.4
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "lookX": 0,
+     "sfx": "step"
+    },
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "laugh",
+       "pose": "cheer"
+      }
+     ],
+     "props": [],
+     "night": 1
+    }
+   ]
+  },
+  {
+   "say": "My dad stopped smiling.",
+   "key": [
+    "stopped"
+   ],
+   "pause": 0.35,
+   "shots": [
+    {
+     "place": "home",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "dad",
+       "face": [
+        "smile",
+        "scared"
+       ]
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "push": 0.3,
+     "sfx": "rumble"
+    }
+   ]
+  },
+  {
+   "say": "Buddy, he can't see you from there.",
+   "key": [
+    "can't",
+    "see"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "worried"
+      }
+     ],
+     "props": [],
+     "night": 1
+    },
+    {
+     "place": "street",
+     "cam": "high",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "z": 0,
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.09,
+          0.13,
+          9
+         ],
+         "pos": [
+          0,
+          4.5,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.14,
+          0.14
+         ],
+         "pos": [
+          0.8,
+          9,
+          0
+         ],
+         "color": "#1b1d26"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.9,
+          0.5,
+          0.7
+         ],
+         "pos": [
+          1.6,
+          8.75,
+          0
+         ],
+         "color": "#ffe9a8",
+         "glow": 1.6
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          2.6,
+          2.6,
+          0.03
+         ],
+         "pos": [
+          1.9,
+          0.03,
+          0
+         ],
+         "color": "#9db84a",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.9,
+       "z": -0.8
+      }
+     ],
+     "night": 1,
+     "pull": 0.3,
+     "dist": 2.2,
+     "lookX": 0
+    }
+   ]
+  },
+  {
+   "say": "So who was he waving at?",
+   "key": [
+    "who"
+   ],
+   "pause": 0.4,
+   "shots": [
+    {
+     "place": "home",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "kid",
+       "face": [
+        "worried",
+        "shocked"
+       ]
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "sfx": "gasp",
+     "push": 0.35
+    }
+   ]
+  },
+  {
+   "say": "I turned around.",
+   "key": [
+    "turned"
+   ],
+   "pause": 0.3,
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "scared",
+       "turn": [
+        0,
+        3.1
+       ]
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "say": "At the other one.",
+   "key": [
+    "other"
+   ],
+   "pause": 0.35,
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v3",
+       "look": {
+        "shirt": "coat",
+        "a": "#e8b414",
+        "b": "#b98a08",
+        "hat": "none",
+        "hair": "none",
+        "legs": "#0d0b12",
+        "shoes": "#08070b",
+        "skin": "#17131f",
+        "claws": 1,
+        "sleeve": "long"
+       },
+       "face": "monster",
+       "pose": "wave",
+       "z": -1,
+       "size": 1.32,
+       "wear": {
+        "make": [
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           -0.55
+          ],
+          "color": "#cdbb98"
+         },
+         {
+          "shape": "cone",
+          "size": [
+           0.3,
+           1.35
+          ],
+          "pos": [
+           -0.62,
+           0.45,
+           0
+          ],
+          "rot": [
+           0,
+           0,
+           0.55
+          ],
+          "color": "#cdbb98"
+         }
+        ],
+        "pos": [
+         0,
+         1.05,
+         0
+        ]
+       }
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "sfx": "rumble",
+     "shake": 0.4,
+     "push": 0.4,
+     "dist": 1.65,
+     "lookX": 0.6
+    }
+   ]
+  },
+  {
+   "say": "And my hand went up.",
+   "key": [
+    "hand",
+    "up"
+   ],
+   "pause": 0.12,
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "shocked",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "push": 0.35,
+     "sfx": "thud",
+     "dist": 1.35
+    }
+   ]
+  }
+ ]
+}

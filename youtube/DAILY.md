@@ -17,6 +17,7 @@
 ## Study what went viral, then make more of it
 The user, 24 Dec 2026: "study which ones went viral. And then whatever went viral, you like make the same theme of that question, so viewers can keep engaging."
 - Every run, before writing: `python3 engine/study.py`. It ranks all videos by views and marks a **HIT** (a day old, 500+ views, and either 3 times the middle video or 1,000+ views).
+- (Until the 6 mystery stories are counted, the section "Going bigger" below decides both slots.)
 - **Slot a = more of the winner.** Take the strongest hit of the last 14 days (if none, the best hit so far). Write a NEW story with the same theme and the same shape: same kind of rule, same kind of title, same kind of thing to see. Never the same rule, joke or ending, and never a "part 2": those got 3 and 7 views.
 - **Slot b = a new idea**, to find the next winner. If two different themes are hits, slot b uses the second one, but at least 2 slot b videos a week stay brand new ideas.
 - A theme is worn out when its last 3 videos were each a day old and got under a fifth of the hit's views: go to the next best hit, or a new idea.
@@ -24,6 +25,24 @@ The user, 24 Dec 2026: "study which ones went viral. And then whatever went vira
 - What worked so far: "every broken promise makes your head bigger" got 1,236 views when the other videos had 3 to 7. Theme: **a bad habit changes your body in a silly way you can see.**
 - Describe the theme in the story file and in the log (`"theme"`), in the same words each time, so the ranking can group them.
 - Sundays, slot a: add two lines to the final message: the week's best video with its views, and what theme comes next.
+
+## Going bigger: what the million-view videos do (researched 26 Dec 2026, this wins over the older recipe)
+The user, 26 Dec 2026: "they're only getting like in the 1K, 2K spot. So I needed to go up because the whole goal of this is to make money." Then, about the character in the first mystery story: "Make that yellow guy scarier make him a monster".
+- Every silly habit video stopped at 1,240 to 1,470 views whatever the rule. The broken promise video was watched only 46% of the way (26 of 56 seconds).
+- Similar channels' biggest: "Nobody Steps on the Ground" 17M, "Sleeping Inside Is DEADLY" 8.3M, "Walking Alone Is DEADLY" 8M, "You Are Not Allowed To Speak" 7.2M, "Every Door Has a Line of Salt" 6.9M, "You Forget Everything When You Turn 12" 2.8M. Copy the shape, never their rule, plot, words or monster.
+- **Shape (default for BOTH slots until 6 of them are a day old):** a rule with danger or a secret behind it, one kid, one night, one question the viewer needs answered, and a twist in the last line.
+  1. 0 to 2 s: the rule, with the threat already on screen. No town view, no greeting.
+  2. What happened to someone who broke it (one detail, like toast that is still warm).
+  3. The kid's turn: something goes wrong. Short sentences, a new fact every line, no list of townspeople.
+  4. False relief ("I was safe"), then a line that changes everything.
+  5. The twist is the last sentence, and it leads straight back into the first line so the video loops. `tail` 0.15. No cheering, no moral.
+- **100 to 130 words, 30 to 40 seconds.** `night` 1, one monster or mystery with a look people remember. See `stories/2026-12-27-a.json` (face `monster`, look `claws`, horns through `wear`).
+- Spooky, never cruel: no blood, nobody hurt on screen, no weapons, nothing a child could copy and get hurt. If several get reported or limited, stop and tell the user.
+- Every story needs its own plot, monster and ending: YouTube does not pay channels whose videos look made from one template.
+- Theme names: "a rule you must never break", "only I am different", "a secret about the town". Title: `In this town, <the forbidden thing> 😨`.
+- After 6 of them, compare with the silly ones (views and percent watched) and give both slots to whichever is ahead.
+- **Percent watched:** on Sundays make one Zapier read, `youtube_get_report` (report_type `video_top`, report_breakdown `Channel`, metrics views, averageViewDuration, averageViewPercentage, likes, shares, subscribersGained, sort_by `-views`, channel id above, last 14 days; numbers lag about 2 days). It used 0 tasks on 26 Dec. Aim over 80%. Where a video is low, make the next ones shorter and faster.
+- The money goal: YouTube asks for 1,000 subscribers and 10M Shorts views in 90 days (20M for anyone joining from 1 Feb 2027). 500 subscribers and 3M views opens fan funding only.
 
 ## Steps (about 25 minutes)
 1. `D=$(TZ=Asia/Dubai date +%F)`, `S=a` or `S=b` (the scheduled message says which), `N=$D-$S`. If `log.json` already has an entry for D and this `slot` **with a `youtube` link**, stop: this slot is done. If that entry has only `uploading: true`, an earlier run may have uploaded: look at the channel feed (step 8) and do not upload again unless the title is certainly not there after 10 minutes.
@@ -33,11 +52,11 @@ The user, 24 Dec 2026: "study which ones went viral. And then whatever went vira
 5. `./engine/make.sh video stories/$N.json $W videos/$N.mp4` in the background (about 8 minutes).
 6. Check: `./engine/check.sh videos/$N.mp4 stories/$N.json $W` must end in `ALL OK`, and look at `$W/check.jpg`.
 7. Remove videos older than 3 days from `videos/`, add `{"date","slot","title","theme","rule","ending","uploading":true}` to `log.json`, commit and push story, video, log and `views.json`.
-8. **Wait for the time**: do not upload before 13:00 (slot a) or 17:00 (slot b) Dubai. If it is earlier, wait with one background command that sleeps until then. If it is later, upload at once. Upload with the Zapier connector: app `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video` (use `inspect_zapier_actions` once if needed). Params: `title`, `description`, `tags` from the story; `video` = `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/loving-feynman-ruzumi/youtube/videos/$N.mp4`; `privacy_status` "public"; `category_id` "1"; `made_for_kids` false; `default_language` and `default_audio_language` "en". First open the raw URL with `curl -sI` and wait for 200. If the call errors or times out, **do not call it again** until the feed shows the title is not there: `curl -s "https://www.youtube.com/feeds/videos.xml?channel_id=UCg0by8lEIhhwyRSUtwaIukA"`. **One Zapier call per upload and no other Zapier calls**: the free plan has 100 a month and two videos a day use about 62.
+8. **Wait for the time**: do not upload before 13:00 (slot a) or 17:00 (slot b) Dubai. If it is earlier, wait with one background command that sleeps until then. If it is later, upload at once. Upload with the Zapier connector: app `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video` (use `inspect_zapier_actions` once if needed). Params: `title`, `description`, `tags` from the story; `video` = `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/loving-feynman-ruzumi/youtube/videos/$N.mp4`; `privacy_status` "public"; `category_id` "1"; `made_for_kids` false; `default_language` and `default_audio_language` "en". First open the raw URL with `curl -sI` and wait for 200. If the call errors or times out, **do not call it again** until the feed shows the title is not there: `curl -s "https://www.youtube.com/feeds/videos.xml?channel_id=UCg0by8lEIhhwyRSUtwaIukA"`. **One Zapier call per upload and no other Zapier calls except the Sunday report**: the free plan has 100 a month and two videos a day use about 62.
 9. Check the link opens (`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=ID` gives 200 and the channel name). Put `youtube` (the /shorts/ link) in the log entry, remove `uploading`, commit and push.
 10. Last message to the user, in plain short words: the title and the link, or what went wrong and the one thing they need to do.
 
-## The story recipe (from the user's best video, 1.2K views)
+## The older silly recipe (only when the numbers say it is ahead)
 150 to 185 words, which gives 42 to 55 seconds, never over 59. Short sentences, first person, told by a kid.
 1. **Rule**, in the first 3 seconds: "In this town, every time you ..., ... ." One everyday habit, one silly thing you can SEE (size, floating, colour, things appearing). The first shot is the town from above, then the rule happening.
 2. Small example, big example.
@@ -60,7 +79,7 @@ Any number can be `[from, to]` to move during the shot.
 - **cast**: `who, x, y, z, pose, face` (or two faces `["bored","shocked"]`), `talk` (mouth moves), `size`, `head`, `headTall`, `headWide`, `wide`, `tall`, `turn`, `spin`, `float`, `shake`, `pop`, `tint` (head colour), `hold` (prop), `wear` (props on the head: `{"name":"plant","pos":[0,1.2,0],"scale":0.8}`, or `"on":"body"`), `look` (change clothes), `extra` (ignore when framing).
 - **who**: kid dad mom grandma grandpa mayor friend girl bully teacher baker police doctor farmer boss v1 v2 v3 v4 v5 v6
 - **pose**: stand wave cheer shrug point hold think talk run walk sit panic sad dance lie fly carry hug cry cover
-- **face**: happy smile neutral worried shocked scared sad cry angry smug bored laugh grin sleepy love dizzy money sick
+- **face**: monster happy smile neutral worried shocked scared sad cry angry smug bored laugh grin sleepy love dizzy money sick
 - **hair**: none swoop short long pony bun puffs curly spiky. **hat**: none top cap flat chef police beanie crown party helmet bow headband. **shirt**: plain stripes stars hoodie suit floral apron overalls police heart coat (colours `a`, `b`, `hairc`, `hatc`, `legs`, `shoes`, `skin`)
 - **props**: car bus phone umbrella sofa bed table chair desk tv book clock trophy coin cash gift cake pizza icecream burger apple ball balloon bucket broom rope key camera mic ladder door crown box letter heart star bulb bomb rocket dog cat egg chicken cloud sun moon rock cone lamp cage tree plant, plus sign, banner and screen with `text`. Each takes `x, y, z, scale, turn, spin, rx, rz, color, pop, fall, float`.
 - Anything else: `{"make":[{"shape":"box","size":[2,1,1],"pos":[0,0.5,0],"color":"#f00"}, ...]}` with box [w,h,d], ball [r], cyl [top r, bottom r, height], cone [r, h], ring [r, thickness], `rot`, `glow`.
