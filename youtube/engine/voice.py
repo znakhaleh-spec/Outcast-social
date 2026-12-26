@@ -57,7 +57,7 @@ for s in shots[1:]: add(fx, FX['whoosh'](), s['t0'] - .13, .05)
 # music: the channel's own dreamcore theme (theme.py), the same in every video; during st.musicTense [line, line] it turns dark and far away
 import subprocess, os
 if not os.path.exists(W + '/theme.wav'): subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'theme.py'), W + '/theme.wav'], check=True)
-th = wavfile.read(W + '/theme.wav')[1].astype(float).mean(1) / 32768; th = th[int(5.4 * SR):]; assert len(th) >= N, 'theme is shorter than the story'
+th = wavfile.read(W + '/theme.wav')[1].astype(float).mean(1) / 32768; assert len(th) >= N, 'theme is shorter than the story'
 mus = th[:N]; mus = mus / (np.sqrt((mus ** 2).mean()) + 1e-9); tl = st.get('musicTense')
 if tl:
     b0 = [s for s in shots if tl[0] <= s['line'] <= tl[1]]; t = np.arange(N) / SR; m = np.clip((t - b0[0]['t0']) / .3, 0, 1) * np.clip((b0[-1]['t1'] - t) / .3, 0, 1); mus = mus * (1 - m) + flt(mus, 'low', 420) * 1.25 * m
