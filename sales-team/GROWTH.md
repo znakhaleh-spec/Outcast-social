@@ -18,6 +18,8 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - Shop: `shops/65071936` (total sales, favourites). Products: `shops/65071936/listings/active` (views, favourites).
 - What a buyer pays and whether we deliver: `listings/batch?listing_ids=A,B&includes=Images,BuyerPrice&buyer_country=AE`. If shipping_cost is null and is_free_shipping is false, that product can NOT be delivered to that country.
 - On 26 Dec only the two adult back print tees and the shorts could be delivered to the UAE, Saudi, Qatar and Kuwait. The hoodie, cap, sweatpants, personalized tee and kids tee could not.
+- Printify is connected too (26 Dec 2026): `https://api.printify.com/v1/...`, no key header, send a User-Agent. Read only, unless the user asks for a change.
+- Republishing only the shipping profile of the hoodie from Printify did NOT add the UAE. Do not republish the tees or shorts: they can be delivered to the UAE now, and a republish might remove that.
 - This repo is public: never write the key, or the shop's private numbers, in it. Compare totals in the chat instead.
 
 ## Every day, in this order
