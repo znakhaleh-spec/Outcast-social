@@ -1,5 +1,31 @@
 [
  {
+  "id": "zine",
+  "file": "sales-team/reels/reelfactory/out/zine.mp4",
+  "dueAt": "2026-12-26T09:37:00+04:00",
+  "thumbnailOffset": 3000,
+  "instagram": "Quiet front. Loud back. The Classic Hoodie in pink.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#backprint #hoodie #outcast",
+  "tiktok": "Quiet front. Loud back. The Classic Hoodie in pink.\n\nSearch OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#backprint #hoodie #outcast",
+  "asset": "6b2f527f6744d51de74615d3",
+  "posts": {
+   "instagram": "6b2f528e6a8dfd2bf7145a73",
+   "tiktok": "6b2f52992b0a8710741e8c64"
+  }
+ },
+ {
+  "id": "denim",
+  "file": "sales-team/reels/reelfactory/out/denim.mp4",
+  "dueAt": "2026-12-26T18:30:00+04:00",
+  "thumbnailOffset": 8300,
+  "instagram": "Classic Hoodie, Classic Cap or Stay Different Tee. Which patch goes on your jacket?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#denim #streetwear #outcast",
+  "tiktok": "Classic Hoodie, Classic Cap or Stay Different Tee. Which patch goes on your jacket?\n\nSearch OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#denim #streetwear #outcast",
+  "asset": "6b2f52817a06cb8c3980fbfd",
+  "posts": {
+   "instagram": "6b2f52a33b7750b7ead9e69c",
+   "tiktok": "6b2f52a473b72b98a4f9df6f"
+  }
+ },
+ {
   "id": "billboard",
   "file": "sales-team/reels/reelfactory/out/billboard.mp4",
   "dueAt": "2026-12-27T18:30:00+04:00",
@@ -51,26 +77,6 @@
   "thumbnailOffset": 4600,
   "instagram": "Too scared for the tattoo? The Minimal Original Tee.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#tattoo #graphictee #outcast",
   "tiktok": "Too scared for the tattoo? The Minimal Original Tee.\n\nSearch OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#tattoo #graphictee #outcast",
-  "asset": null,
-  "posts": {}
- },
- {
-  "id": "zine",
-  "file": "sales-team/reels/reelfactory/out/zine.mp4",
-  "dueAt": "2027-01-01T18:30:00+04:00",
-  "thumbnailOffset": 3000,
-  "instagram": "Quiet front. Loud back. The Classic Hoodie in pink.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#backprint #hoodie #outcast",
-  "tiktok": "Quiet front. Loud back. The Classic Hoodie in pink.\n\nSearch OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#backprint #hoodie #outcast",
-  "asset": null,
-  "posts": {}
- },
- {
-  "id": "denim",
-  "file": "sales-team/reels/reelfactory/out/denim.mp4",
-  "dueAt": "2027-01-02T18:30:00+04:00",
-  "thumbnailOffset": 8300,
-  "instagram": "Classic Hoodie, Classic Cap or Stay Different Tee. Which patch goes on your jacket?\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#denim #streetwear #outcast",
-  "tiktok": "Classic Hoodie, Classic Cap or Stay Different Tee. Which patch goes on your jacket?\n\nSearch OutcastClothings on Etsy. Sale ends 5 Jan.\n\n#denim #streetwear #outcast",
   "asset": null,
   "posts": {}
  }
