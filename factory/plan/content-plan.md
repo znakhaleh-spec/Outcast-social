@@ -21,11 +21,22 @@ Lessons:
 ## Weekly mix (14 Instagram posts)
 | slots | type | why |
 |---|---|---|
-| 5 | real footage edits (user's clips: masked character, hood pulls, fits outside) | best views and shares |
-| 3 | retention stories, 30-40 s (hook > loops > payoff > OUTCAST) | watch time |
+| 6 | real footage edits (user's clips: masked character, hood pulls, fits outside) | best views and shares; +1 on 27 Dec (week 2 of results) |
+| 4 | retention stories, 30-40 s (hook > loops > payoff > OUTCAST) | best watch time and views; +1 on 27 Dec |
 | 3 | proven viral formats: drop hype, "the only X you'll ever need", plain vs ours | 10+ viral examples each in the niche |
-| 2 | timely (Christmas, New Year, sale ending Jan 5 as the user posted it) | Christmas post did 954 |
+| 1 | timely (Christmas, New Year, sale ending Jan 5 as the user posted it) | -1 on 27 Dec: 2 posts, 36 avg views, weakest |
 | 1 | WILDCARD: one video that looks like nothing else on the feed | stand out, test new shapes |
+
+Sales push (22 Dec to 5 Jan) still overrides this mix until 5 Jan.
+
+## Weekly results
+Buffer sent posts, 20-27 Dec (Dubai), matched to schedule.json. Cells: posts / avg views / avg watch (s) / shares. Not in the five types: 21 pre-plan graphics and sales stories (76 views, 2.4 s, 0 shares). Metrics not yet in are excluded from averages.
+
+| Week ending | Retention story | Real footage edit | Proven format | Timely | Wildcard |
+|---|---|---|---|---|---|
+| 27 Dec | 5 / 156 / 4.3 / 1 | 5 / 92 / 2.9 / 0 | 10 / 75 / 2.1 / 0 | 2 / 36 / 2.5 / 0 | 0 (w01 still pending) |
+
+Why: retention stories and real footage are the two best types, so they get the extra slots; timely is the weakest at 2 posts and 36 views, and its Christmas window is closing.
 
 ## Rules for every video
 - First frame moves and has the hook written on it. No slow logo intros.
