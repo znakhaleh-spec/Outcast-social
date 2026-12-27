@@ -120,9 +120,10 @@
   "caption": "The only white tee you'll ever need.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#whitetee #graphictee #streetwear #outcast",
   "dueAt": "2026-12-27T12:00:00+04:00",
   "dueAt_tiktok": "2026-12-28T16:00:00+04:00",
-  "status": "ig_posted",
+  "status": "scheduled",
   "posts": {
-   "instagram": "6b2e18153b7750b7ea74057e"
+   "instagram": "6b2e18153b7750b7ea74057e",
+   "tiktok": "6b30bae83b7750b7ea59ed54"
   },
   "aiGenerated": true,
   "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
@@ -218,10 +219,11 @@
   "file": "factory/out/2026-12-20-viral/v12.mp4",
   "caption": "When the fit is this good nobody asks who's under the mask.\n\nLink in bio → OUTCAST on Etsy. Sale ends 5 Jan.\n\n#fitcheck #masked #streetwear #outcast",
   "dueAt": "2026-12-26T12:00:00+04:00",
-  "dueAt_tiktok": "2026-12-27T21:00:00+04:00",
-  "status": "ig_posted",
+  "dueAt_tiktok": "2026-12-29T12:00:00+04:00",
+  "status": "scheduled",
   "posts": {
-   "instagram": "6b2cc695b187c1e57ca54baf"
+   "instagram": "6b2cc695b187c1e57ca54baf",
+   "tiktok": "6b30bae86a8dfd2bf7941173"
   },
   "aiGenerated": false,
   "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md",
@@ -660,6 +662,32 @@
   "status": "ig_posted",
   "posts": {
    "instagram": "6b2f69631190b2fe84eb2cd5"
+  },
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2026-12-28",
+  "format": "sales story",
+  "file": "factory/sales/cards/01_full_fit.png",
+  "caption": "The full fit. Hoodie, shorts, cap. Sale ends 5 Jan. Tap the link.",
+  "dueAt": "2026-12-28T20:30:00+04:00",
+  "dueAt_tiktok": null,
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b30bae737f76de5f0cfa3b5"
+  },
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2026-12-29",
+  "format": "sales story",
+  "file": "factory/sales/cards/02_pick_hoodie.png",
+  "caption": "Pick your hoodie. Sale ends 5 Jan. Tap the link.",
+  "dueAt": "2026-12-29T20:30:00+04:00",
+  "dueAt_tiktok": null,
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b30bae77c55a0d32582faf4"
   },
   "aiGenerated": false
  }
