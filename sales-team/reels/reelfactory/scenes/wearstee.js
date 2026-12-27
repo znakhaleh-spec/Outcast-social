@@ -29,6 +29,6 @@ function render(t){let k=0;S.forEach((q,i)=>{if(t>=q.t)k=i});let n=S[k].n,lab=S[
  const tz=run||end?{s:1}:slap(t,S[k].t+.12,.2,1.35);
  if(!end)tag(700,1290,fmt(n),1.05*(t<.4?1:tz.s),-.09+.05*sin(t*4),n==1?INK:'#E0253A');
  else{const z=slap(t,END,.2,2.2);T('25¢ A WEAR',540,300,210*z.s,AN,'#FFE14A',{st:INK,sw:26});const a=E.outCubic(pr(t,END+.45,.3));T('AFTER 100 WEARS',540,1255,84,AN,'#fff',{a});
-  const b=E.outCubic(pr(t,END+.85,.3));c.save();c.globalAlpha=b;pic('logo_white',540,1420,520);T('MINIMAL ORIGINAL TEE · '+fmt(1)+' · SALE ENDS 5 JAN',540,1535,46,AN,'#fff',{ls:1});c.restore()}
+  const b=E.outCubic(pr(t,END+.85,.3));c.save();c.globalAlpha=b;pic('logo_white',540,1420,520);T('MINIMAL ORIGINAL TEE · '+fmt(1)+' · SALE ENDS 25 JAN',540,1535,46,AN,'#fff',{ls:1});c.restore()}
  c.restore();if(hits.some(h=>t>=h&&t<h+.067)){c.fillStyle='rgba(255,255,255,.55)';c.fillRect(0,0,W,H)}drawGrain(gr,t)}
 scene(9.8,['tee_original_black_back','logo_white'],["400 100px 'Anton'"],build,render);

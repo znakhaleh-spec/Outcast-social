@@ -1,5 +1,5 @@
 // 8. price per wear: the same hoodie goes everywhere and its price tag keeps falling
-const AN='Anton',INK='#111014',P0=39.99;
+const AN='Anton',INK='#111014',P0=50.65;
 const S=[{t:0,n:1,s:'DAY ONE',bg:'#FFC93C',d:'sun'},{t:1.7,n:2,s:'THE AIRPORT',bg:'#4CC3FF',d:'plane'},{t:2.75,n:5,s:'SHAWARMA RUN',bg:'#4B2A8C',d:'night'},{t:3.75,n:10,s:'IT RAINED',bg:'#5C7C99',d:'rain'},{t:4.7,n:20,s:'HIS BIRTHDAY',bg:'#FF6FA3',d:'party'}],RUN=5.6,END=7.05;
 const fmt=n=>{const p=P0/n;return p>=1?'$'+p.toFixed(2):Math.round(p*100)+'¢'};
 let gr;const build=()=>{gr=grainTile(4,26)};
@@ -28,7 +28,7 @@ function render(t){let k=0;S.forEach((q,i)=>{if(t>=q.t)k=i});let n=S[k].n,lab=S[
   const z=slap(t,run?0:S[k].t,.16,1.5);T('WEAR #'+n,540,395,150*(t<1.7?1:z.s),AN,'#FFE14A',{st:INK,sw:24})}
  const tz=run||end?{s:1}:slap(t,S[k].t+.12,.2,1.35);
  if(!end)tag(700,1290,fmt(n),1.05*(t<.4?1:tz.s),-.09+.05*sin(t*4),n==1?INK:'#E0253A');
- else{const z=slap(t,END,.2,2.2);T('40¢ A WEAR',540,300,210*z.s,AN,'#FFE14A',{st:INK,sw:26});const a=E.outCubic(pr(t,END+.45,.3));T('AFTER 100 WEARS',540,1255,84,AN,'#fff',{a});
-  const b=E.outCubic(pr(t,END+.85,.3));c.save();c.globalAlpha=b;pic('logo_white',540,1420,520);T('CLASSIC HOODIE · '+fmt(1)+' · SALE ENDS 5 JAN',540,1535,46,AN,'#fff',{ls:1});c.restore()}
+ else{const z=slap(t,END,.2,2.2);T('51¢ A WEAR',540,300,210*z.s,AN,'#FFE14A',{st:INK,sw:26});const a=E.outCubic(pr(t,END+.45,.3));T('AFTER 100 WEARS',540,1255,84,AN,'#fff',{a});
+  const b=E.outCubic(pr(t,END+.85,.3));c.save();c.globalAlpha=b;pic('logo_white',540,1420,520);T('CLASSIC HOODIE · '+fmt(1)+' · SALE ENDS 25 JAN',540,1535,46,AN,'#fff',{ls:1});c.restore()}
  c.restore();if(hits.some(h=>t>=h&&t<h+.067)){c.fillStyle='rgba(255,255,255,.55)';c.fillRect(0,0,W,H)}drawGrain(gr,t)}
 scene(9.8,['hoodie_black_back','logo_white'],["400 100px 'Anton'"],build,render);

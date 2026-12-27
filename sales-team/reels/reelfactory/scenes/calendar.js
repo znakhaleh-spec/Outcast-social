@@ -21,6 +21,6 @@ function render(t){let k=0;ALL.forEach((q,i)=>{if(t>=q.t)k=i});const o=ALL[k],lt
   // the page just torn off, falling away
   for(let j=1;j<=(fast||o.last?3:1);j++){const q=ALL[k-j+1],b=ALL[k-j];if(!b||!q)continue;const u=(t-q.t)/.46;if(u>=1)continue;const d=(k-j)%2?1:-1;at(d*u*u*900+d*u*60,u*u*1500-u*160,d*(u*.9),1-u*.12,()=>page(b,q.t),1)}});
  if(t<1.55){const a=1-pr(t,1.4,.15);T('THESE SHORTS GET',540,1480,96,AN,'#FFE14A',{a,st:INK,sw:20});T('CHEAPER EVERY WEAR',540,1590,96,AN,'#FFE14A',{a,st:INK,sw:20})}
- if(t>=END){const b=E.outCubic(pr(t,END+.75,.3));c.save();c.globalAlpha=b;c.translate(0,(1-b)*40);pic('logo_white',540,1275,430);T('BAGGY SHORTS · $29.99',540,1400,78,AN,'#fff',{st:INK,sw:16});T('SALE ENDS 5 JAN',540,1490,54,AN,'#FFE14A',{st:INK,sw:14,ls:2});c.restore()}
+ if(t>=END){const b=E.outCubic(pr(t,END+.75,.3));c.save();c.globalAlpha=b;c.translate(0,(1-b)*40);pic('logo_white',540,1275,430);T('BAGGY SHORTS · $29.99',540,1400,78,AN,'#fff',{st:INK,sw:16});T('SALE ENDS 25 JAN',540,1490,54,AN,'#FFE14A',{st:INK,sw:14,ls:2});c.restore()}
  c.restore();drawGrain(gr,t)}
 scene(9.8,['shorts_black','logo_white'],["400 100px 'Anton'","400 60px 'Patrick Hand'"],build,render);
