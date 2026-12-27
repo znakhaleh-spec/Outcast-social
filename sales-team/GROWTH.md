@@ -17,17 +17,22 @@ Goal: the first Etsy orders from strangers. Free methods only. Report only what 
 Call `https://api.etsy.com/v3/application/...` with no key header (it is added on the way out). Shop id 65071936.
 - Shop: `shops/65071936` (total sales, favourites). Products: `shops/65071936/listings/active` (views, favourites).
 - What a buyer pays and whether we deliver: `listings/batch?listing_ids=A,B&includes=Images,BuyerPrice&buyer_country=AE`. If shipping_cost is null and is_free_shipping is false, that product can NOT be delivered to that country.
-- On 26 Dec only the two adult back print tees and the shorts could be delivered to the UAE, Saudi, Qatar and Kuwait. The hoodie, cap, sweatpants, personalized tee and kids tee could not.
+- Checked 27 Dec: the hoodie and cap can now be delivered to the UAE, Saudi, Qatar and Kuwait, like the two adult back print tees and the shorts. The sweatpants, personalized tee and kids tee still cannot.
+- The hoodie leaves very little per sale at half price. Lead with the tees and shorts, the cap next, the hoodie last.
 - Printify is connected too (26 Dec 2026): `https://api.printify.com/v1/...`, no key header, send a User-Agent. Read only, unless the user asks for a change.
-- Republishing only the shipping profile of the hoodie from Printify did NOT add the UAE. Do not republish the tees or shorts: they can be delivered to the UAE now, and a republish might remove that.
+- Do not republish products from Printify: delivery works now and a republish might remove it.
 - This repo is public: never write the key, or the shop's private numbers, in it. Compare totals in the chat instead.
+
+## Week check, 27 Dec (Buffer)
+- Middle views per TikTok post: 411 with 11 posts in the week, 3 with 53 posts. Instagram: 124 with 13 posts, 117 with 92 posts. It is a link, not proof, but more posts did not help.
+- So: at most 2 TikToks a day from us, counting everything already booked that day. That includes the evening ReelFactory booking: skip its TikTok when the day already has 2.
 
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
 2. Buffer list_posts, org `6a6cdeefaba3767824bfa893`, last 7 days, includeMetrics true (save to a file and read it with python: it is big). Leave out posts under 24 hours old. Middle value per channel, then every post at 3 times the middle or more.
 3. **Claims check** on everything booked for the next 2 days, whoever booked it: look at the frames, not only the caption. Remove a booked post if it says something untrue or not confirmed (restock, sold out, last pieces, reviews, numbers of buyers, a delivery promise, a sale after 5 Jan). Never touch posts that are already live.
-4. **Make one reel** on the strongest idea, with a different product, look, setting and joke each time. Same idea, never the same video. Order to try: price per wear (next: shorts, then the Stay Different tee, with the price Etsy shows that day), "they all went left", then the search-for-it idea. Every 4th day try a brand new idea.
+4. **Make one reel** on the strongest idea, with a different product, look, setting and joke each time. Same idea, never the same video. Order to try: price per wear (tee 27 Dec and shorts 28 Dec done, next: the Stay Different tee, then the cap, with the price Etsy shows that day), "they all went left", then the search-for-it idea. Every 4th day try a brand new idea.
    - Built with code only (`sales-team/reels/reelfactory`, `./build.sh preview NAME`, look at the frames, then `render`). Real product photos, logo straight, print sharp. No AI image or video tools.
    - First second: the product, a number or a question. Ends with the product name. 8 to 11 seconds.
    - From 6 Jan: no sale words and no sale prices until the user confirms the new price.
