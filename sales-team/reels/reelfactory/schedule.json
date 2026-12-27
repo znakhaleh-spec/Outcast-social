@@ -32,7 +32,7 @@
   "thumbnailOffset": 3600,
   "instagram": "The Classic Hoodie got too big for the screen. (Made with code, not a real billboard.)\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#hoodie #dubaistreetwear #outcast",
   "tiktok": "The Classic Hoodie got too big for the screen. (Made with code, not a real billboard.)\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#hoodie #dubaistreetwear #outcast",
-  "asset": "6b2ece6610d868e3ebd49bb1",
+  "asset": "6b3105cb2e3fff490bfb196b",
   "posts": {
    "instagram": "6b2ece7eb240e18b87a54c96",
    "tiktok": "6b2ece7eb240e18b87a54c97"
@@ -45,7 +45,7 @@
   "thumbnailOffset": 4300,
   "instagram": "The quiet kid turned around. The Classic Hoodie in blue.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#manga #hoodie #outcast",
   "tiktok": "The quiet kid turned around. The Classic Hoodie in blue.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#manga #hoodie #outcast",
-  "asset": "6b2ece671d8c8e1d2d312385",
+  "asset": "6b3105cd8ecc7cccc561462d",
   "posts": {
    "instagram": "6b2ece7fb240e18b87a54c9b"
   }
@@ -70,7 +70,8 @@
   "instagram": "Classic Cap, Baggy Shorts, three fits. 1, 2 or 3?\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#outfitideas #streetwear #outcast",
   "tiktok": "Classic Cap, Baggy Shorts, three fits. 1, 2 or 3?\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#outfitideas #streetwear #outcast",
   "asset": null,
-  "posts": {}
+  "posts": {},
+  "note": "Instagram only: 30 Dec already has two TikToks"
  },
  {
   "id": "tattoo",
@@ -81,5 +82,42 @@
   "tiktok": "Too scared for the tattoo? The Minimal Original Tee.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#tattoo #graphictee #outcast",
   "asset": null,
   "posts": {}
+ },
+ {
+  "id": "board",
+  "file": "sales-team/reels/reelfactory/out/board.mp4",
+  "dueAt": "2026-12-29T21:00:00+04:00",
+  "thumbnailOffset": 5800,
+  "instagram": "The Stay Different Tee gets cheaper every time you wear it.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#graphictee #costperwear #outcast",
+  "tiktok": "The Stay Different Tee gets cheaper every time you wear it.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#graphictee #costperwear #outcast",
+  "asset": "6b310545d30e6972f31219ac",
+  "posts": {
+   "instagram": "6b3105c3d0309689437fd761",
+   "tiktok": "6b3105c4099bea9d0301d377"
+  }
+ },
+ {
+  "id": "spot",
+  "file": "sales-team/reels/reelfactory/out/spot.mp4",
+  "dueAt": "2026-12-30T12:00:00+04:00",
+  "thumbnailOffset": 300,
+  "instagram": "Find the odd Classic Cap. How fast did you get level 2?\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#findtheoddone #streetwear #outcast",
+  "tiktok": "Find the odd Classic Cap. How fast did you get level 2?\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#findtheoddone #streetwear #outcast",
+  "asset": "6b3105475f8e78542d8e84f0",
+  "posts": {
+   "tiktok": "6b3105c5099bea9d0301d381"
+  },
+  "note": "Instagram still to book"
+ },
+ {
+  "id": "left",
+  "file": "sales-team/reels/reelfactory/out/left.mp4",
+  "dueAt": "2026-12-30T21:00:00+04:00",
+  "thumbnailOffset": 7800,
+  "instagram": "They all went left. We went right. The Classic Hoodie in light pink.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#pinkhoodie #streetwear #outcast",
+  "tiktok": "They all went left. We went right. The Classic Hoodie in light pink.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#pinkhoodie #streetwear #outcast",
+  "asset": "6b310548974f2de7a8f9b24f",
+  "posts": {},
+  "note": "Instagram and TikTok still to book"
  }
 ]
