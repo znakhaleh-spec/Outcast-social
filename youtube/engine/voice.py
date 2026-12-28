@@ -3,20 +3,32 @@ import sys, json, re, zlib, numpy as np
 from scipy.signal import butter, sosfilt, resample_poly, fftconvolve
 from scipy.io import wavfile
 from kokoro_onnx import Kokoro
+from feel import FEEL, play
 st = json.load(open(sys.argv[1])); W = sys.argv[2]; SR = 48000
 rng = np.random.default_rng(zlib.crc32(st['title'].encode()))
 def flt(x, k, f, o=2): return sosfilt(butter(o, f, k, fs=SR, output='sos'), x)
 kk = Kokoro(W + '/kokoro.onnx', W + '/voices.bin')
-def say(s, voice, speed):
-    a, n = kk.create(s, voice=voice, speed=speed, lang='en-us'); a = resample_poly(a.astype(float), SR, n)
+def say(s, voice, speed, feel='calm'):
+    if feel not in FEEL: sys.exit(f'unknown feel {feel}; use one of {sorted(FEEL)}')
+    F = FEEL[feel]; a, n = kk.create(s, voice=voice, speed=speed * F['speed'] / .95, lang='en-us'); a = play(a, n, feel) if feel != 'calm' else a; a = a * .5 / np.abs(a).max(); a = resample_poly(a.astype(float), SR, n)
     i = np.flatnonzero(np.abs(a) > .012); a = a[max(0, i[0] - 700):i[-1] + 2600]; a[-1500:] *= np.linspace(1, 0, 1500)
-    return flt(a, 'high', 80) * .1 / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
-T = .06; clips = []; shots = []; caps = []; sfx = []
+    return flt(a, 'high', 80) * .1 * F.get('vol', 1) / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
+T = .06; clips = []; hush = []; shots = []; caps = []; sfx = []
 for li, L in enumerate(st['lines']):
-    a = say(L['say'], L.get('voice', st.get('voice', 'am_puck')), L.get('speed', st.get('speed', .95))); d = len(a) / SR; clips.append((T, a))
+    # a line is one feeling ("feel"), or "parts": [["words", "feel"], ...] when it changes on the way
+    parts = L.get('parts') or [[L['say'], L.get('feel', 'calm')]]
+    if ' '.join(p[0] for p in parts) != L['say']: sys.exit(f"parts do not add up to: {L['say']}")
+    A = []; ps = []
+    for q, (tx, fe) in enumerate(parts):
+        x = say(tx, L.get('voice', st.get('voice', 'am_puck')), L.get('speed', st.get('speed', .95)), fe); x = np.concatenate([x, np.zeros(int(.09 * SR))]) if q < len(parts) - 1 else x
+        t0 = T + sum(map(len, A)) / SR; ps.append((len(tx.split()), t0, len(x) / SR)); A.append(x)
+        if fe == 'whisper': hush.append((t0, t0 + len(x) / SR))
+    a = np.concatenate(A); d = len(a) / SR; clips.append((T, a))
     # captions: 1 to 3 words, timed by length of each word, commas and stops
     ws = L['say'].split(); wt = [len(re.sub(r'\W', '', w)) + 1.6 + (3.2 if w[-1] in ',;:' else 4.5 if w[-1] in '.!?' and i < len(ws) - 1 else 0) for i, w in enumerate(ws)]
-    ed = T + np.concatenate([[0], np.cumsum(wt)]) / sum(wt) * d; i = 0; key = [k.lower() for k in L.get('key', [])]
+    ed = []; k0 = 0
+    for n, t0, dd in ps: c = np.array(wt[k0:k0 + n]); ed += list(t0 + np.concatenate([[0], np.cumsum(c)[:-1]]) / c.sum() * dd); k0 += n
+    ed.append(T + d); i = 0; key = [k.lower() for k in L.get('key', [])]
     while i < len(ws):
         j = i + 1
         while j < len(ws) and j - i < 3 and ws[j - 1][-1] not in '.,!?;:' and len(' '.join(ws[i:j + 1])) <= 17: j += 1
@@ -63,5 +75,6 @@ if tl:
     b0 = [s for s in shots if tl[0] <= s['line'] <= tl[1]]; t = np.arange(N) / SR; m = np.clip((t - b0[0]['t0']) / .3, 0, 1) * np.clip((b0[-1]['t1'] - t) / .3, 0, 1); mus = mus * (1 - m) + flt(mus, 'low', 420) * 1.25 * m
 ir = rng.standard_normal(int(.7 * SR)) * np.exp(-tt(.7) / .13); ir /= np.sqrt((ir ** 2).sum())  # small room for the effects
 env = np.convolve(np.abs(voc), np.ones(7200) / 7200, 'same'); duck = 1 - .5 * np.clip(env / .04, 0, 1); t = np.arange(N) / SR; fade = np.clip((D - t) / .6, 0, 1)
+for a, b in hush: h = np.clip((t - a + .25) / .25, 0, 1) * np.clip((b + .25 - t) / .25, 0, 1); duck = duck * (1 - .6 * h)   # the music holds its breath for a whisper
 x = np.tanh((voc * 1.75 + fx + .3 * fftconvolve(fx, ir)[:N] * .5 + mus * .062 * duck) * fade * 1.1)
 wavfile.write(W + '/mix.wav', SR, (np.clip(x, -1, 1) * 30000).astype(np.int16)); print('seconds', round(D, 1), 'shots', len(shots), 'words', sum(len(L['say'].split()) for L in st['lines']))

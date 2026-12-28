@@ -6,6 +6,11 @@
 
 **The look (built into the engine, keep it):** Roblox's own official blocky body, thick streaky hair locks, bold classic faces, cameras at an angle, bending elbows and knees, soft shadows, blurred background. Do not send test videos to the user or the channel. **Music:** always the channel's own dreamcore theme (`engine/theme.py`, original, added automatically). The user chose it on 25 Dec 2026. Never use the song "Numbers" by TEMPOREX or a copy of it. The user saw all 21 characters on 24 Dec 2026 and said "keep them like that": do not change how they look unless the user asks.
 
+**The voice acts (the user, 28 Dec 2026, from 29 Dec on, every video):** "keep the voice the same, but match its expressions depending on the video. And also when it whispers, make the volume like it's whispering and it sounds like it's whispering, because the viewer can feel like they're inside the story." Always `am_puck`, and every line gets a `feel` that fits the moment. When it changes inside a line use `parts`: `[["I ran to my mom.","scared"],["Mom! He has a face!","shout"]]` (joined with spaces they must equal `say`).
+- Feelings (`engine/feel.py`): calm spooky scared shout happy relief shock sad whisper.
+- Whisper where the kid would really whisper: secrets, hiding, the thing nobody else noticed, the line before the twist. 2 to 4 short whispers a story, never the first line, never a whole paragraph. The music drops by itself. No loud `sfx` on a whispered line.
+- Spooky for the rule, calm for plain facts, relief for "I was safe", shout only when somebody really shouts, shock for the twist. No more than 2 neighbouring lines with the same feeling.
+
 ## Rules
 - These videos go to **YouTube only**. Never Instagram, TikTok or Pinterest. Never OUTCAST, a shop, a logo or a product in them.
 - Made with this code only. No AI image or video generators. Spend nothing: if any tool asks for payment, an upgrade or a new plan, stop and report it.
@@ -71,7 +76,7 @@ Title: `In this town, <rule> 😳` (under 90 letters). Description: 2 or 3 story
 
 ## Story file
 Copy the shape of `stories/2026-12-25-a.json`. Top: `title, theme, description, tags, voice` (am_puck), `musicTense` [first line, last line], `tail` (seconds held at the end), `cast` (new people: `{"like":"friend","hairc":"#..."}`), `lines`.
-Line: `say`, `key` (words shown in yellow), `pause`, `shots` (1 to 3; aim for a new shot every 1.5 to 2.5 seconds, 24 to 32 in all).
+Line: `say`, `feel` or `parts` (how it is said, see above), `key` (words shown in yellow), `pause`, `shots` (1 to 3; aim for a new shot every 1.5 to 2.5 seconds, 24 to 32 in all).
 Any number can be `[from, to]` to move during the shot.
 - **Shot**: `place`, `cam`, `cast`, `props`, `len` (share of the line), `sfx`, `sfxAt` (0 to 1), `fx`, `night` (0 to 1), `focus` (follow one person), `lookX`, `lookY` (height to aim at), `dist` (0.5 = twice as near), `up`, `orbit` (camera angle; it is angled by default, 0 is straight on), `push`, `pull`, `shake`, `crop`, `capY`.
 - **place**: street home hall school shop bedroom beach park square playground sky void
