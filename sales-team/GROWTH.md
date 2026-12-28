@@ -64,3 +64,9 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 ## Limits
 Never spend money, change Etsy listings (except titles and tags of the six named under Etsy search), message strangers, invent reviews or customers, or touch branches `main`, `media` or `claude/robot-factory`. If the user says stop, stop.
 Turn an idea off when its last 3 reels, each a day old, were all under 1.5 times the middle.
+
+## Colours and delivery, 28 Dec (user asked for white, black, grey, sand, light blue, light pink everywhere)
+
+- Added: hoodie and sweatshirt Sport Grey; both tees Sport Grey and Sand; sweatpants Sand; kids tee Light Blue and Light Pink; long sleeve White, Grey, Sandstone, Chambray. New colours cost and sell the same as the old ones.
+- The factory does not have: zip sand, light blue, light pink; sweatshirt light pink; sweatpants light blue, light pink; kids sand; cap sand, light blue, light pink; shorts light pink (and white: Bone and Arctic are closest); personalized tee light pink. Never write that these exist.
+- Delivery: hoodie, zip, sweatshirt, both tees, shorts and cap reach all 39 countries checked. Sweatpants, kids, personalized and long sleeve do not reach the UAE, UK or most countries. Printify's API accepts the new delivery profile but Etsy never changes it (tried 4 times): only the user can change it in Etsy. Right profile: sweatpants use the hoodie's, the other three use the cap's.
