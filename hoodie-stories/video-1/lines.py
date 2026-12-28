@@ -1,0 +1,15 @@
+# id, who, text, act, [(phrase words, start, end)] on the old video's clock
+L=[('guy',"Grey shirt. Perfect.","Relaxed, pleased with himself, talking to himself while getting dressed.",[(2,.30,1.58),(1,1.78,2.77)]),
+('hoodie',"Bro. You wore that yesterday.","Unimpressed and teasing, like a best friend. Dry and quick.",[(1,2.95,3.74),(4,4.0,5.3)]),
+('guy',"Who said that?","Startled, nervous, slightly hushed.",[(3,6.40,7.45)]),
+('hoodie',"The good looking one.","Very smug and charming, showing off.",[(4,7.85,9.45)]),
+('guy',"Wait. You can talk?","Shocked, voice rising in disbelief.",[(1,11.28,11.78),(3,12.10,12.93)]),
+('hoodie',"I've been talking for months. You had headphones in.","Fast, exasperated and funny.",[(5,13.2,14.75),(4,14.93,16.5)]),
+('guy',"Okay. What do you want?","Giving in, a bit wary, amused.",[(1,16.68,17.22),(4,17.42,18.7)]),
+('hoodie',"Look at this. Grey. Grey. Sad grey.","Judging the clothes with disgust, each grey more disappointed than the last.",[(3,18.9,19.75),(1,20.1,20.68),(1,20.85,21.45),(2,21.62,22.6)]),
+('guy',"This one is light grey.","Defensive and hopeful, as if that makes it better.",[(5,23.1,24.7)]),
+('hoodie',"Put me on. Now.","Firm and bossy, funny, short.",[(3,24.95,25.8),(1,26.1,26.75)]),
+('guy',"Okay. I look good.","Impressed, slowly smiling, proud.",[(1,27.4,28.33),(3,28.5,29.55)]),
+('hoodie',"We look good.","Smug, warm, correcting him.",[(3,30.3,31.5)]),
+('shirt',"So that's it? Three years, and you just leave?","Heartbroken and dramatic, close to tears, like a soap opera.",[(3,32.88,34.0),(2,34.12,34.95),(4,35.04,36.4)]),
+('hoodie',"Don't look back.","Low, cool, almost whispering, like in an action film.",[(3,36.72,38.1)])]
