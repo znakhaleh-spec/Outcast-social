@@ -41,6 +41,13 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - How: Printify PUT title and tags, then publish.json with ONLY title and tags true, every other field false. Never publish images, variants, description or shipping. Compare Etsy price and UAE delivery before and after, one product first.
 - Every day: `python3 -I etsy_rank.py` and product views. Swap words at most every 2 weeks for one product (first time from 11 Jan), only words that truly describe it. Etsy needs time, so do not change them sooner. Judge by views after 2 to 3 weeks.
 
+## New products, 28 Dec (the user approved all three and the prices)
+- Globe Star Sweatshirt `4650084941` $40.99, Star Back Print Zip Hoodie `4650079854` $53.99, Globe Star Long Sleeve `4650079958` $41.99 (2XL is $3 more). No sale on them, and never add one: the prices are already low. Never write "50% off" or "was" next to them.
+- Printify ids: crew `6b3219b3d2cce98945085942`, zip `6b3219d9d2cce98945085975`, long `6b3219dad2cce98945085977`. Etsy fee is $0.20 each for 4 months.
+- New listings always arrive on Etsy with the front view as first photo and no people photos: Printify's API ignores photo choices. The black back view is the stronger first photo; only the user can move it, in Etsy.
+- Check delivery to the UAE after every new listing. Long sleeve: see log.md.
+- Do not change their titles or tags before 18 Jan.
+
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
