@@ -20,6 +20,11 @@
     "2026-12-27T12:19Z",
     1276,
     23
+   ],
+   [
+    "2026-12-28T08:19Z",
+    1275,
+    23
    ]
   ],
   "title": "In this town, everybody goes to sleep at 9. Except me.",
@@ -47,6 +52,11 @@
     "2026-12-27T12:19Z",
     6,
     0
+   ],
+   [
+    "2026-12-28T08:19Z",
+    5,
+    0
    ]
   ],
   "title": "Final Part Of Every time You break A Promise Your Head Gets Bigger",
@@ -72,6 +82,11 @@
    ],
    [
     "2026-12-27T12:19Z",
+    8,
+    1
+   ],
+   [
+    "2026-12-28T08:19Z",
     8,
     1
    ]
@@ -101,6 +116,11 @@
     "2026-12-27T12:19Z",
     1245,
     7
+   ],
+   [
+    "2026-12-28T08:19Z",
+    1245,
+    7
    ]
   ],
   "title": "In this town, every broken promise makes your head bigger 😳",
@@ -128,6 +148,11 @@
     "2026-12-27T12:19Z",
     10,
     2
+   ],
+   [
+    "2026-12-28T08:19Z",
+    10,
+    2
    ]
   ],
   "title": "In this town, saying \"thank you\" makes you float 🫠",
@@ -150,6 +175,11 @@
     "2026-12-27T12:19Z",
     1474,
     10
+   ],
+   [
+    "2026-12-28T08:19Z",
+    1479,
+    10
    ]
   ],
   "title": "In this town, every time you laugh, a chicken appears 😳",
@@ -166,6 +196,11 @@
    [
     "2026-12-27T12:19Z",
     1325,
+    10
+   ],
+   [
+    "2026-12-28T08:19Z",
+    1327,
     10
    ]
   ],
@@ -184,6 +219,11 @@
     "2026-12-27T12:19Z",
     1330,
     14
+   ],
+   [
+    "2026-12-28T08:19Z",
+    1326,
+    14
    ]
   ],
   "title": "In this town, every time you brag, you grow taller 😳",
@@ -201,11 +241,16 @@
     "2026-12-27T12:19Z",
     970,
     8
+   ],
+   [
+    "2026-12-28T08:19Z",
+    1215,
+    9
    ]
   ],
   "title": "In this town, every Friday the pets are in charge 😳",
   "published": "2026-12-26T13:00:50+00:00",
-  "hit": false
+  "hit": true
  },
  "2MyZR9AIesE": {
   "counts": [
@@ -213,10 +258,27 @@
     "2026-12-27T12:19Z",
     1,
     1
+   ],
+   [
+    "2026-12-28T08:19Z",
+    2,
+    1
    ]
   ],
   "title": "In this town, you NEVER wave back 😨",
   "published": "2026-12-27T09:00:33+00:00",
+  "hit": false
+ },
+ "SBn28EfGXEk": {
+  "counts": [
+   [
+    "2026-12-28T08:19Z",
+    2432,
+    26
+   ]
+  ],
+  "title": "In this town, you NEVER say five out loud 😨",
+  "published": "2026-12-27T13:00:50+00:00",
   "hit": false
  }
 }
