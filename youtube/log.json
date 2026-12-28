@@ -1,11 +1,91 @@
 [
- {"date": "2026-12-27", "slot": "b", "title": "In this town, you NEVER say five out loud 😨", "theme": "a rule you must never break", "rule": "count your family before bed and never say the extra one out loud", "ending": "the kid never told anybody he counted five, so how did dad know", "youtube": "https://www.youtube.com/shorts/SBn28EfGXEk"},
- {"date": "2026-12-27", "slot": "a", "title": "In this town, you NEVER wave back 😨", "theme": "a rule you must never break", "rule": "never wave back at the man in the yellow coat", "ending": "there is another one behind him, and his hand goes up", "youtube": "https://www.youtube.com/shorts/2MyZR9AIesE"},
- {"date": "2026-12-26", "slot": "b", "title": "In this town, every Friday the pets are in charge 😳", "theme": "the town swaps jobs", "rule": "every Friday the pets are in charge", "ending": "Except my dad. It is Tuesday. He still wants a stick.", "youtube": "https://www.youtube.com/shorts/2WkviKqyxdA"},
- {"date": "2026-12-26", "slot": "a", "title": "In this town, every time you brag, you grow taller 😳", "theme": "a bad habit changes your body", "rule": "every brag makes you grow taller", "ending": "Now everybody says nice things. Except my dad. He says he is the best at it.", "youtube": "https://www.youtube.com/shorts/knPcyzmxzHg"},
- {"date": "2026-12-25", "slot": "b", "title": "In this town, every time you complain, you shrink 😳", "theme": "a bad habit changes your body", "rule": "every complaint makes you shrink", "ending": "little brother says the cake was too small and shrinks", "youtube": "https://www.youtube.com/shorts/F8k9qQGyUHw"},
- {"date": "2026-12-25", "slot": "a", "title": "In this town, every time you laugh, a chicken appears 😳", "theme": "a habit makes things appear", "rule": "every laugh makes a chicken appear", "ending": "nobody lets dad tell jokes", "youtube": "https://www.youtube.com/shorts/8Ra1Uzg330o"},
- {"date": "2026-12-24", "title": "In this town, everybody goes to sleep at 9. Except me.", "rule": "everybody sleeps at nine", "ending": "I'm tired", "youtube": "https://www.youtube.com/shorts/I2iHT1SoZh4", "theme": "only I am different"},
- {"date": "2026-12-20", "title": "In this town, every broken promise makes your head bigger 😳", "rule": "broken promise makes your head bigger", "ending": "dad promised me a dog", "by": "user", "theme": "a bad habit changes your body", "youtube": "https://www.youtube.com/shorts/tkd9JjK4jpc"},
- {"date": "2026-12-19", "title": "In this town, saying \"thank you\" makes you float", "rule": "thank you makes you float", "ending": "", "by": "user", "theme": "nice words do something magic", "youtube": "https://www.youtube.com/shorts/PgwdDo9eVcU"}
+ {
+  "date": "2026-12-28",
+  "slot": "a",
+  "title": "In this town, you NEVER get on the second bus 😨",
+  "theme": "a rule you must never break",
+  "rule": "never get on the second bus, the one with no lights",
+  "ending": "the first bus is only just coming, then our lights go off",
+  "uploading": true
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "b",
+  "title": "In this town, you NEVER say five out loud 😨",
+  "theme": "a rule you must never break",
+  "rule": "count your family before bed and never say the extra one out loud",
+  "ending": "the kid never told anybody he counted five, so how did dad know",
+  "youtube": "https://www.youtube.com/shorts/SBn28EfGXEk"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "a",
+  "title": "In this town, you NEVER wave back 😨",
+  "theme": "a rule you must never break",
+  "rule": "never wave back at the man in the yellow coat",
+  "ending": "there is another one behind him, and his hand goes up",
+  "youtube": "https://www.youtube.com/shorts/2MyZR9AIesE"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "b",
+  "title": "In this town, every Friday the pets are in charge 😳",
+  "theme": "the town swaps jobs",
+  "rule": "every Friday the pets are in charge",
+  "ending": "Except my dad. It is Tuesday. He still wants a stick.",
+  "youtube": "https://www.youtube.com/shorts/2WkviKqyxdA"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "a",
+  "title": "In this town, every time you brag, you grow taller 😳",
+  "theme": "a bad habit changes your body",
+  "rule": "every brag makes you grow taller",
+  "ending": "Now everybody says nice things. Except my dad. He says he is the best at it.",
+  "youtube": "https://www.youtube.com/shorts/knPcyzmxzHg"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "b",
+  "title": "In this town, every time you complain, you shrink 😳",
+  "theme": "a bad habit changes your body",
+  "rule": "every complaint makes you shrink",
+  "ending": "little brother says the cake was too small and shrinks",
+  "youtube": "https://www.youtube.com/shorts/F8k9qQGyUHw"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "a",
+  "title": "In this town, every time you laugh, a chicken appears 😳",
+  "theme": "a habit makes things appear",
+  "rule": "every laugh makes a chicken appear",
+  "ending": "nobody lets dad tell jokes",
+  "youtube": "https://www.youtube.com/shorts/8Ra1Uzg330o"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "In this town, everybody goes to sleep at 9. Except me.",
+  "rule": "everybody sleeps at nine",
+  "ending": "I'm tired",
+  "youtube": "https://www.youtube.com/shorts/I2iHT1SoZh4",
+  "theme": "only I am different"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "In this town, every broken promise makes your head bigger 😳",
+  "rule": "broken promise makes your head bigger",
+  "ending": "dad promised me a dog",
+  "by": "user",
+  "theme": "a bad habit changes your body",
+  "youtube": "https://www.youtube.com/shorts/tkd9JjK4jpc"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "In this town, saying \"thank you\" makes you float",
+  "rule": "thank you makes you float",
+  "ending": "",
+  "by": "user",
+  "theme": "nice words do something magic",
+  "youtube": "https://www.youtube.com/shorts/PgwdDo9eVcU"
+ }
 ]
