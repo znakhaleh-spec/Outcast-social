@@ -62,7 +62,8 @@
   "asset": "6b3006476744d51de7470285",
   "posts": {
    "instagram": "6b30064c3b7750b7ea1ad8b9"
-  }
+  },
+  "note": "On 28 Dec this Instagram post was found as a draft in Buffer, changed by someone else. Do not book it again; ask the user"
  },
  {
   "id": "doll",
@@ -71,8 +72,10 @@
   "thumbnailOffset": 8300,
   "instagram": "Classic Cap, Baggy Shorts, three fits. 1, 2 or 3?\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#outfitideas #streetwear #outcast",
   "tiktok": "Classic Cap, Baggy Shorts, three fits. 1, 2 or 3?\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#outfitideas #streetwear #outcast",
-  "asset": null,
-  "posts": {},
+  "asset": "6b32a947b9f28b2a7143b99a",
+  "posts": {
+   "instagram": "6b32a958308dc3a0c63836eb"
+  },
   "note": "Instagram only (30 Dec already has two TikToks). Book on the night of 28 Dec: Buffer Instagram was full on 27 Dec"
  },
  {
@@ -82,8 +85,10 @@
   "thumbnailOffset": 4600,
   "instagram": "Too scared for the tattoo? The Minimal Original Tee.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#tattoo #graphictee #outcast",
   "tiktok": "Too scared for the tattoo? The Minimal Original Tee.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#tattoo #graphictee #outcast",
-  "asset": null,
-  "posts": {},
+  "asset": "6b32a94978da8b2380234afb",
+  "posts": {
+   "instagram": "6b32a958308dc3a0c63836ec"
+  },
   "note": "Instagram only: 31 Dec already has two TikToks"
  },
  {
@@ -136,7 +141,7 @@
   "posts": {
    "instagram": "6b3157cb65381f754b4f7196"
   },
-  "note": "TikTok version is booked in Metricool for 1 Jan. Metricool Night mode (id 487855000) has the same time: make it a draft"
+  "note": "TikTok version is booked in Metricool for 1 Jan. Metricool Night mode (id 487855000) has the same time: make it a draft. On 28 Dec this Instagram post was found as a draft in Buffer, changed by someone else. Do not book it again; ask the user"
  },
  {
   "id": "newyear",
@@ -147,8 +152,9 @@
   "tiktok": "New year, same me. The Stay Different Tee.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#newyear #dubaistreetwear #outcast",
   "asset": "6b2ad4a6220dccd41a5ceeac",
   "posts": {
-   "tiktok": "6b2ad4bb97b6cc552154759d"
+   "tiktok": "6b2ad4bb97b6cc552154759d",
+   "instagram": "6b32a959342c77b881441625"
   },
-  "note": "Instagram only (TikTok is booked). Moved from Metricool, which is out of posts for December. When booking it in Buffer, first make Metricool 487855041 (uuid -482317208122013220) a draft"
+  "note": "Instagram booked in Buffer 28 Dec; the Metricool copy (uuid -482317208122013220) is a draft"
  }
 ]
