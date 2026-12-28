@@ -33,6 +33,12 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - Middle views per TikTok post: 411 with 11 posts in the week, 3 with 53 posts. Instagram: 124 with 13 posts, 117 with 92 posts. It is a link, not proof, but more posts did not help.
 - So: at most 2 TikToks a day from us, counting everything already booked that day. That includes the evening ReelFactory booking: skip its TikTok when the day already has 2.
 
+## Etsy search check, 28 Dec (this is the main lever now, not more reels)
+- Average reel is about 120 views and shop views barely move. Etsy search is where buyers are.
+- Tested 90+ phrases. We are number 1 of 99 for "baggy gym shorts" and 5th of 151 for "pique shorts". We are not in the first 300 for "streetwear hoodie" (236,000 listings), "snapback hat", "back print tee" and most others.
+- Few listings = we can be seen: compass star hoodie (82), green undervisor hat (88), globe star shirt (101), unisex baggy shorts (469). How often people search these is not known.
+- New titles and tags are drafted in `etsy_search_plan.json`. They are NOT live. Changing Etsy needs the user's yes. Never say they are live before the Etsy data shows it.
+
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
