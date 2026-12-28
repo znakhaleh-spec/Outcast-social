@@ -42,8 +42,8 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - Every day: `python3 -I etsy_rank.py` and product views. Swap words at most every 2 weeks for one product (first time from 11 Jan), only words that truly describe it. Etsy needs time, so do not change them sooner. Judge by views after 2 to 3 weeks.
 
 ## New products, 28 Dec (the user approved all three and the prices)
-- Globe Star Sweatshirt `4650084941` $40.99, Star Back Print Zip Hoodie `4650079854` $53.99, Globe Star Long Sleeve `4650079958` $41.99 (2XL is $3 more). No sale on them, and never add one: the prices are already low. Never write "50% off" or "was" next to them.
-- Printify ids: crew `6b3219b3d2cce98945085942`, zip `6b3219d9d2cce98945085975`, long `6b3219dad2cce98945085977`. Etsy fee is $0.20 each for 4 months.
+- Globe Star Sweatshirt `4650084941` $40.99, Star Back Print Zip Hoodie `4650098957` $53.99 (black, white, navy, grey; 2XL $64.99; replaced page 4650079854 the same day to add white), Globe Star Long Sleeve `4650079958` $41.99 (2XL is $3 more, except the zip hoodie). No sale on them, and never add one: the prices are already low. Never write "50% off" or "was" next to them.
+- Printify ids: crew `6b3219b3d2cce98945085942`, zip `6b321eca14fde90e030103fd` (provider 39, the only one with white), long `6b3219dad2cce98945085977`. Etsy fee is $0.20 each for 4 months.
 - New listings always arrive on Etsy with the front view as first photo and no people photos: Printify's API ignores photo choices. The black back view is the stronger first photo; only the user can move it, in Etsy.
 - Check delivery to the UAE after every new listing. Long sleeve: see log.md.
 - Do not change their titles or tags before 18 Jan.
