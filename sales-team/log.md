@@ -1,5 +1,6 @@
 # Growth log
 
+- 28 Dec 2026 | Etsy titles and tags changed on six listings, with the user's yes. Search places that day in etsy_rank.json (starting point)
 - 28 Dec 2026 | no brand new reel: three were made ahead on 27 Dec and Buffer is full (10 of 10 on both). Instead night, pink, desert and hoodie reels and two story pictures remade with the new hoodie; TikTok 12:00 swapped to manga; four Metricool December posts moved to 4 and 5 Jan. 26 Dec posts after a day: TikTok 99 to 635 views (best: pink hoodie, "Why wear plain when this exists?"), Instagram 29 to 125. The 27 Dec price per wear reel after 13 hours (too early): Instagram 18, TikTok 0. Next new idea: the cap, price per wear, $22.99
 - 27 Dec 2026 | made spot (cap game), board (Stay Different tee, price per wear) and left (pink hoodie). New hoodie photos in; billboard, manga and doll remade with them
 - 27 Dec 2026 | new prices from the user until 25 January (see GROWTH.md). All booked posts in Buffer and Metricool checked: captions say 25 Jan, tee and shorts reels swapped for versions that say 25 Jan. Removed the old hoodie price reel (out/wears.mp4, never posted)

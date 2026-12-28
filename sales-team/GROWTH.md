@@ -26,7 +26,7 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - 28 Dec: Etsy still ends the 50% sale on 5 January. Read it every day. If it still says 5 January on 4 January, change every booked tee, shorts and cap post that says 25 Jan before the 5th ends.
 - Never render `scenes/wears.js` (hoodie price per wear) without checking its price first.
 - Printify is connected too (26 Dec 2026): `https://api.printify.com/v1/...`, no key header, send a User-Agent. Read only, unless the user asks for a change.
-- Do not republish products from Printify: delivery works now and a republish might remove it.
+- Do not republish products from Printify, except title and tags as described under Etsy search.
 - This repo is public: never write the key, or the shop's private numbers, in it. Compare totals in the chat instead.
 
 ## Week check, 27 Dec (Buffer)
@@ -37,14 +37,16 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - Average reel is about 120 views and shop views barely move. Etsy search is where buyers are.
 - Tested 90+ phrases. We are number 1 of 99 for "baggy gym shorts" and 5th of 151 for "pique shorts". We are not in the first 300 for "streetwear hoodie" (236,000 listings), "snapback hat", "back print tee" and most others.
 - Few listings = we can be seen: compass star hoodie (82), green undervisor hat (88), globe star shirt (101), unisex baggy shorts (469). How often people search these is not known.
-- New titles and tags are drafted in `etsy_search_plan.json`. They are NOT live. Changing Etsy needs the user's yes. Never say they are live before the Etsy data shows it.
+- **Live since 28 Dec 11:40 Dubai:** the user said yes, and new titles and tags went on the hoodie, cap, shorts, both adult back print tees and the sweatpants (`etsy_search_plan.json`; old ones in `etsy_titles_before_28dec.json`). Checked after: prices, photos, description and delivery unchanged.
+- How: Printify PUT title and tags, then publish.json with ONLY title and tags true, every other field false. Never publish images, variants, description or shipping. Compare Etsy price and UAE delivery before and after, one product first.
+- Every day: `python3 -I etsy_rank.py` and product views. Swap words at most every 2 weeks for one product (first time from 11 Jan), only words that truly describe it. Etsy needs time, so do not change them sooner. Judge by views after 2 to 3 weeks.
 
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
 2. Buffer list_posts, org `6a6cdeefaba3767824bfa893`, last 7 days, includeMetrics true (save to a file and read it with python: it is big). Leave out posts under 24 hours old. Middle value per channel, then every post at 3 times the middle or more.
 3. **Claims check** on everything booked for the next 2 days, whoever booked it: look at the frames, not only the caption. Remove a booked post if it says something untrue or not confirmed (restock, sold out, last pieces, reviews, numbers of buyers, a delivery promise, the old hoodie price or "5 Jan", a sale that Etsy no longer shows). Never touch posts that are already live.
-4. **Make one reel** on the strongest idea, with a different product, look, setting and joke each time. Same idea, never the same video. Order to try: price per wear (tee 27 Dec and shorts 28 Dec done, next: the Stay Different tee, then the cap, with the price Etsy shows that day), "they all went left", then the search-for-it idea. Every 4th day try a brand new idea.
+4. **Make one reel, only when the next 3 days have a gap** (search comes first since 28 Dec), on the strongest idea, with a different product, look, setting and joke each time. Same idea, never the same video. Order to try: price per wear (tee 27 Dec and shorts 28 Dec done, next: the Stay Different tee, then the cap, with the price Etsy shows that day), "they all went left", then the search-for-it idea. Every 4th day try a brand new idea.
    - Built with code only (`sales-team/reels/reelfactory`, `./build.sh preview NAME`, look at the frames, then `render`). Real product photos, logo straight, print sharp. No AI image or video tools.
    - First second: the product, a number or a question. Ends with the product name. 8 to 11 seconds.
    - Sale words and prices only as Etsy shows them that day. After 25 Jan: none until the user confirms the new price.
@@ -53,5 +55,5 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 7. Message to the user: at most 3 short plain sentences. No homework for them. Sundays: views this week against last week, the best reel, and what changes next.
 
 ## Limits
-Never spend money, change Etsy listings, message strangers, invent reviews or customers, or touch branches `main`, `media` or `claude/robot-factory`. If the user says stop, stop.
+Never spend money, change Etsy listings (except titles and tags of the six named under Etsy search), message strangers, invent reviews or customers, or touch branches `main`, `media` or `claude/robot-factory`. If the user says stop, stop.
 Turn an idea off when its last 3 reels, each a day old, were all under 1.5 times the middle.
