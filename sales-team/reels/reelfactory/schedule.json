@@ -47,8 +47,10 @@
   "tiktok": "The quiet kid turned around. The Classic Hoodie in blue.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#manga #hoodie #outcast",
   "asset": "6b3105cd8ecc7cccc561462d",
   "posts": {
-   "instagram": "6b2ece7fb240e18b87a54c9b"
-  }
+   "instagram": "6b2ece7fb240e18b87a54c9b",
+   "tiktok": "6b2f69636a8dfd2bf71bf279"
+  },
+  "note": "TikTok went into the 28 Dec 12:00 slot, in place of a reel with the old hoodie"
  },
  {
   "id": "skate",
@@ -135,5 +137,18 @@
    "instagram": "6b3157cb65381f754b4f7196"
   },
   "note": "TikTok version is booked in Metricool for 1 Jan. Metricool Night mode (id 487855000) has the same time: make it a draft"
+ },
+ {
+  "id": "newyear",
+  "file": "sales-team/reels/reel-new-year-tee.mp4",
+  "dueAt": "2026-12-31T21:00:00+04:00",
+  "thumbnailOffset": 0,
+  "instagram": "New year, same me. The Stay Different Tee.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#newyear #dubaistreetwear #outcast",
+  "tiktok": "New year, same me. The Stay Different Tee.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#newyear #dubaistreetwear #outcast",
+  "asset": "6b2ad4a6220dccd41a5ceeac",
+  "posts": {
+   "tiktok": "6b2ad4bb97b6cc552154759d"
+  },
+  "note": "Instagram only (TikTok is booked). Moved from Metricool, which is out of posts for December. When booking it in Buffer, first make Metricool 487855041 (uuid -482317208122013220) a draft"
  }
 ]
