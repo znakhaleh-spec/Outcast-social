@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-29",
+  "slot": "b",
+  "title": "In this town, the LAST one found at hide and seek becomes MAYOR 😱",
+  "theme": "genre: last one wins challenge",
+  "genre": "challenge",
+  "rule": "the last one found at hide and seek becomes the mayor",
+  "ending": "the old mayor runs off: your turn to count, and I hide very well",
+  "uploading": true
+ },
+ {
+  "date": "2026-12-29",
   "slot": "a",
   "title": "In this town, the LAST one to leave the circle wins $1,000,000 😱",
   "theme": "genre: last one wins challenge",
