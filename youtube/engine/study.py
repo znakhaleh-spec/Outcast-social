@@ -23,4 +23,10 @@ print(f'middle video: {mid:.0f} views')
 for i, v in sorted(db.items(), key=lambda x: -x[1]['counts'][-1][1]):
     n, likes = v['counts'][-1][1:]; a = age(v); v['hit'] = a >= 24 and n >= 500 and (n >= 3 * mid or n >= 1000); hits += v['hit']; e = log.get(i, {})
     print(f"{'HIT ' if v['hit'] else 'new ' if a < 24 else '    '}{n:>7} views {likes:>4} likes {a / 24:5.1f} days  {v['title']}  [theme: {e.get('theme', '?')}]")
+G = {}
+for i, v in db.items():
+    g = log.get(i, {}).get('genre')
+    if g and age(v) >= 24 and v['counts'][-1][1] >= 50: G.setdefault(g, []).append(v['counts'][-1][1])   # under 50 = YouTube never showed it
+print('GENRES (average of videos over a day old):')
+for g, c in sorted(G.items(), key=lambda x: -sum(x[1]) / len(x[1])): print(f'  {sum(c) / len(c):6.0f}  {g}  {sorted(c, reverse=True)}')
 json.dump(db, open(F, 'w'), indent=1, ensure_ascii=False); print('hits:', hits)

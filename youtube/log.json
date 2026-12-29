@@ -1,12 +1,23 @@
 [
  {
+  "date": "2026-12-29",
+  "slot": "a",
+  "title": "In this town, the LAST one to leave the circle wins $1,000,000 😱",
+  "theme": "genre: last one wins challenge",
+  "genre": "challenge",
+  "rule": "the last one to leave the circle wins one million dollars",
+  "ending": "the note says the circle goes around the whole town",
+  "uploading": true
+ },
+ {
   "date": "2026-12-28",
   "slot": "b",
   "title": "In this town, you NEVER give a snowman a face 😨",
   "theme": "a rule you must never break",
   "rule": "never give a snowman a face, because he wants a better one",
   "ending": "mom asks where my face is, I touch my nose, it is a carrot",
-  "youtube": "https://www.youtube.com/shorts/7lrXpLoOLHc"
+  "youtube": "https://www.youtube.com/shorts/7lrXpLoOLHc",
+  "genre": "mystery"
  },
  {
   "date": "2026-12-28",
@@ -15,7 +26,8 @@
   "theme": "a rule you must never break",
   "rule": "never get on the second bus, the one with no lights",
   "ending": "the first bus is only just coming, then our lights go off",
-  "youtube": "https://www.youtube.com/shorts/uKLAVSnCbU4"
+  "youtube": "https://www.youtube.com/shorts/uKLAVSnCbU4",
+  "genre": "mystery"
  },
  {
   "date": "2026-12-27",
@@ -24,7 +36,8 @@
   "theme": "a rule you must never break",
   "rule": "count your family before bed and never say the extra one out loud",
   "ending": "the kid never told anybody he counted five, so how did dad know",
-  "youtube": "https://www.youtube.com/shorts/SBn28EfGXEk"
+  "youtube": "https://www.youtube.com/shorts/SBn28EfGXEk",
+  "genre": "mystery"
  },
  {
   "date": "2026-12-27",
@@ -33,7 +46,8 @@
   "theme": "a rule you must never break",
   "rule": "never wave back at the man in the yellow coat",
   "ending": "there is another one behind him, and his hand goes up",
-  "youtube": "https://www.youtube.com/shorts/2MyZR9AIesE"
+  "youtube": "https://www.youtube.com/shorts/2MyZR9AIesE",
+  "genre": "mystery"
  },
  {
   "date": "2026-12-26",
@@ -42,7 +56,8 @@
   "theme": "the town swaps jobs",
   "rule": "every Friday the pets are in charge",
   "ending": "Except my dad. It is Tuesday. He still wants a stick.",
-  "youtube": "https://www.youtube.com/shorts/2WkviKqyxdA"
+  "youtube": "https://www.youtube.com/shorts/2WkviKqyxdA",
+  "genre": "silly habit"
  },
  {
   "date": "2026-12-26",
@@ -51,7 +66,8 @@
   "theme": "a bad habit changes your body",
   "rule": "every brag makes you grow taller",
   "ending": "Now everybody says nice things. Except my dad. He says he is the best at it.",
-  "youtube": "https://www.youtube.com/shorts/knPcyzmxzHg"
+  "youtube": "https://www.youtube.com/shorts/knPcyzmxzHg",
+  "genre": "silly habit"
  },
  {
   "date": "2026-12-25",
@@ -60,7 +76,8 @@
   "theme": "a bad habit changes your body",
   "rule": "every complaint makes you shrink",
   "ending": "little brother says the cake was too small and shrinks",
-  "youtube": "https://www.youtube.com/shorts/F8k9qQGyUHw"
+  "youtube": "https://www.youtube.com/shorts/F8k9qQGyUHw",
+  "genre": "silly habit"
  },
  {
   "date": "2026-12-25",
@@ -69,7 +86,8 @@
   "theme": "a habit makes things appear",
   "rule": "every laugh makes a chicken appear",
   "ending": "nobody lets dad tell jokes",
-  "youtube": "https://www.youtube.com/shorts/8Ra1Uzg330o"
+  "youtube": "https://www.youtube.com/shorts/8Ra1Uzg330o",
+  "genre": "silly habit"
  },
  {
   "date": "2026-12-24",
@@ -77,7 +95,8 @@
   "rule": "everybody sleeps at nine",
   "ending": "I'm tired",
   "youtube": "https://www.youtube.com/shorts/I2iHT1SoZh4",
-  "theme": "only I am different"
+  "theme": "only I am different",
+  "genre": "silly habit"
  },
  {
   "date": "2026-12-20",
@@ -86,7 +105,8 @@
   "ending": "dad promised me a dog",
   "by": "user",
   "theme": "a bad habit changes your body",
-  "youtube": "https://www.youtube.com/shorts/tkd9JjK4jpc"
+  "youtube": "https://www.youtube.com/shorts/tkd9JjK4jpc",
+  "genre": "silly habit"
  },
  {
   "date": "2026-12-19",

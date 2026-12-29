@@ -1,0 +1,1242 @@
+{
+ "title": "In this town, the LAST one to leave the circle wins $1,000,000 😱",
+ "theme": "genre: last one wins challenge",
+ "genre": "challenge",
+ "description": "In this town, everybody stepped into the red circle. The last one to leave wins one million dollars. On day three, only two of us were left... 👀\n\nHow long would you stay?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "last to leave",
+  "challenge",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  5,
+  12
+ ],
+ "tail": 0.15,
+ "lines": [
+  {
+   "say": "In this town, the last one to leave the circle wins one million dollars.",
+   "key": [
+    "last",
+    "million"
+   ],
+   "feel": "happy",
+   "pause": 0.1,
+   "shots": [
+    {
+     "place": "park",
+     "cam": "high",
+     "cast": [
+      {
+       "who": "dad",
+       "x": -3.4,
+       "z": -0.6,
+       "face": "happy",
+       "pose": "cheer"
+      },
+      {
+       "who": "mayor",
+       "x": -1.2,
+       "z": -1.6,
+       "face": "grin"
+      },
+      {
+       "who": "girl",
+       "x": 1.4,
+       "z": -1.4,
+       "face": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": "baker",
+       "x": 3.5,
+       "z": -0.5,
+       "face": "laugh"
+      },
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 1,
+       "face": "happy"
+      },
+      {
+       "who": "v2",
+       "x": -2.4,
+       "z": 1.3,
+       "face": "happy"
+      },
+      {
+       "who": "v4",
+       "x": 2.5,
+       "z": 1.3,
+       "face": "smile"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          5.2,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "push": 0.3,
+     "sfx": "ding",
+     "len": 0.55
+    },
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "boss",
+       "x": 0,
+       "z": 0,
+       "face": "grin",
+       "hold": "cash",
+       "pose": "hold"
+      }
+     ],
+     "props": [
+      {
+       "name": "cash",
+       "x": -1.9,
+       "y": 0,
+       "z": 0.4,
+       "scale": 1.5
+      },
+      {
+       "name": "cash",
+       "x": 1.9,
+       "y": 0,
+       "z": 0.4,
+       "scale": 1.5
+      }
+     ],
+     "sfx": "cash",
+     "len": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Everybody stepped in.",
+   "key": [
+    "Everybody"
+   ],
+   "feel": "calm",
+   "shots": [
+    {
+     "place": "park",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "dad",
+       "x": -3.4,
+       "z": -0.6,
+       "face": "happy",
+       "pose": "cheer"
+      },
+      {
+       "who": "mayor",
+       "x": -1.2,
+       "z": -1.6,
+       "face": "grin"
+      },
+      {
+       "who": "girl",
+       "x": 1.4,
+       "z": -1.4,
+       "face": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": "baker",
+       "x": 3.5,
+       "z": -0.5,
+       "face": "laugh"
+      },
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 1,
+       "face": "happy"
+      },
+      {
+       "who": "v2",
+       "x": -2.4,
+       "z": 1.3,
+       "face": "happy"
+      },
+      {
+       "who": "v4",
+       "x": 2.5,
+       "z": 1.3,
+       "face": "smile"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          5.2,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "orbit": 0.5,
+     "sfx": "crowd"
+    }
+   ]
+  },
+  {
+   "say": "Hour one. My dad left. He forgot his sandwich.",
+   "key": [
+    "dad",
+    "sandwich"
+   ],
+   "feel": "calm",
+   "pause": 0.1,
+   "shots": [
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "dad",
+       "x": 0,
+       "z": 0,
+       "face": "shocked",
+       "pose": "think"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "len": 0.4
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "x": [
+        -1,
+        3.5
+       ],
+       "z": 0,
+       "face": "worried",
+       "pose": "run",
+       "turn": 1.2
+      },
+      {
+       "who": "kid",
+       "x": -2.4,
+       "z": 0,
+       "face": "laugh"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": -2,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "sfx": "whoosh",
+     "len": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Hour ten. The mayor fell asleep, and rolled out.",
+   "key": [
+    "mayor",
+    "rolled"
+   ],
+   "feel": "happy",
+   "pause": 0.1,
+   "shots": [
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": 0,
+       "face": "sleepy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "night": 0.35,
+     "len": 0.45,
+     "dist": 1.25
+    },
+    {
+     "place": "park",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": [
+        -0.2,
+        1.6
+       ],
+       "z": 0,
+       "face": "sleepy",
+       "pose": "lie",
+       "spin": 0,
+       "tall": 1
+      },
+      {
+       "who": "kid",
+       "x": -2.2,
+       "z": -0.4,
+       "face": "shocked",
+       "pose": "point"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": -1.6,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "night": 0.35,
+     "sfx": "boing",
+     "len": 0.55,
+     "dist": 1.0,
+     "lookY": 2.4
+    }
+   ]
+  },
+  {
+   "say": "Day two. It rained. Everyone ran home.",
+   "key": [
+    "rained"
+   ],
+   "feel": "sad",
+   "pause": 0.1,
+   "shots": [
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "sad",
+       "pose": "sad"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3.4,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "fx": "rain",
+     "night": 0.4,
+     "sfx": "splash",
+     "len": 0.5
+    },
+    {
+     "place": "park",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "v2",
+       "x": [
+        0,
+        4
+       ],
+       "z": 0,
+       "face": "scared",
+       "pose": "run",
+       "turn": 1.2
+      },
+      {
+       "who": "baker",
+       "x": [
+        -2,
+        2
+       ],
+       "z": -1,
+       "face": "scared",
+       "pose": "run",
+       "turn": 1.2
+      },
+      {
+       "who": "kid",
+       "x": -3.4,
+       "z": 0.6,
+       "face": "sad"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": -3,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "fx": "rain",
+     "night": 0.4,
+     "len": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Day three. Only two of us were left. Me, and a girl who never blinked.",
+   "key": [
+    "two",
+    "never",
+    "blinked"
+   ],
+   "feel": "spooky",
+   "pause": 0.1,
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.8,
+       "z": 0,
+       "face": "worried"
+      },
+      {
+       "who": "girl",
+       "x": 1.8,
+       "z": -0.3,
+       "face": "neutral"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3.8,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "night": 0.55,
+     "len": 0.5
+    },
+    {
+     "place": "park",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 0,
+       "z": 0,
+       "face": "neutral"
+      }
+     ],
+     "night": 0.6,
+     "push": 0.35,
+     "sfx": "rumble",
+     "len": 0.5
+    }
+   ]
+  },
+  {
+   "parts": [
+    [
+     "She leaned over.",
+     "spooky"
+    ],
+    [
+     "How long have you been here?",
+     "whisper"
+    ]
+   ],
+   "say": "She leaned over. How long have you been here?",
+   "key": [
+    "How",
+    "long"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1,
+       "z": 0,
+       "face": "worried",
+       "turn": 0.5
+      },
+      {
+       "who": "girl",
+       "x": 1,
+       "z": 0,
+       "face": "neutral",
+       "turn": -0.6,
+       "talk": true
+      }
+     ],
+     "night": 0.6,
+     "push": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Three days, I said.",
+   "key": [
+    "Three"
+   ],
+   "feel": "calm",
+   "shots": [
+    {
+     "place": "park",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "smug",
+       "talk": true
+      }
+     ],
+     "night": 0.6
+    }
+   ]
+  },
+  {
+   "say": "She smiled. I have been here three years.",
+   "key": [
+    "three",
+    "years"
+   ],
+   "feel": "spooky",
+   "pause": 0.15,
+   "shots": [
+    {
+     "place": "park",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 0,
+       "z": 0,
+       "face": "grin",
+       "talk": true
+      }
+     ],
+     "night": 0.6,
+     "push": 0.3,
+     "len": 0.5
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 0,
+       "z": 0,
+       "face": "grin"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          2.6,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "name": "plant",
+       "x": -1.0,
+       "y": 0,
+       "z": 0.7,
+       "scale": 0.9
+      },
+      {
+       "name": "plant",
+       "x": 1.0,
+       "y": 0,
+       "z": 0.6,
+       "scale": 1.1
+      },
+      {
+       "name": "plant",
+       "x": 0.1,
+       "y": 0,
+       "z": 1.1,
+       "scale": 0.7
+      }
+     ],
+     "night": 0.6,
+     "sfx": "gasp",
+     "len": 0.5
+    }
+   ]
+  },
+  {
+   "parts": [
+    [
+     "Then my mom walked by.",
+     "calm"
+    ],
+    [
+     "Pizza!",
+     "shout"
+    ]
+   ],
+   "say": "Then my mom walked by. Pizza!",
+   "key": [
+    "Pizza"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mom",
+       "x": 0,
+       "z": 0,
+       "face": "happy",
+       "hold": "pizza",
+       "pose": "hold",
+       "talk": true
+      }
+     ],
+     "night": 0.3,
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "say": "The girl ran. I won! One million dollars!",
+   "key": [
+    "won",
+    "million"
+   ],
+   "feel": "shout",
+   "pause": 0.1,
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "girl",
+       "x": [
+        0,
+        3.4
+       ],
+       "z": 0,
+       "face": "happy",
+       "pose": "run",
+       "turn": 1.2
+      },
+      {
+       "who": "kid",
+       "x": -2.2,
+       "z": 0,
+       "face": "shocked"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": -2,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "night": 0.2,
+     "sfx": "whoosh",
+     "len": 0.35
+    },
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "laugh",
+       "pose": "cheer"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          3,
+          0.16
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "fx": "confetti",
+     "sfx": "cash",
+     "len": 0.65
+    }
+   ]
+  },
+  {
+   "say": "I opened the case. No money. Just a note.",
+   "key": [
+    "No",
+    "money",
+    "note"
+   ],
+   "feel": "shock",
+   "pause": 0.1,
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": -0.6,
+       "face": [
+        "happy",
+        "shocked"
+       ]
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          2.2,
+          0.5,
+          1.5
+         ],
+         "pos": [
+          0,
+          0.25,
+          0
+         ],
+         "color": "#2b2f3a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.0,
+          0.1,
+          1.3
+         ],
+         "pos": [
+          0,
+          0.52,
+          0
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.2,
+          1.5,
+          0.2
+         ],
+         "pos": [
+          0,
+          1.15,
+          -0.75
+         ],
+         "rot": [
+          -0.25,
+          0,
+          0
+         ],
+         "color": "#2b2f3a"
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 1.5,
+       "scale": 1.2
+      }
+     ],
+     "night": 0.45,
+     "sfx": "door",
+     "len": 0.55,
+     "lookY": 2.2,
+     "dist": 0.8
+    },
+    {
+     "place": "park",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "worried"
+      }
+     ],
+     "night": 0.55,
+     "push": 0.25,
+     "len": 0.45
+    }
+   ]
+  },
+  {
+   "parts": [
+    [
+     "It said.",
+     "whisper"
+    ],
+    [
+     "The circle goes around the whole town.",
+     "spooky"
+    ]
+   ],
+   "say": "It said. The circle goes around the whole town.",
+   "key": [
+    "whole",
+    "town"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.7,
+       "z": 0.6,
+       "face": "scared",
+       "pose": "point",
+       "turn": 0.5
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          3.6,
+          4.4,
+          0.12
+         ],
+         "pos": [
+          0,
+          3.2,
+          0
+         ],
+         "color": "#fff7df"
+        },
+        {
+         "shape": "ring",
+         "size": [
+          1.35,
+          0.13
+         ],
+         "pos": [
+          0,
+          3.3,
+          0.1
+         ],
+         "color": "#ff2b2b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.42,
+          0.34,
+          0.1
+         ],
+         "pos": [
+          -0.5,
+          3.6,
+          0.1
+         ],
+         "color": "#3a6fd8"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.42,
+          0.34,
+          0.1
+         ],
+         "pos": [
+          0.3,
+          3.75,
+          0.1
+         ],
+         "color": "#e0a030"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.42,
+          0.34,
+          0.1
+         ],
+         "pos": [
+          -0.1,
+          3.1,
+          0.1
+         ],
+         "color": "#4aa35a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.42,
+          0.34,
+          0.1
+         ],
+         "pos": [
+          0.6,
+          3.0,
+          0.1
+         ],
+         "color": "#a050c0"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.42,
+          0.34,
+          0.1
+         ],
+         "pos": [
+          -0.7,
+          2.95,
+          0.1
+         ],
+         "color": "#d06040"
+        }
+       ],
+       "x": 1.7,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "night": 0.6,
+     "len": 0.45,
+     "lookX": 0.9,
+     "dist": 1.45
+    },
+    {
+     "place": "street",
+     "cam": "aerial",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "scared"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ring",
+         "size": [
+          30,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.08,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ff2b2b",
+         "glow": 0.35
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": -25.5
+      }
+     ],
+     "night": 0.75,
+     "sfx": "rumble",
+     "pull": 0.35,
+     "len": 0.55,
+     "dist": 1.15
+    }
+   ]
+  }
+ ]
+}

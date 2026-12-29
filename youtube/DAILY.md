@@ -19,6 +19,31 @@
 - Family friendly and kind: nobody is hurt, no weapons, no scary gore, no dangerous stunts a child might copy, no jokes about looks, skin, religion or money problems.
 - Work and push only on branch `claude/loving-feynman-ruzumi`. Never touch `main` or `media`, no pull requests.
 
+## A new genre every day (the user, 29 Dec 2026: this wins over every older recipe below)
+"make sure every day you test out a new like genre. Like it's still like the same style, same animation, same everything for the Roblox videos, but like just try out different genres and see which one works the best, and whatever works the best you just keep using it."
+- **Only the kind of story changes.** Same look, characters, voice, music, captions, and "In this town" opening.
+- **One genre a day, both slots** (two different stories), so each genre gets two fair tries. Set `"genre"` in the story file and in the log entry, in exactly these words:
+
+| Day | Genre | What it is |
+|---|---|---|
+| 29 Dec | challenge | last one to do something wins a prize |
+| 30 Dec | superhero | the kid gets one odd power, with one catch |
+| 31 Dec | time travel | a clock, a door or a phone call from tomorrow |
+| 1 Jan | detective | who did it? Clues the viewer can spot, answer in the last line |
+| 2 Jan | rich and poor | a kid gets one million dollars or a tiny job turns huge. Never laugh at anyone for having little |
+| 3 Jan | emotional | a friend, grandma or a dog, with a warm surprise ending |
+| 4 Jan | school drama | new kid, secret club, teacher with a secret |
+| 5 Jan | adventure | a map, a hidden door, a trip under the town |
+| 6 Jan | robots and space | a robot, a visitor from space, a machine that gets it wrong |
+| 7 Jan | game show | choose door one or two, and the viewer picks along |
+
+- Already tried: **mystery** (the "NEVER" stories: 2,500, 1,285, 1,119, and one stuck at 2 that YouTube never showed) and **silly habit** (1,214 to 1,487).
+- **Compare fairly:** `python3 engine/study.py` prints the average per genre, counting only videos over a day old and leaving out any under 50 views (YouTube never showed those). Both videos of a day count, never one lucky video alone.
+- **Early winner:** a genre whose two videos both pass 3,000 views takes slot a from the next day. Slot b keeps testing the list.
+- **After the list (from 9 Jan):** the genre with the best average takes both slots, with a new story each time. If its last 4 videos average under half of its best days, use slot b to test new genres again.
+- What stays true for every genre: the rule or prize in the first 2 seconds, 100 to 130 words, a new fact every line, a twist in the last sentence that leads back to the first, all the safety rules above. The night, the monster and "NEVER" are only for mystery.
+- Final message each day: name the genre being tested. When a winner is chosen, say which and its views.
+
 ## Study what went viral, then make more of it
 The user, 24 Dec 2026: "study which ones went viral. And then whatever went viral, you like make the same theme of that question, so viewers can keep engaging."
 - Every run, before writing: `python3 engine/study.py`. It ranks all videos by views and marks a **HIT** (a day old, 500+ views, and either 3 times the middle video or 1,000+ views).
@@ -31,11 +56,11 @@ The user, 24 Dec 2026: "study which ones went viral. And then whatever went vira
 - Describe the theme in the story file and in the log (`"theme"`), in the same words each time, so the ranking can group them.
 - Sundays, slot a: add two lines to the final message: the week's best video with its views, and what theme comes next.
 
-## Going bigger: what the million-view videos do (researched 26 Dec 2026, this wins over the older recipe)
+## Going bigger: what the million-view videos do (researched 26 Dec 2026; the full recipe for the mystery genre)
 The user, 26 Dec 2026: "they're only getting like in the 1K, 2K spot. So I needed to go up because the whole goal of this is to make money." Then, about the character in the first mystery story: "Make that yellow guy scarier make him a monster".
 - Every silly habit video stopped at 1,240 to 1,470 views whatever the rule. The broken promise video was watched only 46% of the way (26 of 56 seconds).
 - Similar channels' biggest: "Nobody Steps on the Ground" 17M, "Sleeping Inside Is DEADLY" 8.3M, "Walking Alone Is DEADLY" 8M, "You Are Not Allowed To Speak" 7.2M, "Every Door Has a Line of Salt" 6.9M, "You Forget Everything When You Turn 12" 2.8M. Copy the shape, never their rule, plot, words or monster.
-- **Shape (default for BOTH slots until 6 of them are a day old):** a rule with danger or a secret behind it, one kid, one night, one question the viewer needs answered, and a twist in the last line.
+- **Shape (for mystery):** a rule with danger or a secret behind it, one kid, one night, one question the viewer needs answered, and a twist in the last line.
   1. 0 to 2 s: the rule, with the threat already on screen. No town view, no greeting.
   2. What happened to someone who broke it (one detail, like toast that is still warm).
   3. The kid's turn: something goes wrong. Short sentences, a new fact every line, no list of townspeople.
@@ -52,11 +77,11 @@ The user, 26 Dec 2026: "they're only getting like in the 1K, 2K spot. So I neede
 ## Steps (about 25 minutes)
 1. `D=$(TZ=Asia/Dubai date +%F)`, `S=a` or `S=b` (the scheduled message says which), `N=$D-$S`. If `log.json` already has an entry for D and this `slot` **with a `youtube` link**, stop: this slot is done. If that entry has only `uploading: true`, an earlier run may have uploaded: look at the channel feed (step 8) and do not upload again unless the title is certainly not there after 10 minutes.
 2. `W=/tmp/town; ./engine/setup.sh $W` (from this folder).
-3. If `videos/$N.mp4` already exists, it was made and checked before: go to step 6. If `stories/$N.json` exists, use it. If not, write it (see below). Run the study above, pick the theme for this slot, then read `log.json` and do not repeat a rule, twist or ending already used.
+3. If `videos/$N.mp4` already exists, it was made and checked before: go to step 6. If `stories/$N.json` exists, use it. If not, write it (see below). Run the study above, take today's genre from the table (or the winner), then read `log.json` and do not repeat a rule, twist or ending already used.
 4. `./engine/make.sh stills stories/$N.json $W`, then **look at** every `$W/sheet*.jpg` (Read tool). One picture per shot, in order. Fix and redraw until each is clearly right: nobody cut off or hidden, hats sit on the hair, the picture shows what the words say, sizes make sense, captions do not cover a face.
 5. `./engine/make.sh video stories/$N.json $W videos/$N.mp4` in the background (about 8 minutes).
 6. Check: `./engine/check.sh videos/$N.mp4 stories/$N.json $W` must end in `ALL OK`, and look at `$W/check.jpg`.
-7. Remove videos older than 3 days from `videos/`, add `{"date","slot","title","theme","rule","ending","uploading":true}` to `log.json`, commit and push story, video, log and `views.json`.
+7. Remove videos older than 3 days from `videos/`, add `{"date","slot","title","theme","genre","rule","ending","uploading":true}` to `log.json`, commit and push story, video, log and `views.json`.
 8. **Wait for the time**: do not upload before 13:00 (slot a) or 17:00 (slot b) Dubai. If it is earlier, wait with one background command that sleeps until then. If it is later, upload at once. Upload with the Zapier connector: app `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video` (use `inspect_zapier_actions` once if needed). Params: `title`, `description`, `tags` from the story; `video` = `https://raw.githubusercontent.com/znakhaleh-spec/Outcast-social/claude/loving-feynman-ruzumi/youtube/videos/$N.mp4`; `privacy_status` "public"; `category_id` "1"; `made_for_kids` false; `default_language` and `default_audio_language` "en". First open the raw URL with `curl -sI` and wait for 200. If the call errors or times out, **do not call it again** until the feed shows the title is not there: `curl -s "https://www.youtube.com/feeds/videos.xml?channel_id=UCg0by8lEIhhwyRSUtwaIukA"`. **One Zapier call per upload and no other Zapier calls except the Sunday report**: the free plan has 100 a month and two videos a day use about 62.
 9. Check the link opens (`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=ID` gives 200 and the channel name). Put `youtube` (the /shorts/ link) in the log entry, remove `uploading`, commit and push.
 10. Last message to the user, in plain short words: the title and the link, or what went wrong and the one thing they need to do.
