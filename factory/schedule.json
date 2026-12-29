@@ -166,24 +166,32 @@
   "format": "plain vs ours reveal",
   "file": "factory/out/2026-12-20-viral/v07.mp4",
   "caption": "What other brands make vs what we make.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#graphictee #smallbrand #streetwear #outcast",
-  "dueAt": "2026-12-28T12:00:00+04:00",
-  "dueAt_tiktok": "2026-12-29T12:00:00+04:00",
-  "status": "pending",
-  "posts": {},
+  "dueAt": "2026-12-29T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-29T16:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b335df27cf40506c88346ab",
+   "tiktok": "6b335df2f01cea63a0e06749"
+  },
   "aiGenerated": true,
-  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking"
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking",
+  "asset": "6b335dde6955cd125532f874"
  },
  {
   "id": "v08",
   "format": "drop hype",
   "file": "factory/out/2026-12-20-viral/v08.mp4",
   "caption": "The tee everyone asked about. Live on Etsy, link in bio.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#newdrop #graphictee #streetwear #outcast",
-  "dueAt": "2026-12-28T21:00:00+04:00",
-  "dueAt_tiktok": "2026-12-29T16:00:00+04:00",
-  "status": "pending",
-  "posts": {},
+  "dueAt": "2027-01-01T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-30T16:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b335df313c76ae062288686",
+   "tiktok": "6b335df37cf40506c88346ad"
+  },
   "aiGenerated": true,
-  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking"
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking",
+  "asset": "6b335de038c905d7d84aa578"
  },
  {
   "id": "v09",
@@ -548,12 +556,16 @@
   "format": "drop hype: colourways",
   "file": "factory/out/2026-12-21-week/w02.mp4",
   "caption": "7 colours. One cap. Which one's yours?\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#snapback #cap #streetwear #outcast",
-  "dueAt": "2026-12-29T21:00:00+04:00",
-  "dueAt_tiktok": "2026-12-30T12:00:00+04:00",
-  "status": "pending",
-  "posts": {},
+  "dueAt": "2026-12-31T12:00:00+04:00",
+  "dueAt_tiktok": "2026-12-31T16:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b335df4540cfa94438b45fa",
+   "tiktok": "6b335df4f01cea63a0e0674e"
+  },
   "aiGenerated": true,
-  "note": "real cap product photos sent 21 Dec | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking"
+  "note": "real cap product photos sent 21 Dec | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking",
+  "asset": "6b335de16955cd125532f87a"
  },
  {
   "id": "w03",
