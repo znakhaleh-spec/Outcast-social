@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-30",
+  "slot": "b",
+  "title": "In this town, I'm the only INVISIBLE hero 😱 but there's a catch",
+  "theme": "genre: one odd power with a catch",
+  "genre": "superhero",
+  "rule": "the kid can turn invisible, but every time one person forgets him",
+  "ending": "mom calls him little boy and asks if he is lost: but you can still see me, right?",
+  "uploading": true
+ },
+ {
+  "date": "2026-12-30",
   "slot": "a",
   "title": "In this town, you get ONE superpower when you turn 10 😱",
   "theme": "genre: one odd power with a catch",
