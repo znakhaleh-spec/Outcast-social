@@ -30,6 +30,11 @@
     "2026-12-29T12:20Z",
     1276,
     23
+   ],
+   [
+    "2026-12-30T08:19Z",
+    1277,
+    23
    ]
   ],
   "title": "In this town, everybody goes to sleep at 9. Except me.",
@@ -65,6 +70,11 @@
    ],
    [
     "2026-12-29T12:20Z",
+    6,
+    0
+   ],
+   [
+    "2026-12-30T08:19Z",
     6,
     0
    ]
@@ -104,6 +114,11 @@
     "2026-12-29T12:20Z",
     9,
     1
+   ],
+   [
+    "2026-12-30T08:19Z",
+    9,
+    1
    ]
   ],
   "title": "In This Town... Every Time You Break A Promise, Your Head Gets Bigger! (Part 1)",
@@ -139,6 +154,11 @@
    ],
    [
     "2026-12-29T12:20Z",
+    1246,
+    7
+   ],
+   [
+    "2026-12-30T08:19Z",
     1246,
     7
    ]
@@ -178,6 +198,11 @@
     "2026-12-29T12:20Z",
     10,
     2
+   ],
+   [
+    "2026-12-30T08:19Z",
+    10,
+    2
    ]
   ],
   "title": "In this town, saying \"thank you\" makes you float 🫠",
@@ -210,6 +235,11 @@
     "2026-12-29T12:20Z",
     1487,
     10
+   ],
+   [
+    "2026-12-30T08:19Z",
+    1486,
+    10
    ]
   ],
   "title": "In this town, every time you laugh, a chicken appears 😳",
@@ -236,6 +266,11 @@
    [
     "2026-12-29T12:20Z",
     1329,
+    10
+   ],
+   [
+    "2026-12-30T08:19Z",
+    1331,
     10
    ]
   ],
@@ -264,6 +299,11 @@
     "2026-12-29T12:20Z",
     1331,
     14
+   ],
+   [
+    "2026-12-30T08:19Z",
+    1335,
+    14
    ]
   ],
   "title": "In this town, every time you brag, you grow taller 😳",
@@ -291,6 +331,11 @@
     "2026-12-29T12:20Z",
     1214,
     9
+   ],
+   [
+    "2026-12-30T08:19Z",
+    1214,
+    9
    ]
   ],
   "title": "In this town, every Friday the pets are in charge 😳",
@@ -313,6 +358,11 @@
     "2026-12-29T12:20Z",
     2,
     1
+   ],
+   [
+    "2026-12-30T08:19Z",
+    2,
+    1
    ]
   ],
   "title": "In this town, you NEVER wave back 😨",
@@ -329,6 +379,11 @@
    [
     "2026-12-29T12:20Z",
     2504,
+    25
+   ],
+   [
+    "2026-12-30T08:19Z",
+    2509,
     25
    ]
   ],
@@ -347,6 +402,11 @@
     "2026-12-29T12:20Z",
     1286,
     10
+   ],
+   [
+    "2026-12-30T08:19Z",
+    1287,
+    10
    ]
   ],
   "title": "In this town, you NEVER get on the second bus 😨",
@@ -359,11 +419,16 @@
     "2026-12-29T12:20Z",
     1122,
     6
+   ],
+   [
+    "2026-12-30T08:19Z",
+    1116,
+    6
    ]
   ],
   "title": "In this town, you NEVER give a snowman a face 😨",
   "published": "2026-12-28T13:00:38+00:00",
-  "hit": false
+  "hit": true
  },
  "sqXO3X5Ynso": {
   "counts": [
@@ -371,10 +436,27 @@
     "2026-12-29T12:20Z",
     721,
     8
+   ],
+   [
+    "2026-12-30T08:19Z",
+    1028,
+    9
    ]
   ],
   "title": "In this town, the LAST one to leave the circle wins $1,000,000 😱",
   "published": "2026-12-29T09:00:56+00:00",
+  "hit": false
+ },
+ "EqnKtpq1Z_4": {
+  "counts": [
+   [
+    "2026-12-30T08:19Z",
+    1065,
+    8
+   ]
+  ],
+  "title": "In this town, the LAST one found at hide and seek becomes MAYOR 😱",
+  "published": "2026-12-29T13:00:35+00:00",
   "hit": false
  }
 }

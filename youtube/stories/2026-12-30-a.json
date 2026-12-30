@@ -1,0 +1,2195 @@
+{
+ "title": "In this town, you get ONE superpower when you turn 10 😱",
+ "theme": "genre: one odd power with a catch",
+ "genre": "superhero",
+ "description": "In this town, everybody gets one superpower when they turn ten. Mine can stop time. But my grandma told me one thing... 👀\n\nWhat would your superpower be?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "superpower",
+  "superhero",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  6,
+  12
+ ],
+ "tail": 0.15,
+ "lines": [
+  {
+   "say": "In this town, everybody gets one superpower when they turn ten.",
+   "key": [
+    "superpower",
+    "ten"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "mom",
+       "x": [
+        4.5,
+        1.9
+       ],
+       "z": 0,
+       "face": "laugh",
+       "pose": "fly",
+       "y": [
+        2.2,
+        3.6
+       ],
+       "turn": -0.4,
+       "extra": true
+      },
+      {
+       "who": "dad",
+       "x": -1.7,
+       "z": 0,
+       "face": "grin",
+       "pose": "cheer",
+       "freeze": 0.2
+      },
+      {
+       "who": "kid",
+       "x": 1.9,
+       "z": 0.6,
+       "face": "laugh",
+       "pose": "cheer",
+       "extra": true
+      }
+     ],
+     "props": [
+      {
+       "name": "bus",
+       "x": -1.7,
+       "y": 5.9,
+       "z": 0,
+       "scale": 0.7
+      }
+     ],
+     "sfx": "whoosh",
+     "len": 0.55,
+     "lookY": 3.8,
+     "lookX": 0.1,
+     "dist": 1.4
+    },
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "grin",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "name": "cake",
+       "x": 1.6,
+       "y": 0,
+       "z": 0.7,
+       "scale": 1.3
+      }
+     ],
+     "sfx": "ding",
+     "dist": 1.25,
+     "len": 0.45
+    }
+   ],
+   "pause": 0.1,
+   "feel": "happy"
+  },
+  {
+   "say": "My mom can fly. My dad can lift a bus.",
+   "key": [
+    "fly",
+    "bus"
+   ],
+   "shots": [
+    {
+     "place": "sky",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mom",
+       "x": [
+        -1.2,
+        1.2
+       ],
+       "z": 0,
+       "face": "laugh",
+       "pose": "fly",
+       "turn": 0.6
+      }
+     ],
+     "sfx": "whoosh",
+     "len": 0.45
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "x": 0,
+       "z": 0,
+       "face": "smug",
+       "pose": "cheer",
+       "freeze": 0.2
+      }
+     ],
+     "props": [
+      {
+       "name": "bus",
+       "x": 0,
+       "y": [
+        5.4,
+        6
+       ],
+       "z": 0,
+       "scale": 0.8
+      }
+     ],
+     "sfx": "boing",
+     "len": 0.55,
+     "lookY": 4,
+     "dist": 1.7
+    }
+   ],
+   "pause": 0.1,
+   "feel": "happy"
+  },
+  {
+   "say": "I blew out my candles. I clapped. And everything stopped.",
+   "key": [
+    "clapped",
+    "everything",
+    "stopped"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": -1,
+       "face": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": "grandma",
+       "x": -2.6,
+       "z": -1.2,
+       "face": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": "girl",
+       "x": 2.6,
+       "z": -1.2,
+       "face": "laugh",
+       "pose": "cheer"
+      }
+     ],
+     "props": [
+      {
+       "name": "cake",
+       "x": 0,
+       "y": 0,
+       "z": 0.9,
+       "scale": 1.5
+      }
+     ],
+     "len": 0.38
+    },
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": [
+        "grin",
+        "shocked"
+       ],
+       "pose": "clap"
+      }
+     ],
+     "fx": "flash",
+     "sfx": "thud",
+     "len": 0.27,
+     "dist": 1.2
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": [
+        0,
+        0.3
+       ],
+       "z": -0.6,
+       "face": "shocked",
+       "pose": "stand"
+      },
+      {
+       "who": "grandma",
+       "x": -2.6,
+       "z": -1.2,
+       "face": "happy",
+       "pose": "stand",
+       "freeze": 0.35
+      },
+      {
+       "who": "girl",
+       "x": 2.8,
+       "z": -1.2,
+       "face": "laugh",
+       "pose": "cheer",
+       "freeze": 0.52
+      }
+     ],
+     "props": [
+      {
+       "name": "balloon",
+       "x": -1.4,
+       "y": 3.4,
+       "z": -2,
+       "scale": 0.9
+      }
+     ],
+     "night": 0.3,
+     "len": 0.35
+    }
+   ],
+   "pause": 0.15,
+   "feel": "shock"
+  },
+  {
+   "say": "The birds. The cars. Even my mom, in the air.",
+   "key": [
+    "birds",
+    "cars",
+    "mom"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "shocked",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "ball",
+         "size": [
+          0.45
+         ],
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "color": "#3f8cff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          0.45,
+          0.25,
+          0
+         ],
+         "color": "#3f8cff"
+        },
+        {
+         "shape": "cone",
+         "size": [
+          0.12,
+          0.35
+         ],
+         "pos": [
+          0.85,
+          0.25,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          -1.57
+         ],
+         "color": "#ffb02e"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.08
+         ],
+         "pos": [
+          0.58,
+          0.38,
+          0.25
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          0.08,
+          1.1
+         ],
+         "pos": [
+          -0.05,
+          0.35,
+          0.6
+         ],
+         "rot": [
+          -0.6,
+          0,
+          0
+         ],
+         "color": "#2b6fd6"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          0.08,
+          1.1
+         ],
+         "pos": [
+          -0.05,
+          0.35,
+          -0.6
+         ],
+         "rot": [
+          0.6,
+          0,
+          0
+         ],
+         "color": "#2b6fd6"
+        }
+       ],
+       "x": -1.9,
+       "y": 5.2,
+       "z": 0.3
+      },
+      {
+       "make": [
+        {
+         "shape": "ball",
+         "size": [
+          0.45
+         ],
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "color": "#3f8cff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          0.45,
+          0.25,
+          0
+         ],
+         "color": "#3f8cff"
+        },
+        {
+         "shape": "cone",
+         "size": [
+          0.12,
+          0.35
+         ],
+         "pos": [
+          0.85,
+          0.25,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          -1.57
+         ],
+         "color": "#ffb02e"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.08
+         ],
+         "pos": [
+          0.58,
+          0.38,
+          0.25
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          0.08,
+          1.1
+         ],
+         "pos": [
+          -0.05,
+          0.35,
+          0.6
+         ],
+         "rot": [
+          -0.6,
+          0,
+          0
+         ],
+         "color": "#2b6fd6"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          0.08,
+          1.1
+         ],
+         "pos": [
+          -0.05,
+          0.35,
+          -0.6
+         ],
+         "rot": [
+          0.6,
+          0,
+          0
+         ],
+         "color": "#2b6fd6"
+        }
+       ],
+       "x": 0.3,
+       "y": 6.6,
+       "z": -0.4
+      },
+      {
+       "make": [
+        {
+         "shape": "ball",
+         "size": [
+          0.45
+         ],
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "color": "#3f8cff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          0.45,
+          0.25,
+          0
+         ],
+         "color": "#3f8cff"
+        },
+        {
+         "shape": "cone",
+         "size": [
+          0.12,
+          0.35
+         ],
+         "pos": [
+          0.85,
+          0.25,
+          0
+         ],
+         "rot": [
+          0,
+          0,
+          -1.57
+         ],
+         "color": "#ffb02e"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.08
+         ],
+         "pos": [
+          0.58,
+          0.38,
+          0.25
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          0.08,
+          1.1
+         ],
+         "pos": [
+          -0.05,
+          0.35,
+          0.6
+         ],
+         "rot": [
+          -0.6,
+          0,
+          0
+         ],
+         "color": "#2b6fd6"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          0.08,
+          1.1
+         ],
+         "pos": [
+          -0.05,
+          0.35,
+          -0.6
+         ],
+         "rot": [
+          0.6,
+          0,
+          0
+         ],
+         "color": "#2b6fd6"
+        }
+       ],
+       "x": 1.8,
+       "y": 5.4,
+       "z": 0.2
+      }
+     ],
+     "night": 0.3,
+     "len": 0.28,
+     "lookX": 0,
+     "lookY": 4.2,
+     "push": 0.15,
+     "dist": 1.35
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v1",
+       "x": 1.9,
+       "z": 0.8,
+       "face": "laugh",
+       "pose": "run",
+       "turn": 0.8,
+       "freeze": 0.35
+      }
+     ],
+     "props": [
+      {
+       "name": "car",
+       "x": -1.3,
+       "y": 0,
+       "z": -0.8,
+       "scale": 1
+      }
+     ],
+     "night": 0.3,
+     "len": 0.27,
+     "lookX": 0.2,
+     "dist": 1.4
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mom",
+       "x": 0,
+       "z": 0,
+       "face": "laugh",
+       "pose": "fly",
+       "y": 4.6,
+       "turn": 0.6,
+       "freeze": 0.35
+      },
+      {
+       "who": "kid",
+       "x": -1.9,
+       "z": 0.6,
+       "face": "shocked",
+       "pose": "stand"
+      }
+     ],
+     "night": 0.3,
+     "len": 0.45,
+     "push": 0.1,
+     "lookY": 3.6,
+     "lookX": -0.2,
+     "dist": 1.5,
+     "capY": 1560
+    }
+   ],
+   "pause": 0.1,
+   "feel": "whisper"
+  },
+  {
+   "say": "I can stop time! So I ate the whole cake.",
+   "key": [
+    "stop",
+    "time",
+    "cake"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "laugh",
+       "pose": "cheer"
+      }
+     ],
+     "fx": "confetti",
+     "sfx": "magic",
+     "len": 0.5,
+     "dist": 1.2
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": -0.4,
+       "face": "love",
+       "pose": "hold",
+       "hold": "cake",
+       "wide": [
+        1,
+        1.5
+       ]
+      },
+      {
+       "who": "grandma",
+       "x": -2.8,
+       "z": -1.2,
+       "face": "happy",
+       "pose": "stand",
+       "freeze": 0.35
+      }
+     ],
+     "night": 0.25,
+     "sfx": "grow",
+     "len": 0.5
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "I can stop time!",
+     "shout"
+    ],
+    [
+     "So I ate the whole cake.",
+     "happy"
+    ]
+   ]
+  },
+  {
+   "say": "It lasts one minute. But my grandma whispered, never clap twice.",
+   "key": [
+    "one",
+    "minute",
+    "never",
+    "twice"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.3,
+       "z": 0,
+       "face": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "name": "clock",
+       "x": 1.6,
+       "y": 2.2,
+       "z": -0.3,
+       "scale": 0.9
+      }
+     ],
+     "lookX": 0.1,
+     "dist": 1.35,
+     "sfx": "ding",
+     "len": 0.4
+    },
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "grandma",
+       "x": 1.7,
+       "z": 0,
+       "face": "worried",
+       "pose": "stand",
+       "turn": -0.55
+      },
+      {
+       "who": "kid",
+       "x": -1.4,
+       "z": 0.2,
+       "face": "worried",
+       "pose": "stand",
+       "turn": 0.5
+      }
+     ],
+     "night": 0.35,
+     "push": 0.2,
+     "len": 0.6
+    }
+   ],
+   "pause": 0.15,
+   "parts": [
+    [
+     "It lasts one minute.",
+     "calm"
+    ],
+    [
+     "But my grandma whispered, never clap twice.",
+     "whisper"
+    ]
+   ]
+  },
+  {
+   "say": "The next day, a piano fell, right above my best friend.",
+   "key": [
+    "piano",
+    "friend"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 0,
+       "z": 0,
+       "face": "happy",
+       "pose": "walk"
+      }
+     ],
+     "len": 0.35,
+     "sfx": "step"
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 0,
+       "z": 0,
+       "face": [
+        "happy",
+        "shocked"
+       ],
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          1.1,
+          2.6
+         ],
+         "pos": [
+          0,
+          1.5,
+          0
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          0.18,
+          2.6
+         ],
+         "pos": [
+          0,
+          2.75,
+          -0.5
+         ],
+         "color": "#2c2c38",
+         "rot": [
+          0.5,
+          0,
+          0
+         ]
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          0.14,
+          0.8
+         ],
+         "pos": [
+          0,
+          1.75,
+          1.5
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          0.3,
+          0.95
+         ],
+         "pos": [
+          0,
+          1.5,
+          1.5
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -1.6,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -1.2000000000000002,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -0.8,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -0.3999999999999999,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.0,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.3999999999999999,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.8000000000000003,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          1.2000000000000002,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          1.6,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          -1.7,
+          0.4,
+          0.9
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          1.7,
+          0.4,
+          0.9
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          0,
+          0.4,
+          -0.9
+         ],
+         "color": "#1c1c24"
+        }
+       ],
+       "x": 0,
+       "y": [
+        13,
+        7.2
+       ],
+       "z": 0
+      }
+     ],
+     "sfx": "whoosh",
+     "len": 0.65,
+     "lookY": 4.4,
+     "dist": 1.9,
+     "capY": 1560
+    }
+   ],
+   "pause": 0.05,
+   "feel": "scared"
+  },
+  {
+   "say": "I clapped. It stopped. I clapped again, just to be sure.",
+   "key": [
+    "clapped",
+    "again",
+    "sure"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "scared",
+       "pose": "clap"
+      }
+     ],
+     "fx": "flash",
+     "sfx": "thud",
+     "len": 0.25,
+     "dist": 1.2
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "girl",
+       "x": 0,
+       "z": 0,
+       "face": "shocked",
+       "pose": "panic",
+       "freeze": 0.35
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          1.1,
+          2.6
+         ],
+         "pos": [
+          0,
+          1.5,
+          0
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          0.18,
+          2.6
+         ],
+         "pos": [
+          0,
+          2.75,
+          -0.5
+         ],
+         "color": "#2c2c38",
+         "rot": [
+          0.5,
+          0,
+          0
+         ]
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          0.14,
+          0.8
+         ],
+         "pos": [
+          0,
+          1.75,
+          1.5
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          0.3,
+          0.95
+         ],
+         "pos": [
+          0,
+          1.5,
+          1.5
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -1.6,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -1.2000000000000002,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -0.8,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -0.3999999999999999,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.0,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.3999999999999999,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.8000000000000003,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          1.2000000000000002,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          1.6,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          -1.7,
+          0.4,
+          0.9
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          1.7,
+          0.4,
+          0.9
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          0,
+          0.4,
+          -0.9
+         ],
+         "color": "#1c1c24"
+        }
+       ],
+       "x": 0,
+       "y": 6.6,
+       "z": 0
+      }
+     ],
+     "night": 0.3,
+     "len": 0.3,
+     "lookY": 4.2,
+     "dist": 1.75,
+     "capY": 1560
+    },
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": [
+        "worried",
+        "shocked"
+       ],
+       "pose": "clap"
+      }
+     ],
+     "night": 0.35,
+     "push": 0.25,
+     "len": 0.45,
+     "dist": 1.35,
+     "sfx": "rumble",
+     "sfxAt": 0.6
+    }
+   ],
+   "pause": 0.15,
+   "parts": [
+    [
+     "I clapped. It stopped.",
+     "shout"
+    ],
+    [
+     "I clapped again, just to be sure.",
+     "whisper"
+    ]
+   ]
+  },
+  {
+   "say": "I pulled her away. She was safe.",
+   "key": [
+    "safe"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "girl",
+       "x": [
+        -0.6,
+        2.6
+       ],
+       "z": 0.3,
+       "face": "shocked",
+       "pose": "panic",
+       "freeze": 0.35
+      },
+      {
+       "who": "kid",
+       "x": [
+        0.8,
+        4
+       ],
+       "z": 0.5,
+       "face": "happy",
+       "pose": "walk",
+       "turn": 1
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          1.1,
+          2.6
+         ],
+         "pos": [
+          0,
+          1.5,
+          0
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          0.18,
+          2.6
+         ],
+         "pos": [
+          0,
+          2.75,
+          -0.5
+         ],
+         "color": "#2c2c38",
+         "rot": [
+          0.5,
+          0,
+          0
+         ]
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          0.14,
+          0.8
+         ],
+         "pos": [
+          0,
+          1.75,
+          1.5
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          0.3,
+          0.95
+         ],
+         "pos": [
+          0,
+          1.5,
+          1.5
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -1.6,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -1.2000000000000002,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -0.8,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -0.3999999999999999,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.0,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.3999999999999999,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.8000000000000003,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          1.2000000000000002,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          1.6,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          -1.7,
+          0.4,
+          0.9
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          1.7,
+          0.4,
+          0.9
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          0,
+          0.4,
+          -0.9
+         ],
+         "color": "#1c1c24"
+        }
+       ],
+       "x": -2.6,
+       "y": 6.2,
+       "z": -0.6
+      }
+     ],
+     "night": 0.3,
+     "sfx": "whoosh",
+     "lookY": 3.8,
+     "lookX": 0.4,
+     "dist": 1.4
+    }
+   ],
+   "pause": 0.1,
+   "feel": "relief"
+  },
+  {
+   "say": "One minute passed. The piano did not fall. Nobody moved.",
+   "key": [
+    "piano",
+    "Nobody"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 2,
+       "z": 0.4,
+       "face": "worried",
+       "pose": "stand",
+       "turn": -0.4
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          1.1,
+          2.6
+         ],
+         "pos": [
+          0,
+          1.5,
+          0
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          0.18,
+          2.6
+         ],
+         "pos": [
+          0,
+          2.75,
+          -0.5
+         ],
+         "color": "#2c2c38",
+         "rot": [
+          0.5,
+          0,
+          0
+         ]
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          0.14,
+          0.8
+         ],
+         "pos": [
+          0,
+          1.75,
+          1.5
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.2,
+          0.3,
+          0.95
+         ],
+         "pos": [
+          0,
+          1.5,
+          1.5
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -1.6,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -1.2000000000000002,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -0.8,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          -0.3999999999999999,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.0,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.3999999999999999,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          0.8000000000000003,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          1.2000000000000002,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.16,
+          0.16,
+          0.45
+         ],
+         "pos": [
+          1.6,
+          1.88,
+          1.35
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          -1.7,
+          0.4,
+          0.9
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          1.7,
+          0.4,
+          0.9
+         ],
+         "color": "#1c1c24"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.16,
+          0.12,
+          1.2
+         ],
+         "pos": [
+          0,
+          0.4,
+          -0.9
+         ],
+         "color": "#1c1c24"
+        }
+       ],
+       "x": -1.4,
+       "y": 5.2,
+       "z": -0.6
+      }
+     ],
+     "night": 0.4,
+     "lookY": 3.8,
+     "dist": 1.5,
+     "len": 0.55,
+     "push": 0.1
+    },
+    {
+     "place": "street",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0.8,
+       "face": "scared",
+       "pose": "stand"
+      },
+      {
+       "who": "v1",
+       "x": -4,
+       "z": -0.6,
+       "face": "laugh",
+       "pose": "run",
+       "turn": 1.2,
+       "freeze": 0.35
+      },
+      {
+       "who": "v4",
+       "x": 4,
+       "z": -0.6,
+       "face": "happy",
+       "pose": "wave",
+       "freeze": 0.35
+      },
+      {
+       "who": "police",
+       "x": 2.1,
+       "z": -1.6,
+       "face": "neutral",
+       "pose": "walk",
+       "freeze": 0.2
+      },
+      {
+       "who": "baker",
+       "x": -2.1,
+       "z": -1.6,
+       "face": "laugh",
+       "pose": "cheer",
+       "freeze": 0.52
+      }
+     ],
+     "night": 0.5,
+     "len": 0.45,
+     "pull": 0.2
+    }
+   ],
+   "pause": 0.1,
+   "feel": "spooky"
+  },
+  {
+   "say": "I walked alone for ten days.",
+   "key": [
+    "alone",
+    "ten"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": [
+        -1.6,
+        1.6
+       ],
+       "z": 0.2,
+       "face": "sad",
+       "pose": "walk",
+       "turn": 1.1
+      },
+      {
+       "who": "v6",
+       "x": -3,
+       "z": -1.6,
+       "face": "laugh",
+       "pose": "dance",
+       "freeze": 0.3
+      },
+      {
+       "who": "grandpa",
+       "x": 3,
+       "z": -1.6,
+       "face": "sleepy",
+       "pose": "stand",
+       "size": 0.01,
+       "extra": true
+      }
+     ],
+     "props": [
+      {
+       "name": "ball",
+       "x": -1.6,
+       "y": 3.6,
+       "z": -1.4,
+       "scale": 0.9
+      }
+     ],
+     "night": 0.65,
+     "sfx": "step",
+     "lookX": 0
+    }
+   ],
+   "pause": 0.2,
+   "feel": "sad"
+  },
+  {
+   "say": "Then, behind me, somebody clapped.",
+   "key": [
+    "somebody",
+    "clapped"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -0.7,
+       "z": 0,
+       "face": [
+        "sad",
+        "shocked"
+       ],
+       "pose": "stand",
+       "turn": 0
+      },
+      {
+       "who": "grandpa",
+       "x": 0.9,
+       "z": -5,
+       "face": "smile",
+       "pose": "clap",
+       "extra": true,
+       "freeze": 1
+      }
+     ],
+     "night": 0.65,
+     "push": 0.2,
+     "dist": 1.7,
+     "lookX": 0.3,
+     "sfx": "thud",
+     "sfxAt": 0.75
+    }
+   ],
+   "pause": 0.2,
+   "feel": "whisper"
+  },
+  {
+   "say": "An old man smiled. Finally, he said. I have been stuck here since I turned ten.",
+   "key": [
+    "Finally",
+    "stuck",
+    "since",
+    "ten"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "grandpa",
+       "x": 0.9,
+       "z": -0.6,
+       "face": "smile",
+       "pose": "clap",
+       "turn": -0.3
+      },
+      {
+       "who": "kid",
+       "x": -1.6,
+       "z": 0.5,
+       "face": "shocked",
+       "pose": "stand",
+       "turn": 0.8
+      }
+     ],
+     "night": 0.6,
+     "len": 0.4,
+     "push": 0.15
+    },
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "grandpa",
+       "x": 0,
+       "z": 0,
+       "face": "grin",
+       "pose": "stand",
+       "talk": true
+      }
+     ],
+     "night": 0.7,
+     "push": 0.3,
+     "len": 0.35,
+     "dist": 1.25
+    },
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "scared",
+       "pose": "stand"
+      }
+     ],
+     "night": 0.75,
+     "push": 0.2,
+     "len": 0.25,
+     "dist": 1.25,
+     "sfx": "rumble"
+    }
+   ],
+   "parts": [
+    [
+     "An old man smiled.",
+     "calm"
+    ],
+    [
+     "Finally, he said. I have been stuck here since I turned ten.",
+     "spooky"
+    ]
+   ]
+  }
+ ]
+}
