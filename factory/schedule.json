@@ -190,7 +190,7 @@
    "tiktok": "6b335df37cf40506c88346ad"
   },
   "aiGenerated": true,
-  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking",
+  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking | 30 Dec: both Buffer posts are DRAFTS (moved by someone at 05:54 UTC), not scheduled; left alone",
   "asset": "6b335de038c905d7d84aa578"
  },
  {
@@ -572,12 +572,16 @@
   "format": "drop hype: new product",
   "file": "factory/out/2026-12-21-week/w03.mp4",
   "caption": "Baggy shorts are here. Black, cream or grey?\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#baggyshorts #shorts #streetwear #outcast",
-  "dueAt": "2026-12-30T12:00:00+04:00",
-  "dueAt_tiktok": "2026-12-30T16:00:00+04:00",
-  "status": "pending",
-  "posts": {},
+  "dueAt": "2027-01-01T21:00:00+04:00",
+  "dueAt_tiktok": "2027-01-01T12:00:00+04:00",
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b34afbc83506ddadd237b2c",
+   "tiktok": "6b34afbc816c717eb784b43a"
+  },
   "aiGenerated": true,
-  "note": "real shorts listing images sent 21 Dec | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking"
+  "note": "real shorts listing images sent 21 Dec | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking | 30 Dec: frames checked, booked",
+  "asset": "6b34afb5c0386f9d132e8196"
  },
  {
   "id": "story-2026-12-21",
@@ -702,6 +706,30 @@
   "status": "ig_posted",
   "posts": {
    "instagram": "6b30bae77c55a0d32582faf4"
+  },
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2026-12-30",
+  "format": "sales story",
+  "file": "factory/sales/cards/03_caps.png",
+  "caption": "",
+  "dueAt": "2026-12-30T20:30:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b34afd6131484acae60bb7a"
+  },
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2026-12-31",
+  "format": "sales story",
+  "file": "factory/sales/cards/04_shorts.png",
+  "caption": "",
+  "dueAt": "2026-12-31T20:30:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b34afd6ee76f8b08e5a82d3"
   },
   "aiGenerated": false
  }
