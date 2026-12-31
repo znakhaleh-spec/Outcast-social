@@ -59,6 +59,7 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - The owner wants orders, not views. Put shop work (search, prices, delivery, trust, product videos) before extra reels.
 - Checked against up to 40 Etsy listings for each of 10 searches, US buyer: our prices are in the normal range. US delivery is the gap: we charge $10.49 on hoodies and sweatpants and $12.49 on shorts, others usually $0 to $6, and 38 to 66% of hoodie and sweatpants listings deliver free. Never change delivery without the owner's yes.
 - The Drop 002 pages checked have no product video (the older ones checked do). One shop review so far.
+- 31 Dec 2026: skills installed in the session folder ~/.claude/skills (gone when the container is replaced, download again): etsy-seo from nexscope-ai/ecommerce-skills (its script only takes data by import, not by command line; most other etsy-* skills there are empty templates), and cro, copywriting, offers, marketing-psychology, product-marketing, pricing from coreyhaines31/marketingskills.
 - Check script idea: listings/active by keyword, then listings/batch with BuyerPrice, Shop, Videos.
 
 ## Every day, in this order
