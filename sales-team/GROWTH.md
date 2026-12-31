@@ -72,6 +72,15 @@ Each day, after the checks below, do ONE piece of work from this list, the first
 5. Every Sunday: views per product this week against last week, and drop what did not move.
 Descriptions, photos, prices, delivery and new products: prepare a draft, the owner says yes, then publish.
 
+## Tests to run, one new one a week (owner, 31 Dec 2026: "try new ways, backed ways")
+Each test: one change, one number, an end date, then keep or drop. Never two tests on one product at once. With this few visits, say "too early to tell" when it is.
+- **A. The product is the thing people watch.** Source: Yang, Zhang and Zhang, "Engagement that Sells" (about 20,000 TikTok ads): ads sell more when the product itself is the engaging part, most of all for fun or cheap products; ads that are only entertaining often sell nothing. So in every new ad the garment does the joke, the choice or the power, and is on screen in the first second. Number: Etsy views of that product in the 3 days before and after. From January.
+- **B. Valentine's Day, 14 Feb: the custom photo shirt.** People buy gifts for a date. Etsy listings on 31 Dec: "custom photo shirt" 170,000, "valentines photo shirt" 17,800, "front and back photo shirt" 3,100. Draft title and tags: `listings/draft-valentines.json` (needs the owner's yes; go back on 15 Feb). The photo shirt ad is due 17 Jan; make one couple version for about 25 Jan. Number: views and favourites of 4630440459.
+- **C. Choice reels with real products** ("Baggy or skinny?" is our best ever): kids tee 18 Jan, Blueprint hoodie 22 Jan. Number: views against our middle, and views of that product.
+- **D. Pinterest pins as answers to searches** (gift ideas, outfit ideas) instead of plain product photos, each linking to the product. No good study found, and our pins show 0 clicks so far, so drop it if there are still 0 after 14 pins.
+- Etsy's own help pages say search rewards listings that get clicks, favourites and orders, and that renewing just for the new listing boost does not work well: never spend money on renewals.
+- Skills added 31 Dec (session folder only): social, customer-research, marketing-loops from coreyhaines31/marketingskills. Checked before use, text only.
+
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
