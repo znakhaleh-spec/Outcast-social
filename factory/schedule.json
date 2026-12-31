@@ -196,14 +196,15 @@
  {
   "id": "v09",
   "format": "the only X you'll ever need",
-  "file": "factory/out/2026-12-20-viral/v09.mp4",
+  "file": "factory/out/2026-12-31/v09.mp4",
   "caption": "The only sand hoodie you'll ever need.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#hoodie #neutrals #streetwear #outcast",
-  "dueAt": "2026-12-29T12:00:00+04:00",
-  "dueAt_tiktok": "2026-12-29T21:00:00+04:00",
+  "dueAt": "2027-01-02T12:00:00+04:00",
+  "dueAt_tiktok": "2027-01-02T21:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": true,
-  "note": "20 Dec viral research, factory/cache/research/2026-12-20-viral-swipe.md | 28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking"
+  "note": "31 Dec: remade with new-manufacturer sand hoodie photos (checked frames: no date or price)",
+  "caption_tiktok": "The only sand hoodie you'll ever need.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#hoodie #neutrals #streetwear #outcast"
  },
  {
   "id": "s03",
@@ -610,15 +611,15 @@
  {
   "id": "w04",
   "format": "drop hype: whole catalogue",
-  "file": "factory/out/2026-12-21-week/w04.mp4",
+  "file": "factory/out/2026-12-31/w04.mp4",
   "caption": "Everything OUTCAST makes, in 9 seconds. Hoodies, tees, sweats, shorts, caps.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#streetwear #dubaistreetwear #hoodie #outcast",
   "caption_tiktok": "Everything OUTCAST makes, in 9 seconds.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#streetwear #dubaistreetwear #outcast",
-  "dueAt": "2026-12-30T21:00:00+04:00",
-  "dueAt_tiktok": "2026-12-30T21:00:00+04:00",
+  "dueAt": "2027-01-03T12:00:00+04:00",
+  "dueAt_tiktok": "2027-01-03T21:00:00+04:00",
   "status": "pending",
   "posts": {},
   "aiGenerated": true,
-  "note": "28 Dec: sale line updated to 25 Jan; check video for old price/date and old hoodie photos before booking"
+  "note": "31 Dec: remade with new hoodie photos, ready to book when Buffer has room"
  },
  {
   "id": "story-2026-12-23",

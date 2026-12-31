@@ -1,0 +1,45 @@
+{
+ "v09": {
+  "fmt": "onlyone",
+  "d": 10,
+  "bass": 46,
+  "calm": true,
+  "back": "hoodie_sand_back",
+  "front": "hoodie_sand_front",
+  "title": "the only sand hoodie\nyou'll ever need",
+  "notes": [
+   [
+    3.2,
+    "printed back"
+   ],
+   [
+    5.8,
+    "wear it with anything"
+   ]
+  ]
+ },
+ "w04": {
+  "fmt": "drophype",
+  "d": 9,
+  "bass": 63,
+  "garments": [
+   "hoodie_black_back",
+   "hoodie_pink_back",
+   "hoodie_sand_back",
+   "stay-different-back",
+   "tee_em_black_back",
+   "pants_front",
+   "shorts_black",
+   "shorts_cream",
+   "cap_black",
+   "cap_red",
+   "cap_blue",
+   "hoodie_black_front",
+   "stay-different-back"
+  ],
+  "headline": "everything\nOUTCAST makes",
+  "stamp": "LINK IN BIO",
+  "stampc": "white",
+  "stamp_at": 1.2
+ }
+}
