@@ -1,6 +1,21 @@
 # Ten ways a day, 30 days (owner, 31 Dec 2026: "every day try at least 10 ways to make sales for 30 days")
 Runs 1 to 30 January 2027 in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
 
+## Newest word from the owner (31 Dec, later): "No, not post 10 times a day. Think of 10 ways to increase the views and sales."
+So these are the ten ways. Work on them every day, the ones that matter most first, and say what moved. Ten is the number of WAYS, never a number of posts or of changes to fill up. This wins over the daily count below and in the job's own text.
+More views:
+1. Own "star streetwear" on Etsy: star sweatpants, star zip hoodie, star hoodie, few rivals and already in the top 10.
+2. Show what the design looks like in the first photo: the back print, big, readable on a phone.
+3. Pinterest as outfits: hoodie with sweatpants, each pin to its product.
+4. A free OUTCAST site for Google: star outfits, size guide, Drop 002.
+5. Remake the formats that already worked ("Baggy or skinny?" 3,104 views, pause game 1,097) with the product as the star.
+6. OUTCASTS: each episode leads to the piece its hero wears.
+More sales:
+7. Full fits: matching pieces linked in each other's descriptions, so one order can hold two.
+8. Answer the doubts on the page: fit, size, delivery time, what if it is wrong. True answers only.
+9. Honest trust: About page, first reviews from real buyers, real photos when there are some.
+10. Follow the numbers: each Sunday find where people leave, fix that, put the work into the products people look at most.
+
 ## What counts as one
 A real change that a shopper can see, or that puts a product in front of shoppers. Checks, reports, plans and drafts do not count. The same thing on two platforms counts once. If only 8 good ones were possible, log 8 and say 8: never pad, never call a check a way.
 
