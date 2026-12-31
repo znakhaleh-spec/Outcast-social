@@ -119,5 +119,5 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 
 ## New ideas, added daily
 - [ ] 101. Pin that sends to the shop section, not one product
-- [ ] 102. "Easy returns, 30 days" said plainly in a pin or post, true since the policy says so
+- [ ] 102. Returns said plainly in a pin or post, with the number of days the policy shows that day
 - [ ] 103. Shorts page (most viewed with the Stay Different Tee) gets its own full fit
