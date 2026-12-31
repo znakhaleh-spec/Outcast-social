@@ -21,3 +21,6 @@
 - 31 Dec 2026, 16:50: the other 14 descriptions are live too, with the owner's yes, checked: nothing else changed. Old texts: `listings/old-descriptions-14-2026-12-31.json`.
 
 - 31 Dec 2026: kids hoodie 4651928901 price raised to $40.99 with the owner's yes, checked on Etsy, nothing else changed.
+
+- 31 Dec 2026: New Year sale videos. Countdown: TikTok out 21:00, Instagram booked 23:00. 2027 goals: Instagram booked 1 Jan 12:00, TikTok still to book for 3 Jan 13:00. OUTCASTS Episode 3 booked 1 Jan 17:00 on both.
+- 31 Dec 2026: the TikTok cap video (7 colours, 16:00) did not go out: TikTok's daily posting limit was reached. Keep to 2 a day on TikTok; give it a new day when there is room.
