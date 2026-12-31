@@ -2,7 +2,7 @@
 Runs 1 to 30 January 2027 in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
 
 ## Final word (31 Dec): "make that an automation. Every day 10. 10 ways to make sales."
-Every day, 10 ways to make sales, by the daily job, 1 to 30 January. Take them from the ten below and the table, each a real piece of work for visits on Etsy or for orders. Not 10 posts: posts are at most 2 of the 10. If fewer good ones were possible, say the true number.
+Every day, 10 ways to make sales, by the daily job, 1 to 30 January. Take them from the ten below and the table, each a real piece of work for visits on Etsy or for orders. Not 10 posts: posts are at most 2 of the 10. The owner asked again and firmly: 10 every day. So do 10, always. `BANK.md` holds 250 ready ones: if one is blocked, take the next. This wins over "do fewer" here and in the job's own text. Never report a number that was not really done.
 
 ## The aim, in the owner's words (31 Dec, last): "every single day", "for more sales specifically", "more visits on Etsy"
 Judge every way by two numbers only: visits to the Etsy shop and products, and sales. Views on Instagram, TikTok or Pinterest are not a result; only people who go on to Etsy are. Each day work first on what brings visits on Etsy itself (search words, first photo, star pieces), then on what turns a visit into an order (full fits, doubts, trust), then on posts that send people to Etsy. A post without a clear way to Etsy is not worth making. Daily message: Etsy product views yesterday, sales total, what was changed.
@@ -23,7 +23,7 @@ More sales:
 10. Follow the numbers: each Sunday find where people leave, fix that, put the work into the products people look at most.
 
 ## What counts as one
-A real change that a shopper can see, or that puts a product in front of shoppers. Checks, reports, plans and drafts do not count. The same thing on two platforms counts once. If only 8 good ones were possible, log 8 and say 8: never pad, never call a check a way.
+A real change that a shopper can see, or that puts a product in front of shoppers. Checks, reports, plans and drafts do not count. The same thing on two platforms counts once. Never pad, never call a check a way.
 
 ## Each day: 10, from at least 4 groups, at least 2 never tried before
 | Group | Ways |
