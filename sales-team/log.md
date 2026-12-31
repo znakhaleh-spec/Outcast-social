@@ -24,3 +24,5 @@
 
 - 31 Dec 2026: New Year sale videos. Countdown: TikTok out 21:00, Instagram booked 23:00. 2027 goals: Instagram booked 1 Jan 12:00, TikTok still to book for 3 Jan 13:00. OUTCASTS Episode 3 booked 1 Jan 17:00 on both.
 - 31 Dec 2026: the TikTok cap video (7 colours, 16:00) did not go out: TikTok's daily posting limit was reached. Keep to 2 a day on TikTok; give it a new day when there is room.
+
+- 31 Dec 2026, 22:25: the ReelFactory week is finished on Instagram (tattoo and new-year reels went out today). Nightly booking task removed. Never on TikTok, free to use there later: doll, tattoo, skate (skate waits for the owner), newyear (draft, 4 Jan 19:00).
