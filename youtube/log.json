@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-31",
+  "slot": "a",
+  "title": "In this town, everybody gets ONE phone call from TOMORROW 😱",
+  "theme": "genre: a message from tomorrow",
+  "genre": "time travel",
+  "rule": "everybody gets one phone call from tomorrow, from yourself",
+  "ending": "the me from tomorrow never called me, and then his phone rang",
+  "uploading": true
+ },
+ {
   "date": "2026-12-30",
   "slot": "b",
   "title": "In this town, I'm the only INVISIBLE hero 😱 but there's a catch",
