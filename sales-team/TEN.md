@@ -4,7 +4,7 @@
 
 The owner wants at least 5 new sales by 10 January. So days 1 to 10 come first: put the ideas most likely to bring buyers (Etsy search, first photo, price and delivery shown clearly, reasons to trust a new shop) before slow ones, and bring forward anything in JANUARY.md that is waiting for no good reason. Dates agreed with the owner's other chat for Drop 002 titles stay. No false claims, no lost profit, no promises about sales. On 10 January report the true number. Orders from people the owner knows and the owner's own samples do not count.
 **No listing fees (owner, 31 Dec):** never create, copy, renew or relist a listing. Only change the text of listings that exist.
-**Returns:** the owner wants 20 days (31 Dec). Etsy only offers 7, 14, 21, 30, 45, 60 or 90, so 21 is the nearest. Only the Etsy website can change the policy; the owner was given the text to paste. Each day read shops/65071936/policies/return: while it says 30, leave the pages at 30. Once it changes, put that same number in the returns line of all 25 product texts (the Custom Photo Tee still says no returns, fix it then too): description only, old text saved, checked after, using hoodie-kit shop/pub24.py as the pattern. Pages and policy must always say the same. Not one of the 10 ways.
+**Returns:** 21 days since 31 Dec (the owner wanted 20, Etsy's nearest is 21). Policy, shop Q&A and all 25 product pages say 21. Any new text about returns must say 21 too.
 Runs 31 December 2026 (day 1) to 20 January 2027 (day 21) in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
 
 ## Newest rule (31 Dec, wins over everything below and the job's own text): unique, scale, scrap
