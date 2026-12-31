@@ -88,6 +88,8 @@ Each test: one change, one number, an end date, then keep or drop. Never two tes
 - Etsy's own help pages say search rewards listings that get clicks, favourites and orders, and that renewing just for the new listing boost does not work well: never spend money on renewals.
 - Skills added 31 Dec (session folder only): social, customer-research, marketing-loops from coreyhaines31/marketingskills. Checked before use, text only.
 
+The month plan is in `JANUARY.md`: read it every day and do what is due.
+
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
