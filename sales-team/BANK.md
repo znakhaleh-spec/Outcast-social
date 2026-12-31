@@ -27,31 +27,31 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 21. Wash care that keeps the print sharp
 - [ ] 22. "How it fits" answer with the real measurements
 - [ ] 23. Delivery time per country, true, near the top
-- [ ] 24. "If something is wrong" answer, matching the shop's policy
+- [x] 24. "If something is wrong" answer, matching the shop's policy (31 Dec)
 - [ ] 25. Black version first on a piece that looks weak in white
 - [ ] 26. Same background colour for all Drop 002 first photos
 - [ ] 27. A photo that shows the whole Drop 002 as one line
 - [ ] 28. Swap the first photo of the product with most views and fewest favourites
 
 ## Full fits
-- [ ] 29. Star hoodie and star sweatpants linked as one fit
-- [ ] 30. Zip hoodie and shorts as one fit
-- [ ] 31. Cap added to every hoodie page
-- [ ] 32. Tee under zip hoodie as a layered fit
+- [x] 29. Star hoodie and star sweatpants linked as one fit (31 Dec)
+- [x] 30. Zip hoodie and shorts as one fit (31 Dec)
+- [x] 31. Cap added to every hoodie page (31 Dec)
+- [x] 32. Tee under zip hoodie as a layered fit (31 Dec)
 - [ ] 33. "Complete the fit" photo as the last photo on the sweatpants
 - [ ] 34. All black fit photo
 - [ ] 35. All grey fit photo
-- [ ] 36. Kids piece linked with the adult version of the same design
-- [ ] 37. Long sleeve and sweatpants fit
-- [ ] 38. A "start here" line on the shop's most seen product
+- [x] 36. Kids piece linked with the adult version of the same design (31 Dec)
+- [x] 37. Long sleeve and sweatpants fit (31 Dec)
+- [x] 38. A "start here" line on the shop's most seen product (31 Dec)
 
 ## Pinterest
 - [ ] 39. Board "Star streetwear outfits"
 - [ ] 40. Board "Baggy sweatpants outfits"
 - [ ] 41. Pin: what to wear with star sweatpants
 - [ ] 42. Pin: 3 ways to wear one zip hoodie
-- [ ] 43. Pin: back print close-up, no words
-- [ ] 44. Pin: colour grid of the star hoodie
+- [x] 43. Pin: back print close-up, no words (31 Dec)
+- [x] 44. Pin: colour grid of the star hoodie (31 Dec)
 - [ ] 45. Pin: all black streetwear fit
 - [ ] 46. Pin: layered winter streetwear fit
 - [ ] 47. Pin: globe graphic hoodie
@@ -91,7 +91,7 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 77. From sketch to hoodie, Blueprint
 - [ ] 78. Size check: how baggy is baggy, real measurements
 - [ ] 79. A comment question answered as a reel
-- [ ] 80. Caption with searched words on the next 3 posts
+- [x] 80. Caption with searched words on the next 3 posts (31 Dec)
 - [ ] 81. New cover picture on the next reel, print readable small
 
 ## Trust and shop front
@@ -111,10 +111,13 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 93. Hero card for Nova with the Blueprint hoodie
 - [ ] 94. Hero card for Ren with the Worldwide hoodie
 - [ ] 95. 10 second recap that ends on the piece
-- [ ] 96. Line on the product page: "Worn by Nova in OUTCASTS"
+- [x] 96. Line on the product page: "Worn by Nova in OUTCASTS" (31 Dec)
 - [ ] 97. OUTCASTS pin that leads to the piece
 - [ ] 98. Fight scene cut that freezes on the back print
 - [ ] 99. "Next episode, new piece" teaser with the real product
 - [ ] 100. Fans pick the next hero's piece, two real ones
 
 ## New ideas, added daily
+- [ ] 101. Pin that sends to the shop section, not one product
+- [ ] 102. "Easy returns, 30 days" said plainly in a pin or post, true since the policy says so
+- [ ] 103. Shorts page (most viewed with the Stay Different Tee) gets its own full fit

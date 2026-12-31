@@ -1,9 +1,11 @@
-# Ten ways a day, 30 days (owner, 31 Dec 2026: "every day try at least 10 ways to make sales for 30 days")
+# Ten ways a day, 31 December 2026 to 20 January 2027, 21 days (owner, last word 31 Dec: "until 20th of January"; first said, 31 Dec 2026: "every day try at least 10 ways to make sales for 30 days")
 
 ## First check date: 10 January 2027 (owner's word, 31 Dec)
 
-The owner wants at least 5 new sales by 10 January. So days 1 to 10 come first: put the ideas most likely to bring buyers (Etsy search, first photo, price and delivery shown clearly, reasons to trust a new shop) before slow ones, and bring forward anything in JANUARY.md that is waiting for no good reason. Dates agreed with the owner's other chat for Drop 002 titles stay. No false claims, no lost profit, no promises about sales. On 10 January report the true number.
-Runs 1 to 30 January 2027 in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
+The owner wants at least 5 new sales by 10 January. So days 1 to 10 come first: put the ideas most likely to bring buyers (Etsy search, first photo, price and delivery shown clearly, reasons to trust a new shop) before slow ones, and bring forward anything in JANUARY.md that is waiting for no good reason. Dates agreed with the owner's other chat for Drop 002 titles stay. No false claims, no lost profit, no promises about sales. On 10 January report the true number. Orders from people the owner knows and the owner's own samples do not count.
+**No listing fees (owner, 31 Dec):** never create, copy, renew or relist a listing. Only change the text of listings that exist.
+**Returns:** the shop's real policy is returns and exchanges within 30 days, so product texts must say that too.
+Runs 31 December 2026 (day 1) to 20 January 2027 (day 21) in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
 
 ## Newest rule (31 Dec, wins over everything below and the job's own text): unique, scale, scrap
 The owner: "I don't want to see the same thing from yesterday. I want unique ones. Whatever scales, you double down on it. Whatever doesn't work, you scrap it."
@@ -17,7 +19,7 @@ The owner: "I don't want to see the same thing from yesterday. I want unique one
 Daily message: the 10 new ways, then "Doubling down on" and "Scrapped", if any.
 
 ## Final word (31 Dec): "make that an automation. Every day 10. 10 ways to make sales."
-Every day, 10 ways to make sales, by the daily job, 1 to 30 January. Take them from the ten below and the table, each a real piece of work for visits on Etsy or for orders. Not 10 posts: posts are at most 2 of the 10. The owner asked again and firmly: 10 every day. So do 10, always. `BANK.md` holds the ready ones: if one is blocked, take the next. This wins over "do fewer" here and in the job's own text. Never report a number that was not really done.
+Every day, 10 ways to make sales, by the daily job, until 20 January. Take them from the ten below and the table, each a real piece of work for visits on Etsy or for orders. Not 10 posts: posts are at most 2 of the 10. The owner asked again and firmly: 10 every day. So do 10, always. `BANK.md` holds the ready ones: if one is blocked, take the next. This wins over "do fewer" here and in the job's own text. Never report a number that was not really done.
 
 ## The aim, in the owner's words (31 Dec, last): "every single day", "for more sales specifically", "more visits on Etsy"
 Judge every way by two numbers only: visits to the Etsy shop and products, and sales. Views on Instagram, TikTok or Pinterest are not a result; only people who go on to Etsy are. Each day work first on what brings visits on Etsy itself (search words, first photo, star pieces), then on what turns a visit into an order (full fits, doubts, trust), then on posts that send people to Etsy. A post without a clear way to Etsy is not worth making. Daily message: Etsy product views yesterday, sales total, what was changed.
@@ -63,4 +65,4 @@ A real change that a shopper can see, or that puts a product in front of shopper
 ## Log and learn
 Write each day in log.md: `Day N: 1 what (product) ... 10 what`. Every Sunday compare product views, search places, pin and link taps per group. Do more of the best two groups, drop a group with nothing after 14 days, unless it is trust.
 Skills: in ~/.claude/skills (copies in hoodie-kit/shop/skills). Good starts: marketing-ideas, etsy-seo, sealeap-etsy-listing-visuals, pinterest-pin-writer, ab-testing. New skills may be added only from a free licence, read in full first, with no hidden text and no scripts that were not read.
-At 5 new sales, or on 30 January: stop, report, ask whether to go on.
+At 5 new sales, or on 20 January: stop, report, ask whether to go on.
