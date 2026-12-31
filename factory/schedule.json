@@ -200,11 +200,15 @@
   "caption": "The only sand hoodie you'll ever need.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#hoodie #neutrals #streetwear #outcast",
   "dueAt": "2027-01-02T12:00:00+04:00",
   "dueAt_tiktok": "2027-01-02T21:00:00+04:00",
-  "status": "pending",
-  "posts": {},
+  "status": "scheduled",
+  "posts": {
+   "instagram": "6b360154897ea29066ee8b30",
+   "tiktok": "6b3601546fcef7f14c6690fa"
+  },
   "aiGenerated": true,
   "note": "31 Dec: remade with new-manufacturer sand hoodie photos (checked frames: no date or price)",
-  "caption_tiktok": "The only sand hoodie you'll ever need.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#hoodie #neutrals #streetwear #outcast"
+  "caption_tiktok": "The only sand hoodie you'll ever need.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#hoodie #neutrals #streetwear #outcast",
+  "asset": "6b360149d4a4df948b05a4b5"
  },
  {
   "id": "s03",
