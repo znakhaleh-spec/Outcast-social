@@ -1,11 +1,14 @@
 # Ten ways a day, 30 days (owner, 31 Dec 2026: "every day try at least 10 ways to make sales for 30 days")
 Runs 1 to 30 January 2027 in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
 
+## Final word (31 Dec): "make that an automation. Every day 10. 10 ways to make sales."
+Every day, 10 ways to make sales, by the daily job, 1 to 30 January. Take them from the ten below and the table, each a real piece of work for visits on Etsy or for orders. Not 10 posts: posts are at most 2 of the 10. If fewer good ones were possible, say the true number.
+
 ## The aim, in the owner's words (31 Dec, last): "every single day", "for more sales specifically", "more visits on Etsy"
 Judge every way by two numbers only: visits to the Etsy shop and products, and sales. Views on Instagram, TikTok or Pinterest are not a result; only people who go on to Etsy are. Each day work first on what brings visits on Etsy itself (search words, first photo, star pieces), then on what turns a visit into an order (full fits, doubts, trust), then on posts that send people to Etsy. A post without a clear way to Etsy is not worth making. Daily message: Etsy product views yesterday, sales total, what was changed.
 
 ## Newest word from the owner (31 Dec, later): "No, not post 10 times a day. Think of 10 ways to increase the views and sales."
-So these are the ten ways. Work on them every day, the ones that matter most first, and say what moved. Ten is the number of WAYS, never a number of posts or of changes to fill up. This wins over the daily count below and in the job's own text.
+So these are the ten ways. Work on them every day, the ones that matter most first, and say what moved. Never a number of posts.
 More visits on Etsy:
 1. Own "star streetwear" on Etsy: star sweatpants, star zip hoodie, star hoodie, few rivals and already in the top 10.
 2. Show what the design looks like in the first photo: the back print, big, readable on a phone.
