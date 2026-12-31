@@ -1,0 +1,30 @@
+# Ten ways a day, 30 days (owner, 31 Dec 2026: "every day try at least 10 ways to make sales for 30 days")
+Runs 1 to 30 January 2027 in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
+
+## What counts as one
+A real change that a shopper can see, or that puts a product in front of shoppers. Checks, reports, plans and drafts do not count. The same thing on two platforms counts once. If only 8 good ones were possible, log 8 and say 8: never pad, never call a check a way.
+
+## Each day: 10, from at least 4 groups, at least 2 never tried before
+| Group | Ways |
+|---|---|
+| Etsy search | better title, tags or attributes for ONE product; one star streetwear phrase used where it is true |
+| Product page | clearer first lines, size and fit help, better photo order, a new photo from the real mockups, alt text |
+| Pinterest | up to 3 pins, each a new picture and its own product link: full fit, close-up, colours, "wear it with" |
+| Instagram and TikTok | that day's reel, 1 story video, a new hook or cover on a coming post, captions that people search for |
+| Own site | a new page: full star fit, size guide, Drop 002 lookbook, OUTCASTS characters and their piece, all black fits |
+| Pairs | products that go together, linked in each other's descriptions |
+| Trust | honest answers on the page to: how does it fit, how long does it take, what if it is wrong |
+| Story | OUTCASTS episode or character that leads to the real piece |
+| New | anything from the skills or research that is not on this list |
+
+## Limits
+- Quality over number: no more than 3 pins, 1 reel and 2 TikToks a day, or the accounts look like spam.
+- One product's title or tags a day, and leave it 14 days before touching it again, or nobody can tell what worked. The six older products from 11 Jan, Drop 002 from 18 Jan.
+- Never: spending, ads, new accounts, IDs, messages or comments to strangers, fake reviews, fake scarcity, extra discounts, a price that loses money.
+- New designs: pictures to the owner first. Etsy website only jobs: helper chat, once a week.
+- Low Claude usage: do the ten in one go with small scripts.
+
+## Log and learn
+Write each day in log.md: `Day N: 1 what (product) ... 10 what`. Every Sunday compare product views, search places, pin and link taps per group. Do more of the best two groups, drop a group with nothing after 14 days, unless it is trust.
+Skills: in ~/.claude/skills (copies in hoodie-kit/shop/skills). Good starts: marketing-ideas, etsy-seo, sealeap-etsy-listing-visuals, pinterest-pin-writer, ab-testing. New skills may be added only from a free licence, read in full first, with no hidden text and no scripts that were not read.
+At 5 new sales, or on 30 January: stop, report, ask whether to go on.
