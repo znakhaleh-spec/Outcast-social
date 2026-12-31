@@ -1,4 +1,6 @@
 # January 2027: one plan for sales and content (owner, 31 Dec 2026)
+
+Lines here that need the Mac chat are optional since 31 Dec: skip them if this chat cannot do them, never hand them to the owner to paste (TEN.md, Hands off).
 Goal: 5 new sales. Not a promise. Start 31 Dec: 267 product views in total, about 29 a day. Aim: 40 or more a day by 31 Jan and a first order from a stranger. The daily growth job reads this file and does what is due. GROWTH.md has the details.
 
 ## The owner's rules, checked before anything goes out

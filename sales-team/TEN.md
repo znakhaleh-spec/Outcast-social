@@ -4,6 +4,7 @@
 
 The owner wants at least 5 new sales by 10 January. So days 1 to 10 come first: put the ideas most likely to bring buyers (Etsy search, first photo, price and delivery shown clearly, reasons to trust a new shop) before slow ones, and bring forward anything in JANUARY.md that is waiting for no good reason. Dates agreed with the owner's other chat for Drop 002 titles stay. No false claims, no lost profit, no promises about sales. On 10 January report the true number. Orders from people the owner knows and the owner's own samples do not count.
 **No listing fees (owner, 31 Dec):** never create, copy, renew or relist a listing. Only change the text of listings that exist.
+**Hands off (owner, 31 Dec, last word):** "make sure the 10 stuff like you can do. I don't have to paste any messages in." All 10 must be things this chat can finish alone, with the tools it has: product texts, titles and tags, prices within the rules, Pinterest, Instagram and TikTok posts, captions, covers, code-made pictures and reels. Never give the owner text to paste, and never pick an idea marked (Mac). The helper chat "OUTCAST Etsy messenger" may be tried, but on 31 Dec it refused messages from here (it wants a trusted device); if it refuses, take another idea and say nothing about it in the daily message.
 **Returns:** 21 days since 31 Dec (the owner wanted 20, Etsy's nearest is 21). Policy, shop Q&A and all 25 product pages say 21. Any new text about returns must say 21 too.
 Runs 31 December 2026 (day 1) to 20 January 2027 (day 21) in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
 
@@ -59,7 +60,7 @@ A real change that a shopper can see, or that puts a product in front of shopper
 - Quality over number: no more than 3 pins, 1 reel and 2 TikToks a day, or the accounts look like spam.
 - One product's title or tags a day, and leave it 14 days before touching it again, or nobody can tell what worked. The six older products from 11 Jan, Drop 002 from 18 Jan.
 - Never: spending, ads, new accounts, IDs, messages or comments to strangers, fake reviews, fake scarcity, extra discounts, a price that loses money.
-- New designs: pictures to the owner first. Etsy website only jobs: helper chat, once a week.
+- New designs: pictures to the owner first. Etsy website only jobs do not count among the 10; see Hands off above.
 - Low Claude usage: do the ten in one go with small scripts.
 
 ## Log and learn

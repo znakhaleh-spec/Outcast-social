@@ -95,6 +95,7 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 81. New cover picture on the next reel, print readable small
 
 ## Trust and shop front
+Lines marked (Mac) need the Etsy website: skip them, they are not part of the 10.
 - [ ] 82. About page with the real story (Mac)
 - [ ] 83. Shop announcement that leads to the star pieces (Mac)
 - [ ] 84. Featured products: 4 star pieces (Mac)
@@ -121,3 +122,6 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 101. Pin that sends to the shop section, not one product
 - [ ] 102. Returns said plainly in a pin or post, with the number of days the policy shows that day
 - [ ] 103. Shorts page (most viewed with the Stay Different Tee) gets its own full fit
+- [ ] 104. "Which size?" two-line answer first on the size block of the tees
+- [ ] 105. Zip hoodie pin next to the matching tee, one picture, two pieces named
+- [ ] 106. Same Same Sweatshirt linked with the Who Asked Tee as the loud and quiet pair
