@@ -70,7 +70,7 @@ Each day, after the checks below, do ONE piece of work from this list, the first
 3. Pinterest: pins link straight to the product, so check the next 7 days have one real product pin a day, a different product each time.
 4. A reel only in the formats that work (choice, game, "what if", OUTCASTS story), ending on the profile.
 5. Every Sunday: views per product this week against last week, and drop what did not move.
-Descriptions, photos, prices, delivery and new products: prepare a draft, the owner says yes, then publish.
+**New on 31 Dec, the owner: "You can change anything, but I don't want to lose profit", and they do not want to be included in everything.** So titles, tags, descriptions and prices may be changed without asking: one product at a time, true, streetwear, old text saved first, checked on Etsy after, told to the owner in one line. A price only if the profit check stays above zero for US and UAE buyers, delivery included, and never higher than booked posts say. Still ask first: new designs (pictures), deleting anything, starting or changing a sale, delivery, spending, anything that needs an ID or an account.
 
 ## Jobs for the owner's other chat (owner, 31 Dec 2026)
 The owner wants anything that needs them or Etsy's own website to go to their "UAE delivery" chat. This chat cannot message it. Since 31 Dec there is a helper chat, "OUTCAST Etsy messenger", that passes them on once the owner has said yes there (find it with list_sessions, send_message). Only small Etsy website jobs: sections, banner, photos, videos. If it says no or cannot, give the owner ONE ready message to paste instead. At most once a week, never the same job twice. Check on Etsy whether the last ones are done first.

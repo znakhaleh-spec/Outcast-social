@@ -19,3 +19,5 @@
 - 31 Dec 2026, 16:45: shorts photos are live on both listings. The owner's other chat also changed titles and tags of all 14 Drop 002 products and added videos to some, straight on Etsy. **Do not publish titles, tags or images from Printify for these: it would put the old ones back.** Leave titles and tags alone until at least 18 Jan so the change can be measured.
 
 - 31 Dec 2026, 16:50: the other 14 descriptions are live too, with the owner's yes, checked: nothing else changed. Old texts: `listings/old-descriptions-14-2026-12-31.json`.
+
+- 31 Dec 2026: kids hoodie 4651928901 price raised to $40.99 with the owner's yes, checked on Etsy, nothing else changed.
