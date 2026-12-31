@@ -1,8 +1,19 @@
 # Ten ways a day, 30 days (owner, 31 Dec 2026: "every day try at least 10 ways to make sales for 30 days")
 Runs 1 to 30 January 2027 in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
 
+## Newest rule (31 Dec, wins over everything below and the job's own text): unique, scale, scrap
+The owner: "I don't want to see the same thing from yesterday. I want unique ones. Whatever scales, you double down on it. Whatever doesn't work, you scrap it."
+1. **10 every day, each different** from yesterday's and from any day before (`BANK.md`, each line once, then new ideas).
+2. **Scoreboard**: private repo hoodie-kit `shop/scores.md`. One row per way: number, date, what, which product, the number it should move (Etsy views, favourites or orders; search place; taps to Etsy), the number at the start.
+3. **Read each row after 7 days**, against the shop's normal change in the same week. An order, a clear jump in Etsy views (at least double that product's normal and 20 more), or a clear climb in search: WINNER. No move: SCRAP. In between: one more week, once.
+4. **Double down**: every winner gets a new, bigger version on another product or place, as up to 5 of the 10. It must be a new twist, never the same thing again.
+5. **Scrap**: never use that way again, and undo it if it made things worse. Trust and true facts on the pages stay.
+6. Several changes on one product at once hide what worked: at most 2 a week per product.
+7. The numbers are small, so never call luck a win: say "looks good so far" until it holds a second week.
+Daily message: the 10 new ways, then "Doubling down on" and "Scrapped", if any.
+
 ## Final word (31 Dec): "make that an automation. Every day 10. 10 ways to make sales."
-Every day, 10 ways to make sales, by the daily job, 1 to 30 January. Take them from the ten below and the table, each a real piece of work for visits on Etsy or for orders. Not 10 posts: posts are at most 2 of the 10. The owner asked again and firmly: 10 every day. So do 10, always. `BANK.md` holds 250 ready ones: if one is blocked, take the next. This wins over "do fewer" here and in the job's own text. Never report a number that was not really done.
+Every day, 10 ways to make sales, by the daily job, 1 to 30 January. Take them from the ten below and the table, each a real piece of work for visits on Etsy or for orders. Not 10 posts: posts are at most 2 of the 10. The owner asked again and firmly: 10 every day. So do 10, always. `BANK.md` holds the ready ones: if one is blocked, take the next. This wins over "do fewer" here and in the job's own text. Never report a number that was not really done.
 
 ## The aim, in the owner's words (31 Dec, last): "every single day", "for more sales specifically", "more visits on Etsy"
 Judge every way by two numbers only: visits to the Etsy shop and products, and sales. Views on Instagram, TikTok or Pinterest are not a result; only people who go on to Etsy are. Each day work first on what brings visits on Etsy itself (search words, first photo, star pieces), then on what turns a visit into an order (full fits, doubts, trust), then on posts that send people to Etsy. A post without a clear way to Etsy is not worth making. Daily message: Etsy product views yesterday, sales total, what was changed.
