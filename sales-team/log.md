@@ -31,3 +31,4 @@
 - 31 Dec 2026, late: returns are now 21 days in the policy, the shop Q&A and all 25 product pages (Custom Photo Tee included). Old texts: listings/old-descriptions-before-21-days.json.
 - 31 Dec 2026, 23:21: New Year countdown is out on Instagram too (https://www.instagram.com/reel/Dhn7i00qEMs/). All 8 sale prices checked live on Etsy, they match the posts. The shop banner file says Drop 002, nothing about the sale. Owner: keep following the New Year sale, daily 10 from 1 Jan for sales and views.
 - 31 Dec 2026: New Year sale banner made, listings/etsy-banner-new-year-sale.jpg, shown to the owner. **Waiting for the messenger:** upload it as the shop banner once the owner likes it. After 25 January put listings/etsy-banner.jpg (Drop 002) back, because the sale is over then.
+- 31 Dec 2026: the owner likes the New Year sale banner. Approved to go up: 1 Jan, try the messenger once.
