@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-31",
+  "slot": "b",
+  "title": "In this town, a CLOCK takes you back ONE MINUTE 😱 never use it twice",
+  "theme": "genre: going back one minute",
+  "genre": "time travel",
+  "rule": "a clock takes you back one minute, never use it twice in a day",
+  "ending": "six copies of me, and the new one says he knows a clock",
+  "uploading": true
+ },
+ {
+  "date": "2026-12-31",
   "slot": "a",
   "title": "In this town, everybody gets ONE phone call from TOMORROW 😱",
   "theme": "genre: a message from tomorrow",
