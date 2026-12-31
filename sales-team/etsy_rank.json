@@ -419,28 +419,28 @@
    8
   ],
   "north star hoodie": [
-   232,
+   233,
    13
   ],
   "globe graphic hoodie": [
    169,
-   10
+   3
   ],
   "orbit hoodie": [
-   308,
+   310,
    36
   ],
   "skater hoodie back print": [
    251,
-   59
+   10
   ],
   "misfit hoodie": [
-   347,
+   348,
    25
   ],
   "outcast hoodie": [
    34,
-   2
+   3
   ],
   "green undervisor hat": [
    99,
@@ -451,23 +451,23 @@
    3
   ],
   "star snapback": [
-   926,
+   925,
    17
   ],
   "black flat brim snapback": [
    1053,
-   20
+   24
   ],
   "skater snapback": [
-   1141,
+   1145,
    11
   ],
   "five panel snapback": [
-   1474,
-   37
+   1478,
+   38
   ],
   "baggy gym shorts": [
-   106,
+   107,
    1
   ],
   "pique shorts": [
@@ -483,19 +483,19 @@
    null
   ],
   "heavyweight cotton shorts": [
-   129,
-   7
+   126,
+   6
   ],
   "baggy basketball shorts": [
-   162,
+   161,
    16
   ],
   "compass star shirt": [
-   337,
+   334,
    1
   ],
   "globe star shirt": [
-   103,
+   102,
    1
   ],
   "outcast shirt": [
@@ -503,7 +503,7 @@
    12
   ],
   "star back print shirt": [
-   1163,
+   1170,
    16
   ],
   "stay different": [
@@ -519,35 +519,35 @@
    14
   ],
   "handwritten back print shirt": [
-   70,
+   69,
    3
   ],
   "white baggy sweatpants": [
-   312,
-   1
+   310,
+   23
   ],
   "oversized sweatpants men": [
-   1228,
+   1232,
    null
   ],
   "white joggers unisex": [
-   1727,
+   1732,
    null
   ],
   "globe star sweatshirt": [
-   34,
+   33,
    1
   ],
   "compass star sweatshirt": [
-   115,
+   117,
    7
   ],
   "star back print zip hoodie": [
-   45,
+   46,
    1
   ],
   "compass zip hoodie": [
-   123,
+   120,
    6
   ],
   "globe star long sleeve": [
@@ -555,7 +555,7 @@
    1
   ],
   "star back print long sleeve": [
-   343,
+   347,
    1
   ]
  }
