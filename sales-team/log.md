@@ -17,3 +17,5 @@
 - 31 Dec 2026: 11 new descriptions (measurements, making and delivery time) published with the owner's yes and checked on Etsy. Old texts: `sales-team/listings/old-descriptions-2026-12-31.json`. Older products: leave the EU text out of the Printify description, Printify adds it by itself. Before publishing a description, compare Printify with Etsy first, they can differ. Views before the change: shorts 35 and 0, Stay Different Tee 47, custom photo 28, hoodie 26. Shorts photos in `sales-team/listings/shorts`, waiting for the owner to upload.
 
 - 31 Dec 2026, 16:45: shorts photos are live on both listings. The owner's other chat also changed titles and tags of all 14 Drop 002 products and added videos to some, straight on Etsy. **Do not publish titles, tags or images from Printify for these: it would put the old ones back.** Leave titles and tags alone until at least 18 Jan so the change can be measured.
+
+- 31 Dec 2026, 16:50: the other 14 descriptions are live too, with the owner's yes, checked: nothing else changed. Old texts: `listings/old-descriptions-14-2026-12-31.json`.
