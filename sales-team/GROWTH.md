@@ -72,6 +72,10 @@ Each day, after the checks below, do ONE piece of work from this list, the first
 5. Every Sunday: views per product this week against last week, and drop what did not move.
 Descriptions, photos, prices, delivery and new products: prepare a draft, the owner says yes, then publish.
 
+## Jobs for the owner's other chat (owner, 31 Dec 2026)
+The owner wants anything that needs them or Etsy's own website to go to their "UAE delivery" chat. This chat cannot message it. So collect such jobs here and give the owner ONE ready message to paste there, at most once a week, never the same job twice. Check on Etsy whether the last ones are done first.
+- 31 Dec: shop sections for the 14 Drop 002 products; banner `listings/etsy-banner.jpg`; black photo first on the plain sweatpants 4642353467.
+
 ## Brand voice (owner, 31 Dec 2026)
 Act like a streetwear clothing brand: fits, drops, attitude, the OUTCASTS story. No holiday, gift or cute couple marketing.
 
