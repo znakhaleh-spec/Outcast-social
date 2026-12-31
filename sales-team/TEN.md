@@ -1,4 +1,8 @@
 # Ten ways a day, 30 days (owner, 31 Dec 2026: "every day try at least 10 ways to make sales for 30 days")
+
+## First check date: 10 January 2027 (owner's word, 31 Dec)
+
+The owner wants at least 5 new sales by 10 January. So days 1 to 10 come first: put the ideas most likely to bring buyers (Etsy search, first photo, price and delivery shown clearly, reasons to trust a new shop) before slow ones, and bring forward anything in JANUARY.md that is waiting for no good reason. Dates agreed with the owner's other chat for Drop 002 titles stay. No false claims, no lost profit, no promises about sales. On 10 January report the true number.
 Runs 1 to 30 January 2027 in the daily growth job. JANUARY.md says what is due and holds the owner's rules; this file says how to reach ten.
 
 ## Newest rule (31 Dec, wins over everything below and the job's own text): unique, scale, scrap
