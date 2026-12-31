@@ -62,6 +62,16 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - 31 Dec 2026: skills installed in the session folder ~/.claude/skills (gone when the container is replaced, download again): etsy-seo from nexscope-ai/ecommerce-skills (its script only takes data by import, not by command line; most other etsy-* skills there are empty templates), and cro, copywriting, offers, marketing-psychology, product-marketing, pricing from coreyhaines31/marketingskills.
 - Check script idea: listings/active by keyword, then listings/batch with BuyerPrice, Shop, Videos.
 
+## Until 5 new sales (owner, 31 Dec 2026)
+The owner asked for as much work as possible without them, automated, until at least 5 sales. Count from Etsy's own sales total on 31 Dec (the daily job's prompt holds the start number). At 5 new sales: tell the owner, ask whether to go on, and stop adding new work. Never guess when that will be.
+Each day, after the checks below, do ONE piece of work from this list, the first that is due, and log it with the number it should move:
+1. A product problem: cannot be delivered, wrong price, sold out colour, missing photo or detail. Fix it if the limits allow, else write it down for the owner once.
+2. A product with more than 40 views and no favourite or sale: compare its page with the best sellers for the same search (photos, first line, price, delivery) and prepare the improvement as a draft.
+3. Pinterest: pins link straight to the product, so check the next 7 days have one real product pin a day, a different product each time.
+4. A reel only in the formats that work (choice, game, "what if", OUTCASTS story), ending on the profile.
+5. Every Sunday: views per product this week against last week, and drop what did not move.
+Descriptions, photos, prices, delivery and new products: prepare a draft, the owner says yes, then publish.
+
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
