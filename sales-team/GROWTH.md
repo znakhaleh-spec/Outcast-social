@@ -55,6 +55,12 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - So every new reel: a question, choice or game in the first second, a reason to wait, and the last answer only on our profile. First pair: reelfactory `hunt` (game) and `huntans` (answer). Post the answer first, then the game, or the promise in the game is not true.
 - The answer reel's cover must say "LEVEL 3: THE ANSWER" so visitors find it on the grid.
 
+## Sales first (owner, 31 Dec 2026)
+- The owner wants orders, not views. Put shop work (search, prices, delivery, trust, product videos) before extra reels.
+- Checked against up to 40 Etsy listings for each of 10 searches, US buyer: our prices are in the normal range. US delivery is the gap: we charge $10.49 on hoodies and sweatpants and $12.49 on shorts, others usually $0 to $6, and 38 to 66% of hoodie and sweatpants listings deliver free. Never change delivery without the owner's yes.
+- The Drop 002 pages checked have no product video (the older ones checked do). One shop review so far.
+- Check script idea: listings/active by keyword, then listings/batch with BuyerPrice, Shop, Videos.
+
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
