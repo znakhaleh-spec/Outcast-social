@@ -47,6 +47,14 @@ Call `https://api.etsy.com/v3/application/...` with no key header (it is added o
 - Check delivery to the UAE after every new listing. Long sleeve: see log.md.
 - Do not change their titles or tags before 18 Jan.
 
+## What works, checked 31 Dec 2026 (162 Instagram reels, 116 TikToks, plus Buffer)
+- Instagram reaches about 1,000 or more only with a story, a "what if", talking clothes, or a game. Best ever: "Baggy or skinny?" (3,104 views, a choice in the first second plus a voice). Then the odd cap game (1,538) and "what if the whole city woke up identical" (1,533).
+- Clips that only show clothes, colours or "comment 1, 2 or 3" stay near 110 views. People who swipe away at once: 25 to 35% on the winners, 60 to 90% on these clips.
+- TikTok: since 20 Dec about half of our posts got under 10 views, on days with up to 12 posts. A link, not proof. Keep to 2 a day at most.
+- Profile visits: TikTok gives them per day only, Instagram gives none to Metricool or Buffer. The owner has to send Instagram screenshots. Never claim which reel got visits or link taps without them.
+- So every new reel: a question, choice or game in the first second, a reason to wait, and the last answer only on our profile. First pair: reelfactory `hunt` (game) and `huntans` (answer). Post the answer first, then the game, or the promise in the game is not true.
+- The answer reel's cover must say "LEVEL 3: THE ANSWER" so visitors find it on the grid.
+
 ## Every day, in this order
 0. Read Etsy first. If total sales went up, tell the user. Check delivery to the UAE again, and prices. Only advertise products that can be delivered to the UAE, with the exact price Etsy shows, until the user says who the reels are for.
 1. `git pull` branch `claude/loving-feynman-ruzumi`. Read this file and `log.md` next to it.
