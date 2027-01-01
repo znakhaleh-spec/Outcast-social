@@ -2,7 +2,7 @@
 # make.sh stills <story.json> <work>          -> sheet1.jpg, sheet2.jpg .. : one frame near the end of every shot
 # make.sh video  <story.json> <work> <out.mp4> (about 8 minutes, run it in the background)
 E=$(cd "$(dirname "$0")" && pwd); M=$1; S=$2; W=$3; O=$4; set -e
-H=$(cat "$S" "$E/voice.py" | md5sum); if [ "$H" != "$(cat "$W/voice.key" 2>/dev/null)" ] || [ ! -s "$W/mix.wav" ]; then "$W/venv/bin/python" "$E/voice.py" "$S" "$W"; echo "$H" > "$W/voice.key"; fi
+H=$(cat "$S" "$E/voice.py" | md5sum); if [ "$H" != "$(cat "$W/voice.key" 2>/dev/null)" ] || [ ! -s "$W/mix.wav" ]; then if grep -q '"voice": "human:' "$S"; then /tmp/tts/v/bin/python "$E/human.py" "$S" "$W" 2>/dev/null; fi; "$W/venv/bin/python" "$E/voice.py" "$S" "$W"; echo "$H" > "$W/voice.key"; fi
 if [ $M = stills ]; then
   rm -f "$W"/s*_*.jpg "$W"/sheet*.jpg; python3 -c "
 import json
