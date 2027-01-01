@@ -21,6 +21,25 @@
 - Family friendly and kind: nobody is hurt, no weapons, no scary gore, no dangerous stunts a child might copy, no jokes about looks, skin, religion or money problems.
 - Work and push only on branch `claude/loving-feynman-ruzumi`. Never touch `main` or `media`, no pull requests.
 
+## TikTok first (the user, 1 Jan 2027: this wins over every older recipe below about ideas, length, captions and the cast)
+"instead of making your own idea, go to TikTok and then analyze and then look at the best video ideas and the voice and everything, and then make it." And: "If you want to use the exact characters as they show, you don't have to make your own characters."
+- **Before writing, look at what is big right now** (about 5 minutes): one or two web searches ("in this town" TikTok most viewed, this week), then `cd /tmp/town && NODE_PATH=$(npm root -g) node <this folder>/engine/tiktok.js @name/video/ID ...` for 3 to 6 links: it prints views, length, shares and saves, and writes the spoken words to `<ID>.vtt`. Only public pages, no login, and no getting around a block. Pick the strongest shape, then write our own story in it. Say in the log entry which video it follows (`"follows"`).
+- **What we take:** the kind of rule, the order of the beats, the length, the pace, the captions, the kind of voice, the cast. **What we never take:** sentences, jokes, the ending, the words HUSS or anything else printed on clothes, channel names, the recording, their voice or pictures. YouTube stops paying channels for copies.
+- **Measured on 1 Jan 2027 (TikTok's own counters):** @larpniverse "everybody goes out partying except me" 123.8M, 75 s; "Everybody says HUSS" 68.9M, 75 s; @synelite1 "everybody huss, except me" 27.9M, 63 s; @thedrizzleshow (burger job) 14M, 91 s; @synelite1 party 13M, 60 s; @nr1chad "everybody plays video games except me" 5.4M, 69 s. Newer, weaker: "anything you bury grows into a tree" 2.4M, 94 s; "the longer you sleep the stronger" 1.6M, 92 s; "age changes every day" 0.9M; a voice stealing creature 0.6M. **Comedy with "except me" is far ahead; horror is behind.** The HUSS chant itself is worn out since early December: use the shape, with a new chant.
+- **The beats, in order:**
+  1. "In this town, everybody ___, except me." then the chant (a sound said three times, our own: clink, snip, tap...). First 4 seconds.
+  2. "You see," three or four townspeople living the rule, one quick visual joke each (baker, mailman, grandma, mayor, best friend, even the dogs).
+  3. "But not me." What the kid does instead, with the chant.
+  4. "Then came the biggest ___ of the year." Everybody laughs or something breaks.
+  5. The kid solves it with that one odd skill. Silence.
+  6. The next day the whole town has changed: the chant comes from everywhere.
+  7. The flip: now the kid is the exception the other way round. Last line is a callback joke that leads into the first line again.
+- **Length 55 to 75 seconds**, 180 to 230 words, 30 to 40 shots (a cut about every 1.6 seconds). If the percent watched drops under 60, go shorter again.
+- **Captions:** `"caps": "word"` in the story file: one word at a time in the middle.
+- **Cast like the hits:** kid in a blue beanie and blue hoodie, best friend Milo in a red cap and red hoodie, grandma, mayor in a top hat, baker, mailman. Copy `cast` from `stories/2027-01-02-a.json`. Nothing printed on the clothes.
+- **Voice:** see below; flat and sure for the rule, as if it was normal. The rule is the joke.
+- **Genres:** keep the day's genre in the table, told in this shape where it fits.
+
 ## A new genre every day (the user, 29 Dec 2026: this wins over every older recipe below)
 "make sure every day you test out a new like genre. Like it's still like the same style, same animation, same everything for the Roblox videos, but like just try out different genres and see which one works the best, and whatever works the best you just keep using it."
 - **Only the kind of story changes.** Same look, characters, voice, music, captions, and "In this town" opening.

@@ -1,0 +1,6 @@
+// node tiktok.js @name/video/ID ... : views, length, shares, saves and sound of public TikToks; the spoken words go to <ID>.vtt here
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:1300,height:900},locale:'en-US'});
+await Promise.all(process.argv.slice(2).map(async u=>{const p=await c.newPage();try{await p.goto('https://www.tiktok.com/'+u,{timeout:25000,waitUntil:'domcontentloaded'});await p.waitForTimeout(3000);const s=await p.evaluate(()=>document.getElementById('__UNIVERSAL_DATA_FOR_REHYDRATION__')?.textContent);const j=JSON.parse(s).__DEFAULT_SCOPE__['webapp.video-detail'];const i=j&&j.itemInfo&&j.itemInfo.itemStruct;if(!i){console.log(u,'no data',j&&j.statusMsg);return}
+const st=i.statsV2||i.stats;const sub=(i.video.subtitleInfos||[]).map(x=>x.LanguageCodeName+':'+x.Source);console.log(u,i.desc.slice(0,120),'|',i.video.duration+'s',st.playCount,'views',st.shareCount,'shares',st.collectCount,'saves | sound:',i.music.title,sub.slice(0,4).join());const id=u.split('/').pop();
+const e=(i.video.subtitleInfos||[]).find(x=>/eng/.test(x.LanguageCodeName));if(e){const r=await c.request.get(e.Url);fs.writeFileSync(id+'.vtt',await r.body())}
+}catch(e){console.log(u,String(e).slice(0,150))}}));await b.close()})()

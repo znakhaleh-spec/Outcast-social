@@ -36,9 +36,10 @@ for li, L in enumerate(st['lines']):
     ed = []; k0 = 0
     for n, t0, dd in ps: c = np.array(wt[k0:k0 + n]); ed += list(t0 + np.concatenate([[0], np.cumsum(c)[:-1]]) / c.sum() * dd); k0 += n
     ed.append(T + d); i = 0; key = [k.lower() for k in L.get('key', [])]
+    one = st.get('caps') == 'word'   # one word at a time, like the biggest TikTok town videos
     while i < len(ws):
         j = i + 1
-        while j < len(ws) and j - i < 3 and ws[j - 1][-1] not in '.,!?;:' and len(' '.join(ws[i:j + 1])) <= 17: j += 1
+        while not one and j < len(ws) and j - i < 3 and ws[j - 1][-1] not in '.,!?;:' and len(' '.join(ws[i:j + 1])) <= 17: j += 1
         caps.append(dict(t0=round(ed[i], 3), t1=round(ed[j], 3), w=[[re.sub(r'[.,;:"]', '', w).upper(), int(re.sub(r"[^\w']", '', w).lower() in key)] for w in ws[i:j]])); i = j
     if caps: caps[-1]['t1'] += .12
     gap = L.get('pause', .14); sh = L['shots']; tot = d + gap; wsum = sum(s.get('len', 1) for s in sh); u = T
