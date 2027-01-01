@@ -1,0 +1,3804 @@
+{
+ "title": "In this town, everybody is a MILLIONAIRE except me 💰",
+ "theme": "everybody does X except me, then it flips",
+ "genre": "rich and poor",
+ "description": "In this town, everybody is a millionaire, except me. I fix things, one coin each. Then the whole town got locked inside the golden party, and the mayor tried to pay the door... 🚪💰\n\nWhat would you do with a million dollars?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "except me",
+  "funny",
+  "shorts"
+ ],
+ "voice": "viral:C",
+ "caps": "word",
+ "musicTense": [
+  7,
+  10
+ ],
+ "tail": 0.15,
+ "cast": {
+  "kid": {
+   "like": "kid",
+   "hat": "beanie",
+   "hatc": "#2b55d4",
+   "hatb": "#1f43b0",
+   "a": "#2b55d4",
+   "b": "#5f8df5",
+   "legs": "#2343a8"
+  },
+  "milo": {
+   "like": "friend",
+   "skin": "#f3cfa6",
+   "hair": "short",
+   "hairc": "#7a3b1c",
+   "hat": "cap",
+   "hatc": "#d8323c",
+   "shirt": "hoodie",
+   "a": "#d8323c",
+   "b": "#f07a80",
+   "legs": "#3a3f4a",
+   "shoes": "#f2f2f2"
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, everybody is a millionaire, except me. Clink, clink, clink.",
+   "key": [
+    "millionaire",
+    "except",
+    "me",
+    "clink"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mom",
+       "x": -3.4,
+       "z": -1,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "pose": "cheer",
+       "face": "money"
+      },
+      {
+       "who": "mayor",
+       "x": 3.4,
+       "z": -1,
+       "pose": "cheer",
+       "face": "money"
+      },
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 1,
+       "pose": "stand",
+       "face": "bored"
+      }
+     ],
+     "props": [
+      {
+       "name": "cash",
+       "x": -2.0,
+       "y": [
+        9,
+        2
+       ],
+       "z": -2.4,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": -1.0,
+       "y": [
+        9,
+        3
+       ],
+       "z": -2.4,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": 0.0,
+       "y": [
+        9,
+        4
+       ],
+       "z": -2.4,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": 1.0,
+       "y": [
+        9,
+        2
+       ],
+       "z": -2.4,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": 2.0,
+       "y": [
+        9,
+        3
+       ],
+       "z": -2.4,
+       "scale": 1,
+       "spin": 1
+      }
+     ],
+     "len": 0.6,
+     "sfx": "cash"
+    },
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": [
+        "neutral",
+        "smile"
+       ]
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.8,
+          0.8,
+          0.12
+         ],
+         "pos": [
+          0,
+          0.06,
+          0
+         ],
+         "color": "#bfe4f7"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.66,
+          0.66,
+          0.14
+         ],
+         "pos": [
+          0.05,
+          0.2,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.66,
+          0.66,
+          0.14
+         ],
+         "pos": [
+          -0.05,
+          0.37,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "ring",
+         "size": [
+          0.78,
+          0.07
+         ],
+         "pos": [
+          0,
+          1.9,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#e8f6ff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.07,
+          1.8,
+          0.07
+         ],
+         "pos": [
+          -0.78,
+          1,
+          0
+         ],
+         "color": "#e8f6ff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.07,
+          1.8,
+          0.07
+         ],
+         "pos": [
+          0.78,
+          1,
+          0
+         ],
+         "color": "#e8f6ff"
+        }
+       ],
+       "x": 0,
+       "y": 1.7,
+       "z": 1.5,
+       "scale": 0.75
+      },
+      {
+       "name": "coin",
+       "x": 0,
+       "y": [
+        5.4,
+        2.5
+       ],
+       "z": 1.5,
+       "scale": 0.45
+      }
+     ],
+     "len": 0.4,
+     "lookY": 3.9,
+     "dist": 1.35,
+     "sfx": "ding"
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "In this town, everybody is a millionaire, except me.",
+     "calm"
+    ],
+    [
+     "Clink, clink, clink.",
+     "happy"
+    ]
+   ]
+  },
+  {
+   "say": "You see, the baker sells golden bread. The mailman delivers letters by rocket. Even the dogs have a driver.",
+   "key": [
+    "golden",
+    "bread",
+    "rocket",
+    "dogs",
+    "driver"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "baker",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "grin"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          2.5,
+          0.8,
+          0.8
+         ],
+         "pos": [
+          0,
+          0,
+          0
+         ],
+         "color": "#f5c02c",
+         "glow": 0.25
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.44
+         ],
+         "pos": [
+          -1.25,
+          0,
+          0
+         ],
+         "color": "#f5c02c",
+         "glow": 0.25
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.44
+         ],
+         "pos": [
+          1.25,
+          0,
+          0
+         ],
+         "color": "#f5c02c",
+         "glow": 0.25
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.12,
+          0.12,
+          0.86
+         ],
+         "pos": [
+          -0.65,
+          0.4,
+          0
+         ],
+         "rot": [
+          0,
+          0.5,
+          0
+         ],
+         "color": "#b9780f"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.12,
+          0.12,
+          0.86
+         ],
+         "pos": [
+          0.0,
+          0.4,
+          0
+         ],
+         "rot": [
+          0,
+          0.5,
+          0
+         ],
+         "color": "#b9780f"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.12,
+          0.12,
+          0.86
+         ],
+         "pos": [
+          0.65,
+          0.4,
+          0
+         ],
+         "rot": [
+          0,
+          0.5,
+          0
+         ],
+         "color": "#b9780f"
+        }
+       ],
+       "x": 0,
+       "y": 3.0,
+       "z": 1.75,
+       "scale": 0.85
+      }
+     ],
+     "orbit": 0,
+     "dist": 1.1,
+     "len": 0.3,
+     "sfx": "ding"
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "x": 0,
+       "z": 0,
+       "y": [
+        1.2,
+        5
+       ],
+       "pose": "cheer",
+       "face": "laugh",
+       "look": {
+        "a": "#2c6fd0",
+        "b": "#2c6fd0",
+        "shirt": "plain",
+        "hat": "cap",
+        "hatc": "#2c4c94"
+       }
+      }
+     ],
+     "props": [
+      {
+       "name": "rocket",
+       "x": 0,
+       "y": [
+        -2.2,
+        1.4
+       ],
+       "z": -0.9,
+       "scale": 1.3
+      },
+      {
+       "name": "letter",
+       "x": 2.2,
+       "y": [
+        3,
+        6
+       ],
+       "z": 0,
+       "scale": 1,
+       "spin": 1
+      }
+     ],
+     "lookY": 5.5,
+     "dist": 1.35,
+     "len": 0.36,
+     "sfx": "whoosh",
+     "shake": 0.3
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "police",
+       "x": -2.9,
+       "z": 0,
+       "pose": "stand",
+       "face": "bored",
+       "turn": 0.3
+      }
+     ],
+     "props": [
+      {
+       "name": "car",
+       "x": 1,
+       "y": 0,
+       "z": 0,
+       "scale": 1.15,
+       "turn": 1.2,
+       "color": "#17171c"
+      },
+      {
+       "name": "dog",
+       "x": 0.3,
+       "y": 2.65,
+       "z": 0,
+       "scale": 1,
+       "turn": 0.3
+      },
+      {
+       "name": "dog",
+       "x": 1.9,
+       "y": 2.65,
+       "z": 0,
+       "scale": 1,
+       "turn": -0.2,
+       "color": "#8f939c"
+      }
+     ],
+     "lookX": -0.5,
+     "lookY": 3,
+     "dist": 1.5,
+     "len": 0.34,
+     "sfx": "pop"
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "You see, the baker sells golden bread. The mailman delivers letters by rocket.",
+     "happy"
+    ],
+    [
+     "Even the dogs have a driver.",
+     "shock"
+    ]
+   ]
+  },
+  {
+   "say": "Nobody here does anything. Why would they? They just pay somebody.",
+   "key": [
+    "nobody",
+    "pay",
+    "somebody"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": 0,
+       "pose": "sit",
+       "face": "sleepy",
+       "y": 0.9
+      }
+     ],
+     "props": [
+      {
+       "name": "sofa",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "scale": 1,
+       "color": "#c81f36"
+      },
+      {
+       "name": "umbrella",
+       "x": 1.9,
+       "y": 0,
+       "z": -0.6,
+       "scale": 2
+      }
+     ],
+     "lookY": 3,
+     "len": 0.5
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mom",
+       "x": -1.7,
+       "z": 0,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "pose": "hold",
+       "face": "smug",
+       "turn": 0.5,
+       "hold": "cash"
+      },
+      {
+       "who": "v4",
+       "x": 1.7,
+       "z": 0,
+       "pose": "wave",
+       "face": "bored",
+       "turn": -0.5
+      }
+     ],
+     "props": [
+      {
+       "name": "umbrella",
+       "x": -3.3,
+       "y": 0,
+       "z": -0.9,
+       "scale": 1.9
+      }
+     ],
+     "len": 0.5,
+     "sfx": "cash"
+    }
+   ],
+   "pause": 0.1,
+   "feel": "calm"
+  },
+  {
+   "say": "My best friend Milo pays a man to tie his shoes. My grandma pays a man to laugh at her jokes. Hahaha!",
+   "key": [
+    "Milo",
+    "shoes",
+    "grandma",
+    "laugh",
+    "jokes"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "milo",
+       "x": -1.3,
+       "z": 0,
+       "pose": "point",
+       "face": "smug",
+       "turn": 0.5
+      },
+      {
+       "who": "boss",
+       "x": 1.5,
+       "z": 0.5,
+       "y": -1.1,
+       "pose": "sit",
+       "face": "bored",
+       "turn": -1.1
+      }
+     ],
+     "props": [],
+     "len": 0.5
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "grandma",
+       "x": -1.7,
+       "z": 0,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "pose": "talk",
+       "face": "grin",
+       "talk": 1,
+       "turn": 0.5
+      },
+      {
+       "who": "boss",
+       "x": 1.7,
+       "z": 0,
+       "pose": "stand",
+       "face": [
+        "bored",
+        "laugh"
+       ],
+       "turn": -0.4
+      }
+     ],
+     "props": [],
+     "len": 0.5,
+     "sfx": "crowd",
+     "sfxAt": 0.5
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "My best friend Milo pays a man to tie his shoes.",
+     "shock"
+    ],
+    [
+     "My grandma pays a man to laugh at her jokes. Hahaha!",
+     "happy"
+    ]
+   ]
+  },
+  {
+   "say": "But not me. I fix things. One coin each. Clink, clink, clink.",
+   "key": [
+    "fix",
+    "one",
+    "coin",
+    "clink"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "stand",
+       "face": "smile"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.8,
+          0.9
+         ],
+         "pos": [
+          0,
+          0.4,
+          0
+         ],
+         "color": "#e0314b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.72,
+          0.12,
+          0.92
+         ],
+         "pos": [
+          0,
+          0.82,
+          0
+         ],
+         "color": "#8f1c2e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1,
+          0.14,
+          0.16
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          -0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        }
+       ],
+       "x": 1.9,
+       "y": 0,
+       "z": 0.6,
+       "scale": 1
+      }
+     ],
+     "len": 0.35,
+     "lookY": 2.8
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.7,
+       "z": 0,
+       "pose": "point",
+       "face": "happy",
+       "turn": 0.9
+      }
+     ],
+     "props": [
+      {
+       "name": "car",
+       "x": 1.9,
+       "y": 0,
+       "z": -0.6,
+       "scale": 1,
+       "turn": -0.7,
+       "color": "#2fae60"
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.8,
+          0.9
+         ],
+         "pos": [
+          0,
+          0.4,
+          0
+         ],
+         "color": "#e0314b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.72,
+          0.12,
+          0.92
+         ],
+         "pos": [
+          0,
+          0.82,
+          0
+         ],
+         "color": "#8f1c2e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1,
+          0.14,
+          0.16
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          -0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        }
+       ],
+       "x": -3.3,
+       "y": 0,
+       "z": 0.4,
+       "scale": 0.8
+      }
+     ],
+     "len": 0.3,
+     "sfx": "boing"
+    },
+    {
+     "place": "bedroom",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "grin"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.8,
+          0.8,
+          0.12
+         ],
+         "pos": [
+          0,
+          0.06,
+          0
+         ],
+         "color": "#bfe4f7"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.66,
+          0.66,
+          0.14
+         ],
+         "pos": [
+          0.05,
+          0.2,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.66,
+          0.66,
+          0.14
+         ],
+         "pos": [
+          -0.05,
+          0.37,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.66,
+          0.66,
+          0.14
+         ],
+         "pos": [
+          0.05,
+          0.54,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.66,
+          0.66,
+          0.14
+         ],
+         "pos": [
+          -0.05,
+          0.71,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.66,
+          0.66,
+          0.14
+         ],
+         "pos": [
+          0.05,
+          0.8800000000000001,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.66,
+          0.66,
+          0.14
+         ],
+         "pos": [
+          -0.05,
+          1.05,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "ring",
+         "size": [
+          0.78,
+          0.07
+         ],
+         "pos": [
+          0,
+          1.9,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#e8f6ff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.07,
+          1.8,
+          0.07
+         ],
+         "pos": [
+          -0.78,
+          1,
+          0
+         ],
+         "color": "#e8f6ff"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.07,
+          1.8,
+          0.07
+         ],
+         "pos": [
+          0.78,
+          1,
+          0
+         ],
+         "color": "#e8f6ff"
+        }
+       ],
+       "x": 0,
+       "y": 1.7,
+       "z": 1.5,
+       "scale": 0.75
+      },
+      {
+       "name": "coin",
+       "x": 0,
+       "y": [
+        5.4,
+        2.9
+       ],
+       "z": 1.5,
+       "scale": 0.45
+      }
+     ],
+     "lookY": 3.9,
+     "dist": 1.35,
+     "len": 0.35,
+     "sfx": "ding",
+     "night": 0.35
+    }
+   ],
+   "pause": 0.15,
+   "parts": [
+    [
+     "But not me. I fix things. One coin each.",
+     "happy"
+    ],
+    [
+     "Clink, clink, clink.",
+     "happy"
+    ]
+   ]
+  },
+  {
+   "say": "Then came the biggest night of the year. The golden party. Everybody wore gold. I brought a toolbox.",
+   "key": [
+    "biggest",
+    "night",
+    "golden",
+    "party",
+    "toolbox"
+   ],
+   "shots": [
+    {
+     "place": "square",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "mom",
+       "x": -4.2,
+       "z": 0,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "cheer",
+       "face": "laugh"
+      },
+      {
+       "who": "grandma",
+       "x": -2.1,
+       "z": -0.8,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "cheer",
+       "face": "laugh"
+      },
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": -0.2,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "cheer",
+       "face": "laugh"
+      },
+      {
+       "who": "baker",
+       "x": 2.1,
+       "z": -0.8,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "cheer",
+       "face": "laugh"
+      },
+      {
+       "who": "milo",
+       "x": 4.1,
+       "z": 0,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "cheer",
+       "face": "laugh"
+      }
+     ],
+     "props": [
+      {
+       "name": "balloon",
+       "x": -6,
+       "y": 0,
+       "z": -1,
+       "scale": 1.3,
+       "color": "#f5c02c"
+      },
+      {
+       "name": "balloon",
+       "x": 6,
+       "y": 0,
+       "z": -1,
+       "scale": 1.3,
+       "color": "#f5c02c"
+      }
+     ],
+     "night": 0.75,
+     "fx": "confetti",
+     "len": 0.36,
+     "sfx": "crowd"
+    },
+    {
+     "place": "hall",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mom",
+       "x": -4.2,
+       "z": 0,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "dance",
+       "face": "grin"
+      },
+      {
+       "who": "grandma",
+       "x": -2.1,
+       "z": -0.8,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "dance",
+       "face": "grin"
+      },
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": -0.2,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "dance",
+       "face": "grin"
+      },
+      {
+       "who": "baker",
+       "x": 2.1,
+       "z": -0.8,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "dance",
+       "face": "grin"
+      },
+      {
+       "who": "milo",
+       "x": 4.1,
+       "z": 0,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "dance",
+       "face": "grin"
+      }
+     ],
+     "props": [
+      {
+       "name": "star",
+       "x": -3,
+       "y": 8,
+       "z": -3,
+       "scale": 0.9,
+       "spin": 1
+      },
+      {
+       "name": "star",
+       "x": 0,
+       "y": 8,
+       "z": -3,
+       "scale": 0.9,
+       "spin": 1
+      },
+      {
+       "name": "star",
+       "x": 3,
+       "y": 8,
+       "z": -3,
+       "scale": 0.9,
+       "spin": 1
+      }
+     ],
+     "fx": "confetti",
+     "len": 0.32,
+     "night": 0.15
+    },
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "stand",
+       "face": [
+        "smile",
+        "neutral"
+       ]
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.8,
+          0.9
+         ],
+         "pos": [
+          0,
+          0.4,
+          0
+         ],
+         "color": "#e0314b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.72,
+          0.12,
+          0.92
+         ],
+         "pos": [
+          0,
+          0.82,
+          0
+         ],
+         "color": "#8f1c2e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1,
+          0.14,
+          0.16
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          -0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        }
+       ],
+       "x": 0,
+       "y": 0.95,
+       "z": 1.2,
+       "scale": 0.9
+      }
+     ],
+     "len": 0.32,
+     "sfx": "thud",
+     "lookY": 3
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "Then came the biggest night of the year. The golden party. Everybody wore gold.",
+     "happy"
+    ],
+    [
+     "I brought a toolbox.",
+     "calm"
+    ]
+   ]
+  },
+  {
+   "say": "And then, the door got stuck. The whole town was locked inside.",
+   "key": [
+    "door",
+    "stuck",
+    "whole",
+    "town",
+    "locked"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "x": -3.4,
+       "z": 0.6,
+       "pose": "panic",
+       "face": "shocked",
+       "turn": 0.8
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        }
+       ],
+       "x": 0.4,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -1.9500000000000002,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1,
+       "turn": 0
+      },
+      {
+       "name": "banner",
+       "x": 0.10000000000000003,
+       "y": 4.25,
+       "z": -1.2,
+       "scale": 0.42,
+       "text": "PULL",
+       "color": "#c81f36"
+      }
+     ],
+     "lookX": -0.6,
+     "lookY": 4.2,
+     "dist": 1.45,
+     "len": 0.5,
+     "sfx": "thud",
+     "shake": 0.6,
+     "orbit": 0.1
+    },
+    {
+     "place": "hall",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mom",
+       "x": -4.2,
+       "z": 0,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "panic",
+       "face": "scared"
+      },
+      {
+       "who": "grandma",
+       "x": -2.1,
+       "z": -0.8,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "panic",
+       "face": "scared"
+      },
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": -0.2,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "panic",
+       "face": "scared"
+      },
+      {
+       "who": "baker",
+       "x": 2.1,
+       "z": -0.8,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "panic",
+       "face": "scared"
+      },
+      {
+       "who": "milo",
+       "x": 4.1,
+       "z": 0,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "panic",
+       "face": "scared"
+      }
+     ],
+     "props": [],
+     "len": 0.5,
+     "sfx": "gasp"
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "And then, the door got stuck.",
+     "spooky"
+    ],
+    [
+     "The whole town was locked inside.",
+     "shock"
+    ]
+   ]
+  },
+  {
+   "say": "The mayor offered the door one million dollars. The door said nothing. So he offered two.",
+   "key": [
+    "mayor",
+    "door",
+    "million",
+    "nothing",
+    "two"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": -3.5,
+       "z": 0.6,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "hold",
+       "face": "smug",
+       "talk": 1,
+       "turn": 1,
+       "hold": "cash"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        }
+       ],
+       "x": 0.6,
+       "y": 0,
+       "z": -1.3,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -1.75,
+       "y": 0,
+       "z": -1.3,
+       "scale": 1,
+       "turn": 0
+      },
+      {
+       "name": "banner",
+       "x": 0.3,
+       "y": 4.25,
+       "z": -1.0,
+       "scale": 0.42,
+       "text": "PULL",
+       "color": "#c81f36"
+      }
+     ],
+     "lookX": -0.8,
+     "lookY": 4.2,
+     "dist": 1.4,
+     "len": 0.4,
+     "sfx": "cash",
+     "orbit": 0.1
+    },
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": -9,
+       "z": 0,
+       "extra": true
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        }
+       ],
+       "x": 0.4,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -1.9500000000000002,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1,
+       "turn": 0
+      },
+      {
+       "name": "banner",
+       "x": 0.10000000000000003,
+       "y": 4.25,
+       "z": -1.2,
+       "scale": 0.42,
+       "text": "PULL",
+       "color": "#c81f36"
+      }
+     ],
+     "lookX": 0,
+     "lookY": 4.3,
+     "dist": 1.1,
+     "len": 0.27,
+     "orbit": 0,
+     "push": -0.2,
+     "capY": 1560
+    },
+    {
+     "place": "hall",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": -3.5,
+       "z": 0.6,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "cheer",
+       "face": "angry",
+       "talk": 1,
+       "turn": 1
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        }
+       ],
+       "x": 0.6,
+       "y": 0,
+       "z": -1.3,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -1.75,
+       "y": 0,
+       "z": -1.3,
+       "scale": 1,
+       "turn": 0
+      },
+      {
+       "name": "banner",
+       "x": 0.3,
+       "y": 4.25,
+       "z": -1.0,
+       "scale": 0.42,
+       "text": "PULL",
+       "color": "#c81f36"
+      },
+      {
+       "name": "cash",
+       "x": -5.0,
+       "y": 0.2,
+       "z": 1.2,
+       "scale": 0.9
+      },
+      {
+       "name": "cash",
+       "x": -3.9,
+       "y": 0.7,
+       "z": 0.7999999999999999,
+       "scale": 0.9
+      },
+      {
+       "name": "cash",
+       "x": -2.8,
+       "y": 0.2,
+       "z": 0.3999999999999999,
+       "scale": 0.9
+      },
+      {
+       "name": "cash",
+       "x": -1.6999999999999997,
+       "y": 0.7,
+       "z": -2.220446049250313e-16,
+       "scale": 0.9
+      }
+     ],
+     "lookX": -0.8,
+     "lookY": 4.2,
+     "dist": 1.4,
+     "len": 0.33,
+     "sfx": "cash",
+     "orbit": 0.1
+    }
+   ],
+   "pause": 0.12,
+   "feel": "calm"
+  },
+  {
+   "say": "Everything we own, to whoever opens it!",
+   "key": [
+    "everything",
+    "opens"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "grandma",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
+       "pose": "cheer",
+       "face": "scared",
+       "talk": 1
+      }
+     ],
+     "props": [],
+     "len": 1,
+     "sfx": "gasp",
+     "dist": 1.25
+    }
+   ],
+   "pause": 0.1,
+   "feel": "shout"
+  },
+  {
+   "say": "I walked up. I read the sign. It said, pull.",
+   "key": [
+    "sign",
+    "pull"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": [
+        -4.6,
+        -2.6
+       ],
+       "z": 0.6,
+       "pose": "walk",
+       "face": "neutral",
+       "turn": 1.1
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        }
+       ],
+       "x": 0.8,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -1.55,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1,
+       "turn": 0
+      },
+      {
+       "name": "banner",
+       "x": 0.5,
+       "y": 4.25,
+       "z": -1.2,
+       "scale": 0.42,
+       "text": "PULL",
+       "color": "#c81f36"
+      }
+     ],
+     "lookX": -0.6,
+     "lookY": 3.8,
+     "dist": 1.35,
+     "len": 0.5,
+     "orbit": 0.1
+    },
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -9,
+       "z": 0,
+       "extra": true
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        }
+       ],
+       "x": 0.4,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -1.9500000000000002,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1,
+       "turn": 0
+      },
+      {
+       "name": "banner",
+       "x": 0.10000000000000003,
+       "y": 4.25,
+       "z": -1.2,
+       "scale": 0.42,
+       "text": "PULL",
+       "color": "#c81f36"
+      }
+     ],
+     "lookX": 0,
+     "lookY": 4.6,
+     "dist": 0.6,
+     "len": 0.5,
+     "orbit": 0,
+     "push": -0.25,
+     "capY": 1500
+    }
+   ],
+   "pause": 0.2,
+   "feel": "whisper"
+  },
+  {
+   "say": "So I pulled. Clink.",
+   "key": [
+    "pulled",
+    "clink"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 1.9,
+       "z": 1,
+       "pose": "point",
+       "face": "smug",
+       "turn": -0.3
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.1
+         ],
+         "pos": [
+          0,
+          4.1,
+          -0.15
+         ],
+         "color": "#9fd8f5"
+        }
+       ],
+       "x": -0.6,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -2.95,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1,
+       "turn": -1.25
+      }
+     ],
+     "lookX": 0,
+     "lookY": 4,
+     "dist": 1.4,
+     "len": 1,
+     "sfx": "door",
+     "orbit": -0.1
+    }
+   ],
+   "pause": 0.35,
+   "feel": "calm"
+  },
+  {
+   "say": "The next morning, I woke up to a strange sound. Clink, clink, clink.",
+   "key": [
+    "morning",
+    "strange",
+    "sound",
+    "clink"
+   ],
+   "shots": [
+    {
+     "place": "bedroom",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "think",
+       "face": [
+        "sleepy",
+        "shocked"
+       ]
+      }
+     ],
+     "props": [],
+     "len": 0.55
+    },
+    {
+     "place": "street",
+     "cam": "aerial",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "extra": true
+      }
+     ],
+     "props": [],
+     "len": 0.45,
+     "sfx": "ding"
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "The next morning, I woke up to a strange sound.",
+     "spooky"
+    ],
+    [
+     "Clink, clink, clink.",
+     "happy"
+    ]
+   ]
+  },
+  {
+   "say": "The mayor was fixing cars. Grandma was fixing the rocket. Milo tied his own shoes!",
+   "key": [
+    "mayor",
+    "cars",
+    "grandma",
+    "rocket",
+    "Milo",
+    "own"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": -2,
+       "z": 0,
+       "pose": "point",
+       "face": "laugh",
+       "turn": 0.9
+      }
+     ],
+     "props": [
+      {
+       "name": "car",
+       "x": 1.8,
+       "y": 0,
+       "z": -0.6,
+       "scale": 1,
+       "turn": -0.7,
+       "color": "#e0314b"
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.8,
+          0.9
+         ],
+         "pos": [
+          0,
+          0.4,
+          0
+         ],
+         "color": "#e0314b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.72,
+          0.12,
+          0.92
+         ],
+         "pos": [
+          0,
+          0.82,
+          0
+         ],
+         "color": "#8f1c2e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1,
+          0.14,
+          0.16
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          -0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        }
+       ],
+       "x": -3.6,
+       "y": 0,
+       "z": 0.4,
+       "scale": 0.8
+      }
+     ],
+     "len": 0.33,
+     "sfx": "boing"
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "grandma",
+       "x": -1.7,
+       "z": 0,
+       "pose": "point",
+       "face": "grin",
+       "turn": 0.9
+      }
+     ],
+     "props": [
+      {
+       "name": "rocket",
+       "x": 1.4,
+       "y": 0,
+       "z": -0.5,
+       "scale": 1.5
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.8,
+          0.9
+         ],
+         "pos": [
+          0,
+          0.4,
+          0
+         ],
+         "color": "#e0314b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.72,
+          0.12,
+          0.92
+         ],
+         "pos": [
+          0,
+          0.82,
+          0
+         ],
+         "color": "#8f1c2e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1,
+          0.14,
+          0.16
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          -0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        }
+       ],
+       "x": -3.5,
+       "y": 0,
+       "z": 0.5,
+       "scale": 0.8
+      }
+     ],
+     "lookY": 3.4,
+     "dist": 1.15,
+     "len": 0.33,
+     "sfx": "ding"
+    },
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "milo",
+       "x": 0,
+       "z": 0,
+       "pose": "cheer",
+       "face": "laugh"
+      }
+     ],
+     "props": [],
+     "len": 0.34,
+     "fx": "confetti",
+     "sfx": "magic"
+    }
+   ],
+   "pause": 0.1,
+   "feel": "happy"
+  },
+  {
+   "say": "Now everybody in this town fixes things, one coin each. Except me.",
+   "key": [
+    "everybody",
+    "fixes",
+    "except",
+    "me"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "baker",
+       "x": -3.2,
+       "z": 0,
+       "pose": "hold",
+       "face": "happy"
+      },
+      {
+       "who": "teacher",
+       "x": 0,
+       "z": -0.8,
+       "pose": "hold",
+       "face": "happy"
+      },
+      {
+       "who": "dad",
+       "x": 3.2,
+       "z": 0,
+       "pose": "hold",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.8,
+          0.9
+         ],
+         "pos": [
+          0,
+          0.4,
+          0
+         ],
+         "color": "#e0314b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.72,
+          0.12,
+          0.92
+         ],
+         "pos": [
+          0,
+          0.82,
+          0
+         ],
+         "color": "#8f1c2e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1,
+          0.14,
+          0.16
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          -0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        }
+       ],
+       "x": -3.2,
+       "y": 2.3,
+       "z": 1.7,
+       "scale": 0.7
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.8,
+          0.9
+         ],
+         "pos": [
+          0,
+          0.4,
+          0
+         ],
+         "color": "#e0314b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.72,
+          0.12,
+          0.92
+         ],
+         "pos": [
+          0,
+          0.82,
+          0
+         ],
+         "color": "#8f1c2e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1,
+          0.14,
+          0.16
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          -0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        }
+       ],
+       "x": 0.0,
+       "y": 2.3,
+       "z": 0.8999999999999999,
+       "scale": 0.7
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          1.7,
+          0.8,
+          0.9
+         ],
+         "pos": [
+          0,
+          0.4,
+          0
+         ],
+         "color": "#e0314b"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.72,
+          0.12,
+          0.92
+         ],
+         "pos": [
+          0,
+          0.82,
+          0
+         ],
+         "color": "#8f1c2e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1,
+          0.14,
+          0.16
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          -0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.14,
+          0.4,
+          0.16
+         ],
+         "pos": [
+          0.45,
+          1.05,
+          0
+         ],
+         "color": "#22242c"
+        }
+       ],
+       "x": 3.2,
+       "y": 2.3,
+       "z": 1.7,
+       "scale": 0.7
+      }
+     ],
+     "len": 0.6
+    },
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "pose": "sit",
+       "face": "smug",
+       "y": 0.9
+      }
+     ],
+     "props": [
+      {
+       "name": "sofa",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "scale": 1,
+       "color": "#f5c02c"
+      }
+     ],
+     "len": 0.4,
+     "sfx": "cash",
+     "lookY": 3.2,
+     "dist": 1.2
+    }
+   ],
+   "pause": 0.1,
+   "feel": "calm"
+  },
+  {
+   "say": "I'm the millionaire now. And last night, my door got stuck.",
+   "key": [
+    "I'm",
+    "millionaire",
+    "door",
+    "stuck"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "pose": "cheer",
+       "face": "money"
+      }
+     ],
+     "props": [
+      {
+       "name": "cash",
+       "x": -3.0,
+       "y": [
+        8,
+        0.3
+       ],
+       "z": -1.0,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": -1.8,
+       "y": [
+        8,
+        0.3
+       ],
+       "z": -0.5,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": -0.6000000000000001,
+       "y": [
+        8,
+        0.3
+       ],
+       "z": -1.0,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": 0.5999999999999996,
+       "y": [
+        8,
+        0.3
+       ],
+       "z": -0.5,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": 1.7999999999999998,
+       "y": [
+        8,
+        0.3
+       ],
+       "z": -1.0,
+       "scale": 1,
+       "spin": 1
+      },
+      {
+       "name": "cash",
+       "x": 3.0,
+       "y": [
+        8,
+        0.3
+       ],
+       "z": -0.5,
+       "scale": 1,
+       "spin": 1
+      }
+     ],
+     "len": 0.5,
+     "sfx": "cash",
+     "lookY": 3
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -3.2,
+       "z": 0.6,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "pose": "shrug",
+       "face": [
+        "smug",
+        "worried"
+       ],
+       "turn": 0.9
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        }
+       ],
+       "x": 0.8,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -1.55,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1,
+       "turn": 0
+      },
+      {
+       "name": "banner",
+       "x": 0.5,
+       "y": 4.25,
+       "z": -1.2,
+       "scale": 0.42,
+       "text": "PULL",
+       "color": "#c81f36"
+      }
+     ],
+     "lookX": -0.6,
+     "lookY": 4,
+     "dist": 1.4,
+     "len": 0.5,
+     "sfx": "thud",
+     "orbit": 0.1
+    }
+   ],
+   "pause": 0.15,
+   "parts": [
+    [
+     "I'm the millionaire now.",
+     "happy"
+    ],
+    [
+     "And last night, my door got stuck.",
+     "sad"
+    ]
+   ]
+  },
+  {
+   "say": "I offered it a million dollars. Hehehe.",
+   "key": [
+    "million",
+    "dollars"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -3.2,
+       "z": 0.6,
+       "wear": [
+        {
+         "name": "crown",
+         "pos": [
+          0,
+          1.28,
+          0
+         ],
+         "scale": 1.0
+        }
+       ],
+       "pose": "hold",
+       "face": [
+        "neutral",
+        "smug"
+       ],
+       "talk": 1,
+       "turn": 0.9,
+       "hold": "cash"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          -2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          8.6,
+          0.6
+         ],
+         "pos": [
+          2.6,
+          4.3,
+          0
+         ],
+         "color": "#b98418"
+        },
+        {
+         "shape": "box",
+         "size": [
+          5.7,
+          0.6,
+          0.6
+         ],
+         "pos": [
+          0,
+          8.5,
+          0
+         ],
+         "color": "#b98418"
+        }
+       ],
+       "x": 0.8,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          4.7,
+          8.2,
+          0.3
+         ],
+         "pos": [
+          2.35,
+          4.1,
+          0
+         ],
+         "color": "#f5c02c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.9,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          2,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "box",
+         "size": [
+          3.7,
+          2.4,
+          0.34
+         ],
+         "pos": [
+          2.35,
+          6.5,
+          0
+         ],
+         "color": "#e0a81c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.3
+         ],
+         "pos": [
+          4.1,
+          3.9,
+          0.35
+         ],
+         "color": "#ffffff"
+        }
+       ],
+       "x": -1.55,
+       "y": 0,
+       "z": -1.5,
+       "scale": 1,
+       "turn": 0
+      },
+      {
+       "name": "banner",
+       "x": 0.5,
+       "y": 4.25,
+       "z": -1.2,
+       "scale": 0.42,
+       "text": "PULL",
+       "color": "#c81f36"
+      }
+     ],
+     "lookX": -0.6,
+     "lookY": 4,
+     "dist": 1.25,
+     "len": 1,
+     "orbit": 0.1
+    }
+   ],
+   "pause": 0,
+   "parts": [
+    [
+     "I offered it a million dollars. Hehehe.",
+     "happy"
+    ]
+   ]
+  }
+ ]
+}
