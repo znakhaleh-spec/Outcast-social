@@ -1,5 +1,5 @@
 """voice.py <story.json> <work dir> -> timeline.json (shots, captions, mouth) and mix.wav (voice, original music, effects)."""
-import sys, json, re, zlib, subprocess, numpy as np
+import sys, os, json, re, zlib, subprocess, numpy as np
 from scipy.signal import butter, sosfilt, resample_poly, fftconvolve
 from scipy.io import wavfile
 from kokoro_onnx import Kokoro
@@ -17,7 +17,14 @@ def say(s, voice, speed, feel='calm'):
         wavfile.write(W + '/h0.wav', SR, (q / np.abs(q).max() * 30000).astype('int16')); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', W + '/h0.wav', '-af', f'atempo={fast}', W + '/h1.wav'], check=True)
         a = wavfile.read(W + '/h1.wav')[1] / 60000; i = np.flatnonzero(np.abs(a) > .012); a = a[max(0, i[0] - 700):i[-1] + 2600]; a[-1500:] *= np.linspace(1, 0, 1500)
         return flt(a, 'high', 80) * .1 * FEEL[feel].get('vol', 1) / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
-    F = FEEL[feel]; a, n = kk.create(s, voice=voice, speed=speed * F['speed'] / .95, lang='en-us'); a = play(a, n, feel) if feel != 'calm' else a; a = a * .5 / np.abs(a).max(); a = resample_poly(a.astype(float), SR, n)
+    viral = voice.startswith('viral:'); F = FEEL[feel]
+    if viral:   # the user's pick, 1 Jan 2027 ("C, but a tiny bit slower"): am_liam spoken slowly, then sped up 1.42 times so the pitch rises too
+        lf = f'{os.path.dirname(os.path.abspath(__file__))}/laughs/{re.sub("[^a-z]", "", s.lower())}.wav'
+        if os.path.exists(lf): n, a = wavfile.read(lf); a = a / 32768; feel = 'calm'
+        else: a, n = kk.create(s, voice='am_liam', speed=.8 * F['speed'] / .95, lang='en-us'); a = play(a, n, feel) if feel != 'calm' else a; n = int(n * 1.42)
+        feel = 'calm'
+    else: a, n = kk.create(s, voice=voice, speed=speed * F['speed'] / .95, lang='en-us')
+    a = play(a, n, feel) if feel != 'calm' else a; a = a * .5 / np.abs(a).max(); a = resample_poly(a.astype(float), SR, n)
     i = np.flatnonzero(np.abs(a) > .012); a = a[max(0, i[0] - 700):i[-1] + 2600]; a[-1500:] *= np.linspace(1, 0, 1500)
     return flt(a, 'high', 80) * .1 * F.get('vol', 1) / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
 T = .06; clips = []; hush = []; shots = []; caps = []; sfx = []
@@ -25,9 +32,11 @@ for li, L in enumerate(st['lines']):
     # a line is one feeling ("feel"), or "parts": [["words", "feel"], ...] when it changes on the way
     parts = L.get('parts') or [[L['say'], L.get('feel', 'calm')]]
     if ' '.join(p[0] for p in parts) != L['say']: sys.exit(f"parts do not add up to: {L['say']}")
+    V = L.get('voice', st.get('voice', 'am_puck')); vir = V.startswith('viral:')
+    if vir: parts = [[x, fe] for tx, fe in parts for x in re.split(r'(?<=[.!?]) ', tx)]   # sentence by sentence, with a breath after each
     A = []; ps = []
     for q, (tx, fe) in enumerate(parts):
-        x = say(tx, L.get('voice', st.get('voice', 'am_puck')), L.get('speed', st.get('speed', .95)), fe); x = np.concatenate([x, np.zeros(int(.09 * SR))]) if q < len(parts) - 1 else x
+        x = say(tx, V, L.get('speed', st.get('speed', .95)), fe); x = np.concatenate([x, np.zeros(int(({',': .2, '?': .26, '!': .16}.get(tx[-1], .2) if vir else .09) * SR))]) if q < len(parts) - 1 else x
         t0 = T + sum(map(len, A)) / SR; ps.append((len(tx.split()), t0, len(x) / SR)); A.append(x)
         if fe == 'whisper': hush.append((t0, t0 + len(x) / SR))
     a = np.concatenate(A); d = len(a) / SR; clips.append((T, a))

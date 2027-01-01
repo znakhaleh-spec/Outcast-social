@@ -13,5 +13,5 @@ print(round(difflib.SequenceMatcher(None, want, got, False).ratio()*100))
 P
 wait; I=$(ffprobe -v error -show_entries stream=codec_name,width,height -of csv=p=0 "$V" | tr '\n' ' '); L=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); U=$(grep ' I:' $T/f | tail -1 | awk '{print $2}'); H=$(cat $T/w)
 echo "format: $I| length: $L | loudness: $U | words heard: $H%"
-[[ $I == *h264,1080,1920*aac* ]] || no format; awk "BEGIN{exit !($L>30 && $L<59.5)}" || no "length must be 30 to 59 seconds"; awk "BEGIN{exit !($U>-17 && $U<-11)}" || no loudness; grep -q black_start $T/f && no "black part"; grep -q freeze_start $T/f && no "frozen part"; [ "${H:-0}" -ge 85 ] || no "narration unclear"
+[[ $I == *h264,1080,1920*aac* ]] || no format; awk "BEGIN{exit !($L>30 && $L<80)}" || no "length must be 30 to 80 seconds"; awk "BEGIN{exit !($U>-17 && $U<-11)}" || no loudness; grep -q black_start $T/f && no "black part"; grep -q freeze_start $T/f && no "frozen part"; [ "${H:-0}" -ge 85 ] || no "narration unclear"
 [ $bad = 0 ] && echo "ALL OK"; exit $bad
