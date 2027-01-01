@@ -1,5 +1,15 @@
 [
  {
+  "date": "2027-01-01",
+  "slot": "a",
+  "title": "In this town, somebody STEALS A CAKE every night 😱 can you spot who?",
+  "theme": "genre: who did it, clues you can spot",
+  "genre": "detective",
+  "rule": "somebody steals a pink cake every night, three clues",
+  "ending": "mom whispers: why is there pink frosting on your face? It was there from the first shot",
+  "uploading": true
+ },
+ {
   "date": "2026-12-31",
   "slot": "b",
   "title": "In this town, a CLOCK takes you back ONE MINUTE 😱 never use it twice",
