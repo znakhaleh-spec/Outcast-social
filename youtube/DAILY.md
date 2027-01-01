@@ -39,7 +39,7 @@
 
 - Already tried: **mystery** (the "NEVER" stories: 2,500, 1,285, 1,119, and one stuck at 2 that YouTube never showed) and **silly habit** (1,214 to 1,487).
 - **Compare fairly:** `python3 engine/study.py` prints the average per genre, counting only videos over a day old and leaving out any under 50 views (YouTube never showed those). Both videos of a day count, never one lucky video alone.
-- **Early winner:** a genre whose two videos both pass 3,000 views takes slot a from the next day. Slot b keeps testing the list.
+- **No early winner (the user, 1 Jan 2027: "analyze the videos on YouTube and see what worked the best. But first you have to try out every genre"):** every genre in the table gets its day with both slots before any is chosen, whatever the views. On 9 Jan, when the last one is over a day old, compare all of them, tell the user the ranking with the views, then use the best.
 - **After the list (from 9 Jan):** the genre with the best average takes both slots, with a new story each time. If its last 4 videos average under half of its best days, use slot b to test new genres again.
 - What stays true for every genre: the rule or prize in the first 2 seconds, 100 to 130 words, a new fact every line, a twist in the last sentence that leads back to the first, all the safety rules above. The night, the monster and "NEVER" are only for mystery.
 - Final message each day: name the genre being tested. When a winner is chosen, say which and its views.
