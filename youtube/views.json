@@ -40,6 +40,11 @@
     "2026-12-31T12:22Z",
     1277,
     23
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1277,
+    23
    ]
   ],
   "title": "In this town, everybody goes to sleep at 9. Except me.",
@@ -260,6 +265,11 @@
     "2026-12-31T12:22Z",
     1486,
     10
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1486,
+    10
    ]
   ],
   "title": "In this town, every time you laugh, a chicken appears 😳",
@@ -295,6 +305,11 @@
    ],
    [
     "2026-12-31T12:22Z",
+    1331,
+    10
+   ],
+   [
+    "2027-01-01T08:19Z",
     1331,
     10
    ]
@@ -334,6 +349,11 @@
     "2026-12-31T12:22Z",
     1338,
     14
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1338,
+    14
    ]
   ],
   "title": "In this town, every time you brag, you grow taller 😳",
@@ -371,6 +391,11 @@
     "2026-12-31T12:22Z",
     1221,
     9
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1221,
+    9
    ]
   ],
   "title": "In this town, every Friday the pets are in charge 😳",
@@ -403,6 +428,11 @@
     "2026-12-31T12:22Z",
     4,
     1
+   ],
+   [
+    "2027-01-01T08:19Z",
+    4,
+    1
    ]
   ],
   "title": "In this town, you NEVER wave back 😨",
@@ -428,6 +458,11 @@
    ],
    [
     "2026-12-31T12:22Z",
+    2514,
+    24
+   ],
+   [
+    "2027-01-01T08:19Z",
     2514,
     24
    ]
@@ -457,6 +492,11 @@
     "2026-12-31T12:22Z",
     1291,
     10
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1299,
+    10
    ]
   ],
   "title": "In this town, you NEVER get on the second bus 😨",
@@ -478,6 +518,11 @@
    [
     "2026-12-31T12:22Z",
     1121,
+    6
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1128,
     6
    ]
   ],
@@ -501,6 +546,11 @@
     "2026-12-31T12:22Z",
     1173,
     9
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1184,
+    9
    ]
   ],
   "title": "In this town, the LAST one to leave the circle wins $1,000,000 😱",
@@ -517,6 +567,11 @@
    [
     "2026-12-31T12:22Z",
     1291,
+    10
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1347,
     10
    ]
   ],
@@ -535,6 +590,11 @@
     "2026-12-31T12:22Z",
     1186,
     11
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1199,
+    12
    ]
   ],
   "title": "In this town, you get ONE superpower when you turn 10 😱",
@@ -547,11 +607,16 @@
     "2026-12-31T12:22Z",
     1042,
     7
+   ],
+   [
+    "2027-01-01T08:19Z",
+    1046,
+    8
    ]
   ],
   "title": "In this town, I'm the only INVISIBLE hero 😱 but there's a catch",
   "published": "2026-12-30T13:00:41+00:00",
-  "hit": false
+  "hit": true
  },
  "5DxqPfzwfvY": {
   "counts": [
@@ -559,10 +624,27 @@
     "2026-12-31T12:22Z",
     0,
     1
+   ],
+   [
+    "2027-01-01T08:19Z",
+    2,
+    1
    ]
   ],
   "title": "In this town, everybody gets ONE phone call from TOMORROW 😱",
   "published": "2026-12-31T09:00:17+00:00",
+  "hit": false
+ },
+ "czfFL-2CMT4": {
+  "counts": [
+   [
+    "2027-01-01T08:19Z",
+    786,
+    2
+   ]
+  ],
+  "title": "In this town, a CLOCK takes you back ONE MINUTE 😱 never use it twice",
+  "published": "2026-12-31T13:00:59+00:00",
   "hit": false
  }
 }

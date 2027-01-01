@@ -1,0 +1,2123 @@
+{
+ "title": "In this town, somebody STEALS A CAKE every night 😱 can you spot who?",
+ "theme": "genre: who did it, clues you can spot",
+ "genre": "detective",
+ "description": "In this town, somebody steals a cake every single night. I'm the detective, and I only have three clues. Only pink cakes. Tiny footprints. And the thief can open doors... 👀\n\nDid you spot the thief before I did?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "detective",
+  "who did it",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  5,
+  12
+ ],
+ "tail": 0.15,
+ "cast": {},
+ "lines": [
+  {
+   "say": "In this town, somebody steals a cake every single night.",
+   "key": [
+    "steals",
+    "cake",
+    "every"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "baker",
+       "x": -1.9,
+       "z": -0.2,
+       "pose": "panic",
+       "face": "shocked",
+       "turn": 0.5
+      }
+     ],
+     "props": [
+      {
+       "name": "table",
+       "x": 1.2,
+       "y": 0,
+       "z": 0,
+       "scale": 1.1
+      },
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.75,
+          0.75,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.28,
+          0
+         ],
+         "color": "#ff8cc8"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.5,
+          0.5,
+          0.45
+         ],
+         "pos": [
+          0,
+          0.78,
+          0
+         ],
+         "color": "#ffb3dc"
+        },
+        {
+         "shape": "ring",
+         "size": [
+          0.72,
+          0.08
+         ],
+         "pos": [
+          0,
+          0.56,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.14
+         ],
+         "pos": [
+          0,
+          1.12,
+          0
+         ],
+         "color": "#e8203a"
+        }
+       ],
+       "x": 1.2,
+       "y": 1.95,
+       "z": 0,
+       "scale": 1.1
+      }
+     ],
+     "len": 0.5,
+     "night": 0.3,
+     "sfx": "gasp",
+     "lookX": -0.3,
+     "dist": 1.3
+    },
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "baker",
+       "x": -1.9,
+       "z": -0.2,
+       "pose": "sad",
+       "face": "sad",
+       "turn": 0.5
+      }
+     ],
+     "props": [
+      {
+       "name": "table",
+       "x": 1.2,
+       "y": 0,
+       "z": 0,
+       "scale": 1.1
+      }
+     ],
+     "len": 0.5,
+     "night": 0.3,
+     "sfx": "whoosh",
+     "lookX": -0.3,
+     "dist": 1.3
+    }
+   ],
+   "pause": 0.1,
+   "feel": "spooky"
+  },
+  {
+   "say": "I'm the detective. And I only have three clues.",
+   "key": [
+    "detective",
+    "three",
+    "clues"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "point",
+       "face": "smug",
+       "talk": 1
+      }
+     ],
+     "props": [],
+     "len": 0.5
+    },
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "think",
+       "face": "neutral"
+      }
+     ],
+     "props": [],
+     "len": 0.5,
+     "push": 1
+    }
+   ],
+   "pause": 0.1,
+   "feel": "calm"
+  },
+  {
+   "say": "Clue one. They only take the pink ones.",
+   "key": [
+    "pink"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "baker",
+       "x": 0,
+       "z": -1.5,
+       "pose": "point",
+       "face": "worried"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.75,
+          0.75,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.28,
+          0
+         ],
+         "color": "#8a5230"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.5,
+          0.5,
+          0.45
+         ],
+         "pos": [
+          0,
+          0.78,
+          0
+         ],
+         "color": "#fff3dc"
+        }
+       ],
+       "x": -2,
+       "y": 0,
+       "z": 0.6,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.75,
+          0.75,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.28,
+          0
+         ],
+         "color": "#ff8cc8"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.5,
+          0.5,
+          0.45
+         ],
+         "pos": [
+          0,
+          0.78,
+          0
+         ],
+         "color": "#ffb3dc"
+        },
+        {
+         "shape": "ring",
+         "size": [
+          0.72,
+          0.08
+         ],
+         "pos": [
+          0,
+          0.56,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.14
+         ],
+         "pos": [
+          0,
+          1.12,
+          0
+         ],
+         "color": "#e8203a"
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0.6,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.75,
+          0.75,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.28,
+          0
+         ],
+         "color": "#8a5230"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.5,
+          0.5,
+          0.45
+         ],
+         "pos": [
+          0,
+          0.78,
+          0
+         ],
+         "color": "#fff3dc"
+        }
+       ],
+       "x": 2,
+       "y": 0,
+       "z": 0.6,
+       "scale": 1
+      }
+     ],
+     "len": 0.5,
+     "dist": 1.2,
+     "capY": 1620
+    },
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "baker",
+       "x": 0,
+       "z": -1.5,
+       "pose": "shrug",
+       "face": "shocked"
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.75,
+          0.75,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.28,
+          0
+         ],
+         "color": "#8a5230"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.5,
+          0.5,
+          0.45
+         ],
+         "pos": [
+          0,
+          0.78,
+          0
+         ],
+         "color": "#fff3dc"
+        }
+       ],
+       "x": -2,
+       "y": 0,
+       "z": 0.6,
+       "scale": 1
+      },
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.75,
+          0.75,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.28,
+          0
+         ],
+         "color": "#8a5230"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.5,
+          0.5,
+          0.45
+         ],
+         "pos": [
+          0,
+          0.78,
+          0
+         ],
+         "color": "#fff3dc"
+        }
+       ],
+       "x": 2,
+       "y": 0,
+       "z": 0.6,
+       "scale": 1
+      }
+     ],
+     "len": 0.5,
+     "sfx": "pop",
+     "dist": 1.2,
+     "capY": 1620
+    }
+   ],
+   "pause": 0.1,
+   "feel": "calm"
+  },
+  {
+   "say": "Clue two. The footprints are tiny. So it's not the mayor.",
+   "key": [
+    "tiny",
+    "not",
+    "mayor"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.2,
+       "z": -0.6,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "point",
+       "face": "shocked",
+       "turn": 0.4
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          0.04,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.03,
+          0
+         ],
+         "color": "#ff5fb0"
+        }
+       ],
+       "x": -1.0,
+       "y": 0,
+       "z": 1.6,
+       "scale": 1.3
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          0.04,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.03,
+          0
+         ],
+         "color": "#ff5fb0"
+        }
+       ],
+       "x": -0.3,
+       "y": 0,
+       "z": 1.1,
+       "scale": 1.3
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          0.04,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.03,
+          0
+         ],
+         "color": "#ff5fb0"
+        }
+       ],
+       "x": 0.3,
+       "y": 0,
+       "z": 1.7,
+       "scale": 1.3
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          0.04,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.03,
+          0
+         ],
+         "color": "#ff5fb0"
+        }
+       ],
+       "x": 1.0,
+       "y": 0,
+       "z": 1.1,
+       "scale": 1.3
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          0.04,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.03,
+          0
+         ],
+         "color": "#ff5fb0"
+        }
+       ],
+       "x": 1.6,
+       "y": 0,
+       "z": 1.7,
+       "scale": 1.3
+      }
+     ],
+     "len": 0.55,
+     "sfx": "ding",
+     "lookX": 0.2,
+     "dist": 1.2,
+     "capY": 1620
+    },
+    {
+     "place": "square",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": 0,
+       "pose": "shrug",
+       "face": "smug",
+       "size": 1.15
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          0.04,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.03,
+          0
+         ],
+         "color": "#ff5fb0"
+        }
+       ],
+       "x": -1.2,
+       "y": 0,
+       "z": 1.2,
+       "scale": 2.2
+      },
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          0.3,
+          0.04,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.03,
+          0
+         ],
+         "color": "#ff5fb0"
+        }
+       ],
+       "x": 1.2,
+       "y": 0,
+       "z": 1.2,
+       "scale": 2.2
+      }
+     ],
+     "len": 0.45
+    }
+   ],
+   "pause": 0.1,
+   "feel": "calm"
+  },
+  {
+   "say": "Clue three. The thief can open doors. So it's not the dog.",
+   "key": [
+    "doors",
+    "not",
+    "dog"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.6,
+       "z": 0.5,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "point",
+       "face": "neutral",
+       "turn": 0.6
+      }
+     ],
+     "props": [
+      {
+       "name": "door",
+       "x": 1.3,
+       "y": 0,
+       "z": -0.6,
+       "scale": 1.1
+      }
+     ],
+     "len": 0.5,
+     "sfx": "door",
+     "lookX": -0.1,
+     "dist": 1.3
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.5,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "think",
+       "face": "bored",
+       "turn": 0.5
+      }
+     ],
+     "props": [
+      {
+       "name": "dog",
+       "x": 1.2,
+       "y": 0,
+       "z": 0.3,
+       "scale": 1.3
+      }
+     ],
+     "len": 0.5,
+     "lookX": -0.2,
+     "dist": 1.3
+    }
+   ],
+   "pause": 0.1,
+   "feel": "calm"
+  },
+  {
+   "say": "So last night, I hid in the bakery.",
+   "key": [
+    "hid",
+    "bakery"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": -1.2,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "y": -0.3,
+       "pose": "cover",
+       "face": "scared"
+      }
+     ],
+     "props": [
+      {
+       "name": "table",
+       "x": 0,
+       "y": 0,
+       "z": 0.5,
+       "scale": 1.1
+      },
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.75,
+          0.75,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.28,
+          0
+         ],
+         "color": "#ff8cc8"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.5,
+          0.5,
+          0.45
+         ],
+         "pos": [
+          0,
+          0.78,
+          0
+         ],
+         "color": "#ffb3dc"
+        },
+        {
+         "shape": "ring",
+         "size": [
+          0.72,
+          0.08
+         ],
+         "pos": [
+          0,
+          0.56,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.14
+         ],
+         "pos": [
+          0,
+          1.12,
+          0
+         ],
+         "color": "#e8203a"
+        }
+       ],
+       "x": 0,
+       "y": 1.95,
+       "z": 0.5,
+       "scale": 1
+      }
+     ],
+     "night": 0.75,
+     "len": 0.5
+    },
+    {
+     "place": "shop",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "stand",
+       "face": "worried"
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "len": 0.5,
+     "orbit": 0.4
+    }
+   ],
+   "pause": 0.2,
+   "feel": "whisper"
+  },
+  {
+   "say": "One cake. One door. Nobody gets past me.",
+   "key": [
+    "Nobody"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -2,
+       "z": 0.2,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "stand",
+       "face": "neutral",
+       "turn": 0.5
+      }
+     ],
+     "props": [
+      {
+       "name": "table",
+       "x": 0.6,
+       "y": 0,
+       "z": 0,
+       "scale": 1.1
+      },
+      {
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.75,
+          0.75,
+          0.55
+         ],
+         "pos": [
+          0,
+          0.28,
+          0
+         ],
+         "color": "#ff8cc8"
+        },
+        {
+         "shape": "cyl",
+         "size": [
+          0.5,
+          0.5,
+          0.45
+         ],
+         "pos": [
+          0,
+          0.78,
+          0
+         ],
+         "color": "#ffb3dc"
+        },
+        {
+         "shape": "ring",
+         "size": [
+          0.72,
+          0.08
+         ],
+         "pos": [
+          0,
+          0.56,
+          0
+         ],
+         "rot": [
+          1.5708,
+          0,
+          0
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.14
+         ],
+         "pos": [
+          0,
+          1.12,
+          0
+         ],
+         "color": "#e8203a"
+        }
+       ],
+       "x": 0.6,
+       "y": 1.95,
+       "z": 0,
+       "scale": 1
+      }
+     ],
+     "night": 0.75,
+     "len": 0.33,
+     "lookX": -0.6,
+     "dist": 1.2
+    },
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.5,
+       "z": 0.5,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "point",
+       "face": "neutral",
+       "turn": 0.6
+      }
+     ],
+     "props": [
+      {
+       "name": "door",
+       "x": 1.3,
+       "y": 0,
+       "z": -0.6,
+       "scale": 1.1
+      }
+     ],
+     "night": 0.75,
+     "len": 0.3,
+     "lookX": -0.1,
+     "dist": 1.25
+    },
+    {
+     "place": "shop",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "stand",
+       "face": "smug",
+       "talk": 1
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "len": 0.37
+    }
+   ],
+   "pause": 0.2,
+   "feel": "whisper"
+  },
+  {
+   "say": "I closed my eyes for one second.",
+   "key": [
+    "one",
+    "second"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "stand",
+       "face": [
+        "bored",
+        "sleepy"
+       ]
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "push": 1
+    }
+   ],
+   "pause": 0.3,
+   "feel": "calm"
+  },
+  {
+   "say": "And the cake was gone!",
+   "key": [
+    "gone"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.9,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "panic",
+       "face": "shocked",
+       "turn": 0.5
+      }
+     ],
+     "props": [
+      {
+       "name": "table",
+       "x": 1,
+       "y": 0,
+       "z": 0,
+       "scale": 1.1
+      }
+     ],
+     "night": 0.75,
+     "sfx": "gasp",
+     "shake": 0.6,
+     "lookX": -0.4,
+     "dist": 1.25
+    }
+   ],
+   "pause": 0.15,
+   "feel": "shock"
+  },
+  {
+   "say": "But the door was still locked. From the inside.",
+   "key": [
+    "locked",
+    "inside"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.4,
+       "z": 1,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "stand",
+       "face": "worried",
+       "turn": 2.5
+      }
+     ],
+     "props": [
+      {
+       "name": "door",
+       "x": 0.9,
+       "y": 0,
+       "z": -1,
+       "scale": 1.15
+      },
+      {
+       "name": "key",
+       "x": 0.45,
+       "y": 1.9,
+       "z": -0.55,
+       "scale": 0.5
+      }
+     ],
+     "night": 0.75,
+     "len": 0.55,
+     "sfx": "thud",
+     "lookX": -0.2,
+     "dist": 1.2
+    },
+    {
+     "place": "shop",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "cover",
+       "face": "scared"
+      }
+     ],
+     "props": [],
+     "night": 0.9,
+     "len": 0.45,
+     "push": 1
+    }
+   ],
+   "pause": 0.15,
+   "feel": "spooky"
+  },
+  {
+   "say": "I ran home. Mom! The thief was in there with me!",
+   "key": [
+    "in",
+    "there"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "run",
+       "face": "scared"
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "len": 0.35,
+     "sfx": "whoosh"
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.5,
+       "z": 0.3,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "panic",
+       "face": "shocked",
+       "talk": 1,
+       "turn": 0.7
+      },
+      {
+       "who": "mom",
+       "x": 1.5,
+       "z": 0.1,
+       "pose": "stand",
+       "face": "worried",
+       "turn": -0.7
+      }
+     ],
+     "props": [],
+     "night": 0.5,
+     "len": 0.65
+    }
+   ],
+   "pause": 0.2,
+   "parts": [
+    [
+     "I ran home.",
+     "scared"
+    ],
+    [
+     "Mom! The thief was in there with me!",
+     "shout"
+    ]
+   ]
+  },
+  {
+   "say": "Mom looked at me for a long time.",
+   "key": [
+    "looked"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "mom",
+       "x": 0,
+       "z": 0,
+       "pose": "stand",
+       "face": [
+        "worried",
+        "shocked"
+       ]
+      }
+     ],
+     "props": [],
+     "night": 0.5,
+     "push": 1
+    }
+   ],
+   "pause": 0.25,
+   "feel": "calm"
+  },
+  {
+   "say": "Sweetie, she whispered. Why is there pink frosting on your face?",
+   "key": [
+    "pink",
+    "frosting",
+    "your",
+    "face"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.3,
+       "z": 0.3,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "stand",
+       "face": "worried",
+       "turn": 0.7
+      },
+      {
+       "who": "mom",
+       "x": 1.3,
+       "z": 0.1,
+       "pose": "stand",
+       "face": "worried",
+       "talk": 1,
+       "turn": -0.8
+      }
+     ],
+     "props": [],
+     "night": 0.5,
+     "len": 0.5
+    },
+    {
+     "place": "home",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "wear": [
+        {
+         "make": [
+          {
+           "shape": "ball",
+           "size": [
+            0.075
+           ],
+           "pos": [
+            0,
+            0,
+            0
+           ],
+           "color": "#ff5fb0"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.05
+           ],
+           "pos": [
+            0.09,
+            -0.05,
+            -0.01
+           ],
+           "color": "#ff8cc8"
+          },
+          {
+           "shape": "ball",
+           "size": [
+            0.045
+           ],
+           "pos": [
+            -0.07,
+            -0.06,
+            0
+           ],
+           "color": "#ff5fb0"
+          }
+         ],
+         "pos": [
+          0.36,
+          0.33,
+          0.585
+         ]
+        }
+       ],
+       "pose": "stand",
+       "face": [
+        "worried",
+        "shocked"
+       ]
+      }
+     ],
+     "props": [],
+     "night": 0.6,
+     "len": 0.5,
+     "push": 1,
+     "sfx": "ding",
+     "sfxAt": 0.5
+    }
+   ],
+   "pause": 0,
+   "feel": "whisper"
+  }
+ ]
+}
