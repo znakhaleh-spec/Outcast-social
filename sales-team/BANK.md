@@ -124,7 +124,7 @@ Lines marked (Mac) need the Etsy website: skip them, they are not part of the 10
 - [ ] 103. Shorts page (most viewed with the Stay Different Tee) gets its own full fit
 - [x] 104. "Which size?" two-line answer first on the size block of the tees (1 Jan)
 - [ ] 105. Zip hoodie pin next to the matching tee, one picture, two pieces named
-- [x] 106. Same Same Sweatshirt linked with the Who Asked Tee as the loud and quiet pair (1 Jan)
+- [x] 106. Same Same Sweatshirt linked with the Who Asked Tee as the loud and quiet pair (sent 1 Jan, check it is live)
 - [x] 107. Cap chooser with links to all three caps (1 Jan)
 - [ ] 108. Shorts page: inseam in plain words, where they end on the leg (true numbers only)
 - [ ] 109. Word "car" and car fan angle on the custom tee page, since its photos show a car print
