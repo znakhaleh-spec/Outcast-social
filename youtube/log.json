@@ -1,6 +1,17 @@
 [
  {
   "date": "2027-01-01",
+  "slot": "b",
+  "title": "In this town, GRANDMAS rule the gym 😱 mine lifts a BUS",
+  "theme": "genre: crazy, mad idea that gets madder every line",
+  "genre": "crazy",
+  "voice": "human:Aiden",
+  "rule": "grandmas rule the gym, mine lifts a bus with one finger",
+  "ending": "a hundred grandmas pull the town to the beach because the kid was cold, and that was the warm up",
+  "uploading": true
+ },
+ {
+  "date": "2027-01-01",
   "slot": "a",
   "title": "In this town, somebody STEALS A CAKE every night 😱 can you spot who?",
   "theme": "genre: who did it, clues you can spot",

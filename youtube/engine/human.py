@@ -13,7 +13,7 @@ if __name__=='__main__':
     J=[j for j in J if not os.path.exists(f'{O}/{key(v,*j)}.wav')]
     if not J:sys.exit(print('VOICES OK'))
     m=Qwen3TTSModel.from_pretrained('/tmp/tts/cv',device_map='cpu',dtype=torch.bfloat16);ear=WhisperModel('small.en',device='cpu',compute_type='int8',local_files_only=True);bad=0
-    n=lambda s:re.sub('[^a-z ]','',s.lower().replace('-',' ').replace('1,000,000','one million')).split()
+    n=lambda s:re.sub('[^a-z ]','',s.lower().replace('-',' ').replace('warm up','warmup').replace('push up','pushup').replace('1,000,000','one million')).split()
     for t,f in J:
         T=[]
         for k in range(4):

@@ -13,7 +13,7 @@ def say(s, voice, speed, feel='calm'):
     if voice.startswith('human:'):   # made before by human.py, one file per line; only a whisper is still played here
         n, a = wavfile.read(f'{W}/human/{zlib.crc32(f"{voice}|{s}|{feel}".encode()):08x}.wav'); a = a / 32768 if a.dtype == np.int16 else a.astype(float)
         if feel == 'whisper': a = play(a, n, feel)
-        q = resample_poly(a.astype(float), SR, n); fast = {'spooky': 1.08, 'relief': 1.05, 'sad': 1.0, 'whisper': 1.05}.get(feel, 1.18)
+        q = resample_poly(a.astype(float), SR, n); fast = {'spooky': 1.08, 'relief': 1.18, 'sad': 1.08, 'whisper': 1.14}.get(feel, 1.25)
         wavfile.write(W + '/h0.wav', SR, (q / np.abs(q).max() * 30000).astype('int16')); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', W + '/h0.wav', '-af', f'atempo={fast}', W + '/h1.wav'], check=True)
         a = wavfile.read(W + '/h1.wav')[1] / 60000; i = np.flatnonzero(np.abs(a) > .012); a = a[max(0, i[0] - 700):i[-1] + 2600]; a[-1500:] *= np.linspace(1, 0, 1500)
         return flt(a, 'high', 80) * .1 * FEEL[feel].get('vol', 1) / np.sqrt((a[np.abs(a) > .02] ** 2).mean())

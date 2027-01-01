@@ -13,8 +13,8 @@
  ],
  "voice": "human:Aiden",
  "musicTense": [
-  7,
-  10
+  6,
+  9
  ],
  "tail": 0.15,
  "cast": {},
@@ -977,56 +977,6 @@
      "shock"
     ]
    ]
-  },
-  {
-   "say": "Everybody floated for a second.",
-   "key": [
-    "floated"
-   ],
-   "shots": [
-    {
-     "place": "sky",
-     "cam": "full",
-     "cast": [
-      {
-       "who": "police",
-       "x": -2.1,
-       "z": 0,
-       "y": 1,
-       "pose": "panic",
-       "face": "shocked"
-      },
-      {
-       "who": "dad",
-       "x": 2.1,
-       "z": 0,
-       "y": 2.2,
-       "pose": "cheer",
-       "face": "dizzy"
-      }
-     ],
-     "props": [
-      {
-       "name": "dog",
-       "x": 0,
-       "y": 1,
-       "z": 0.8,
-       "scale": 1.1
-      },
-      {
-       "name": "sofa",
-       "x": -1.6,
-       "y": 7.2,
-       "z": -1,
-       "scale": 0.7
-      }
-     ],
-     "len": 1,
-     "sfx": "whoosh"
-    }
-   ],
-   "pause": 0.1,
-   "feel": "calm"
   },
   {
    "say": "One night, I followed them. They don't sleep. They train.",
