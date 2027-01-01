@@ -316,51 +316,112 @@
       {
        "make": [
         {
-         "shape": "ball",
+         "shape": "box",
          "size": [
-          0.55
+          2.5,
+          0.8,
+          0.8
          ],
          "pos": [
-          -0.45,
+          0,
           0,
           0
          ],
          "color": "#f5c02c",
-         "glow": 0.35
+         "glow": 0.25
         },
         {
          "shape": "ball",
          "size": [
-          0.55
+          0.44
+         ],
+         "pos": [
+          -1.25,
+          0,
+          0
+         ],
+         "color": "#f5c02c",
+         "glow": 0.25
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.44
+         ],
+         "pos": [
+          1.25,
+          0,
+          0
+         ],
+         "color": "#f5c02c",
+         "glow": 0.25
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.12,
+          0.12,
+          0.86
+         ],
+         "pos": [
+          -0.65,
+          0.4,
+          0
+         ],
+         "rot": [
+          0,
+          0.5,
+          0
+         ],
+         "color": "#b9780f"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.12,
+          0.12,
+          0.86
          ],
          "pos": [
           0.0,
-          0,
+          0.4,
           0
          ],
-         "color": "#f5c02c",
-         "glow": 0.35
+         "rot": [
+          0,
+          0.5,
+          0
+         ],
+         "color": "#b9780f"
         },
         {
-         "shape": "ball",
+         "shape": "box",
          "size": [
-          0.55
+          0.12,
+          0.12,
+          0.86
          ],
          "pos": [
-          0.45,
-          0,
+          0.65,
+          0.4,
           0
          ],
-         "color": "#f5c02c",
-         "glow": 0.35
+         "rot": [
+          0,
+          0.5,
+          0
+         ],
+         "color": "#b9780f"
         }
        ],
        "x": 0,
-       "y": 3.1,
-       "z": 1.9,
-       "scale": 1
+       "y": 3.0,
+       "z": 1.75,
+       "scale": 0.85
       }
      ],
+     "orbit": 0,
+     "dist": 1.1,
      "len": 0.3,
      "sfx": "ding"
     },
@@ -379,7 +440,10 @@
        "pose": "cheer",
        "face": "laugh",
        "look": {
-        "a": "#2c4c94",
+        "a": "#2c6fd0",
+        "b": "#2c6fd0",
+        "shirt": "plain",
+        "hat": "cap",
         "hatc": "#2c4c94"
        }
       }
@@ -454,9 +518,9 @@
        "color": "#8f939c"
       }
      ],
-     "lookX": 0,
+     "lookX": -0.5,
      "lookY": 3,
-     "dist": 1.05,
+     "dist": 1.5,
      "len": 0.34,
      "sfx": "pop"
     }
@@ -541,10 +605,10 @@
      "props": [
       {
        "name": "umbrella",
-       "x": -1.2,
-       "y": 1.6,
-       "z": 0.7,
-       "scale": 1.6
+       "x": -3.3,
+       "y": 0,
+       "z": -0.9,
+       "scale": 1.9
       }
      ],
      "len": 0.5,
@@ -1067,6 +1131,12 @@
          "scale": 1.0
         }
        ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "cheer",
        "face": "laugh"
       },
@@ -1085,6 +1155,12 @@
          "scale": 1.0
         }
        ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "cheer",
        "face": "laugh"
       },
@@ -1092,6 +1168,12 @@
        "who": "mayor",
        "x": 0,
        "z": -0.2,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "cheer",
        "face": "laugh"
       },
@@ -1099,6 +1181,12 @@
        "who": "baker",
        "x": 2.1,
        "z": -0.8,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "cheer",
        "face": "laugh"
       },
@@ -1106,6 +1194,12 @@
        "who": "milo",
        "x": 4.1,
        "z": 0,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "cheer",
        "face": "laugh"
       }
@@ -1152,6 +1246,12 @@
          "scale": 1.0
         }
        ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "dance",
        "face": "grin"
       },
@@ -1170,6 +1270,12 @@
          "scale": 1.0
         }
        ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "dance",
        "face": "grin"
       },
@@ -1177,6 +1283,12 @@
        "who": "mayor",
        "x": 0,
        "z": -0.2,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "dance",
        "face": "grin"
       },
@@ -1184,6 +1296,12 @@
        "who": "baker",
        "x": 2.1,
        "z": -0.8,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "dance",
        "face": "grin"
       },
@@ -1191,6 +1309,12 @@
        "who": "milo",
        "x": 4.1,
        "z": 0,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "dance",
        "face": "grin"
       }
@@ -1502,6 +1626,12 @@
          "scale": 1.0
         }
        ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "panic",
        "face": "scared"
       },
@@ -1520,6 +1650,12 @@
          "scale": 1.0
         }
        ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "panic",
        "face": "scared"
       },
@@ -1527,6 +1663,12 @@
        "who": "mayor",
        "x": 0,
        "z": -0.2,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "panic",
        "face": "scared"
       },
@@ -1534,6 +1676,12 @@
        "who": "baker",
        "x": 2.1,
        "z": -0.8,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "panic",
        "face": "scared"
       },
@@ -1541,6 +1689,12 @@
        "who": "milo",
        "x": 4.1,
        "z": 0,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "panic",
        "face": "scared"
       }
@@ -1571,6 +1725,12 @@
        "who": "mayor",
        "x": -3.5,
        "z": 0.6,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "hold",
        "face": "smug",
        "talk": 1,
@@ -1860,6 +2020,12 @@
        "who": "mayor",
        "x": -3.5,
        "z": 0.6,
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "cheer",
        "face": "angry",
        "talk": 1,
@@ -2055,6 +2221,12 @@
          "scale": 1.0
         }
        ],
+       "look": {
+        "a": "#f5c02c",
+        "b": "#fff3b0",
+        "legs": "#d99c12",
+        "skirt": null
+       },
        "pose": "cheer",
        "face": "scared",
        "talk": 1
