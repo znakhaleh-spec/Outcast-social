@@ -558,5 +558,151 @@
    347,
    1
   ]
+ },
+ "2027-01-01": {
+  "compass star hoodie": [
+   83,
+   8
+  ],
+  "north star hoodie": [
+   234,
+   13
+  ],
+  "globe graphic hoodie": [
+   169,
+   3
+  ],
+  "orbit hoodie": [
+   310,
+   35
+  ],
+  "skater hoodie back print": [
+   250,
+   10
+  ],
+  "misfit hoodie": [
+   346,
+   25
+  ],
+  "outcast hoodie": [
+   34,
+   3
+  ],
+  "green undervisor hat": [
+   99,
+   1
+  ],
+  "green undervisor snapback": [
+   87,
+   3
+  ],
+  "star snapback": [
+   925,
+   17
+  ],
+  "black flat brim snapback": [
+   1052,
+   24
+  ],
+  "skater snapback": [
+   1148,
+   11
+  ],
+  "five panel snapback": [
+   1480,
+   38
+  ],
+  "baggy gym shorts": [
+   107,
+   1
+  ],
+  "pique shorts": [
+   164,
+   2
+  ],
+  "unisex baggy shorts": [
+   465,
+   36
+  ],
+  "cream gym shorts": [
+   94,
+   null
+  ],
+  "heavyweight cotton shorts": [
+   127,
+   6
+  ],
+  "baggy basketball shorts": [
+   161,
+   16
+  ],
+  "compass star shirt": [
+   335,
+   1
+  ],
+  "globe star shirt": [
+   102,
+   1
+  ],
+  "outcast shirt": [
+   265,
+   12
+  ],
+  "star back print shirt": [
+   1175,
+   16
+  ],
+  "stay different": [
+   320,
+   8
+  ],
+  "stay different shirt": [
+   144,
+   1
+  ],
+  "nonconformist shirt": [
+   529,
+   14
+  ],
+  "handwritten back print shirt": [
+   69,
+   3
+  ],
+  "white baggy sweatpants": [
+   310,
+   23
+  ],
+  "oversized sweatpants men": [
+   1240,
+   null
+  ],
+  "white joggers unisex": [
+   1739,
+   null
+  ],
+  "globe star sweatshirt": [
+   33,
+   1
+  ],
+  "compass star sweatshirt": [
+   118,
+   7
+  ],
+  "star back print zip hoodie": [
+   46,
+   1
+  ],
+  "compass zip hoodie": [
+   120,
+   6
+  ],
+  "globe star long sleeve": [
+   17,
+   1
+  ],
+  "star back print long sleeve": [
+   350,
+   1
+  ]
  }
 }

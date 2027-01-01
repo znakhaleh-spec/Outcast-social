@@ -6,7 +6,7 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 2. Zip hoodie: own "y2k zip up hoodie star"
 - [ ] 3. Star hoodie: own "grunge star hoodie"
 - [ ] 4. Shorts: own "graphic streetwear shorts"
-- [ ] 5. Find 5 phrases with under 100 rivals that fit a real piece, use the best one
+- [x] 5. Find 5 phrases with under 100 rivals that fit a real piece, use the best one (1 Jan)
 - [ ] 6. Fill every empty attribute (colour, style, fit) on the star pieces
 - [ ] 7. A globe phrase for the globe pieces
 - [ ] 8. A phrase for people who search by outfit: "matching hoodie and sweatpants"
@@ -21,11 +21,11 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 15. Size chart as a clear photo with how to measure
 - [ ] 16. "Front and back" photo in one picture
 - [ ] 17. Close-up of the chest logo as photo 3
-- [ ] 18. First two lines rewritten so they sell on a phone
-- [ ] 19. What the design means, two lines, on the star pieces
-- [ ] 20. Fabric and weight in plain words from the maker's facts
-- [ ] 21. Wash care that keeps the print sharp
-- [ ] 22. "How it fits" answer with the real measurements
+- [x] 18. First two lines rewritten so they sell on a phone (1 Jan)
+- [x] 19. What the design means, two lines, on the star pieces (1 Jan)
+- [x] 20. Fabric and weight in plain words from the maker's facts (1 Jan)
+- [x] 21. Wash care that keeps the print sharp (1 Jan)
+- [x] 22. "How it fits" answer with the real measurements (1 Jan)
 - [ ] 23. Delivery time per country, true, near the top
 - [x] 24. "If something is wrong" answer, matching the shop's policy (31 Dec)
 - [ ] 25. Black version first on a piece that looks weak in white
@@ -58,7 +58,7 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 48. Pin: typography hoodie and tee side by side
 - [ ] 49. Pin: size and fit guide for baggy sweatpants
 - [ ] 50. Video pin from the sweatpants ad
-- [ ] 51. Old pins with 0 clicks: new title on the best one
+- [x] 51. Old pins with 0 clicks: new title on the best one (1 Jan)
 - [ ] 52. Board covers and descriptions with searched phrases
 
 ## Free website and Google
@@ -92,7 +92,7 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 78. Size check: how baggy is baggy, real measurements
 - [ ] 79. A comment question answered as a reel
 - [x] 80. Caption with searched words on the next 3 posts (31 Dec)
-- [ ] 81. New cover picture on the next reel, print readable small
+- [x] 81. New cover picture on the next reel, print readable small (1 Jan)
 
 ## Trust and shop front
 Lines marked (Mac) need the Etsy website: skip them, they are not part of the 10.
@@ -122,6 +122,10 @@ Lines marked (Mac) need the Etsy website: skip them, they are not part of the 10
 - [ ] 101. Pin that sends to the shop section, not one product
 - [ ] 102. Returns said plainly in a pin or post, with the number of days the policy shows that day
 - [ ] 103. Shorts page (most viewed with the Stay Different Tee) gets its own full fit
-- [ ] 104. "Which size?" two-line answer first on the size block of the tees
+- [x] 104. "Which size?" two-line answer first on the size block of the tees (1 Jan)
 - [ ] 105. Zip hoodie pin next to the matching tee, one picture, two pieces named
-- [ ] 106. Same Same Sweatshirt linked with the Who Asked Tee as the loud and quiet pair
+- [x] 106. Same Same Sweatshirt linked with the Who Asked Tee as the loud and quiet pair (1 Jan)
+- [x] 107. Cap chooser with links to all three caps (1 Jan)
+- [ ] 108. Shorts page: inseam in plain words, where they end on the leg (true numbers only)
+- [ ] 109. Word "car" and car fan angle on the custom tee page, since its photos show a car print
+- [ ] 110. "What arrives" line on one hoodie page: one hoodie, back print, chest logo, made for you
