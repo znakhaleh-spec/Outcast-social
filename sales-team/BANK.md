@@ -39,7 +39,7 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [x] 31. Cap added to every hoodie page (31 Dec)
 - [x] 32. Tee under zip hoodie as a layered fit (31 Dec)
 - [ ] 33. "Complete the fit" photo as the last photo on the sweatpants
-- [ ] 34. All black fit photo
+- [x] 34. All black fit photo (2 Jan)
 - [ ] 35. All grey fit photo
 - [x] 36. Kids piece linked with the adult version of the same design (31 Dec)
 - [x] 37. Long sleeve and sweatpants fit (31 Dec)
@@ -49,10 +49,10 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 39. Board "Star streetwear outfits"
 - [ ] 40. Board "Baggy sweatpants outfits"
 - [ ] 41. Pin: what to wear with star sweatpants
-- [ ] 42. Pin: 3 ways to wear one zip hoodie
+- [x] 42. Pin: 3 ways to wear one zip hoodie (2 Jan)
 - [x] 43. Pin: back print close-up, no words (31 Dec)
 - [x] 44. Pin: colour grid of the star hoodie (31 Dec)
-- [ ] 45. Pin: all black streetwear fit
+- [x] 45. Pin: all black streetwear fit (2 Jan)
 - [ ] 46. Pin: layered winter streetwear fit
 - [ ] 47. Pin: globe graphic hoodie
 - [ ] 48. Pin: typography hoodie and tee side by side
@@ -89,7 +89,7 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 75. Story video: guess the piece from the close-up
 - [ ] 76. "What the star means" in 12 seconds
 - [ ] 77. From sketch to hoodie, Blueprint
-- [ ] 78. Size check: how baggy is baggy, real measurements
+- [x] 78. Size check: how baggy is baggy, real measurements (2 Jan)
 - [ ] 79. A comment question answered as a reel
 - [x] 80. Caption with searched words on the next 3 posts (31 Dec)
 - [x] 81. New cover picture on the next reel, print readable small (1 Jan)
@@ -126,6 +126,13 @@ Lines marked (Mac) need the Etsy website: skip them, they are not part of the 10
 - [ ] 105. Zip hoodie pin next to the matching tee, one picture, two pieces named
 - [x] 106. Same Same Sweatshirt linked with the Who Asked Tee as the loud and quiet pair (sent 1 Jan, check it is live)
 - [x] 107. Cap chooser with links to all three caps (1 Jan)
-- [ ] 108. Shorts page: inseam in plain words, where they end on the leg (true numbers only)
+- [x] 108. Shorts page: inseam in plain words, where they end on the leg (true numbers only) (2 Jan)
 - [ ] 109. Word "car" and car fan angle on the custom tee page, since its photos show a car print
-- [ ] 110. "What arrives" line on one hoodie page: one hoodie, back print, chest logo, made for you
+- [x] 110. "What arrives" line on one hoodie page: one hoodie, back print, chest logo, made for you (2 Jan)
+- [x] 111. Cold day layer: kids tee under the kids hoodie (2 Jan)
+- [x] 112. Say the cap logo is real stitching (2 Jan)
+- [x] 113. "Which color?" answer on a piece with two print colors (2 Jan)
+- [x] 114. Pin: one zip hoodie, 3 ways (2 Jan)
+- [ ] 115. Stay Different Zip (fastest riser on 2 Jan): a new pin of its back print in white
+- [ ] 116. "Front or back?" line on a piece with a quiet front
+- [ ] 117. School day fit in words for the kids pieces
