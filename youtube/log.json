@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-02",
+  "slot": "a",
+  "title": "In this town, everybody goes out PARTYING except me 🪩 HUSS",
+  "theme": "everybody does X except me, then it flips",
+  "genre": "huss meme",
+  "rule": "everybody goes out partying except me",
+  "ending": "town trains all night, he begs Grandma to party again",
+  "voice": "adam",
+  "uploading": true
+ },
+ {
   "date": "2027-01-01",
   "slot": "b",
   "title": "In this town, GRANDMAS rule the gym 😱 mine lifts a BUS",

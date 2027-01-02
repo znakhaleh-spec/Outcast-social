@@ -312,6 +312,11 @@
     "2027-01-01T12:20Z",
     1331,
     10
+   ],
+   [
+    "2027-01-02T12:19Z",
+    1331,
+    10
    ]
   ],
   "title": "In this town, every time you complain, you shrink 😳",
@@ -352,6 +357,11 @@
    ],
    [
     "2027-01-01T12:20Z",
+    1338,
+    14
+   ],
+   [
+    "2027-01-02T12:19Z",
     1338,
     14
    ]
@@ -396,6 +406,11 @@
     "2027-01-01T12:20Z",
     1221,
     9
+   ],
+   [
+    "2027-01-02T12:19Z",
+    1221,
+    9
    ]
   ],
   "title": "In this town, every Friday the pets are in charge 😳",
@@ -433,6 +448,11 @@
     "2027-01-01T12:20Z",
     4,
     1
+   ],
+   [
+    "2027-01-02T12:19Z",
+    4,
+    1
    ]
   ],
   "title": "In this town, you NEVER wave back 😨",
@@ -464,6 +484,11 @@
    [
     "2027-01-01T12:20Z",
     2514,
+    24
+   ],
+   [
+    "2027-01-02T12:19Z",
+    2515,
     24
    ]
   ],
@@ -497,6 +522,11 @@
     "2027-01-01T12:20Z",
     1299,
     10
+   ],
+   [
+    "2027-01-02T12:19Z",
+    1299,
+    10
    ]
   ],
   "title": "In this town, you NEVER get on the second bus 😨",
@@ -523,6 +553,11 @@
    [
     "2027-01-01T12:20Z",
     1128,
+    6
+   ],
+   [
+    "2027-01-02T12:19Z",
+    1129,
     6
    ]
   ],
@@ -551,6 +586,11 @@
     "2027-01-01T12:20Z",
     1184,
     9
+   ],
+   [
+    "2027-01-02T12:19Z",
+    1190,
+    9
    ]
   ],
   "title": "In this town, the LAST one to leave the circle wins $1,000,000 😱",
@@ -572,6 +612,11 @@
    [
     "2027-01-01T12:20Z",
     1347,
+    10
+   ],
+   [
+    "2027-01-02T12:19Z",
+    1346,
     10
    ]
   ],
@@ -595,6 +640,11 @@
     "2027-01-01T12:20Z",
     1217,
     12
+   ],
+   [
+    "2027-01-02T12:19Z",
+    1222,
+    12
    ]
   ],
   "title": "In this town, you get ONE superpower when you turn 10 😱",
@@ -612,6 +662,11 @@
     "2027-01-01T12:20Z",
     1046,
     8
+   ],
+   [
+    "2027-01-02T12:19Z",
+    1056,
+    9
    ]
   ],
   "title": "In this town, I'm the only INVISIBLE hero 😱 but there's a catch",
@@ -629,6 +684,11 @@
     "2027-01-01T12:20Z",
     2,
     1
+   ],
+   [
+    "2027-01-02T12:19Z",
+    4,
+    1
    ]
   ],
   "title": "In this town, everybody gets ONE phone call from TOMORROW 😱",
@@ -640,6 +700,11 @@
    [
     "2027-01-01T12:20Z",
     786,
+    2
+   ],
+   [
+    "2027-01-02T12:19Z",
+    787,
     2
    ]
   ],
@@ -653,10 +718,27 @@
     "2027-01-01T12:20Z",
     695,
     9
+   ],
+   [
+    "2027-01-02T12:19Z",
+    963,
+    10
    ]
   ],
   "title": "In this town, somebody STEALS A CAKE every night 😱 can you spot who?",
   "published": "2027-01-01T09:00:57+00:00",
+  "hit": false
+ },
+ "EoU7JyktW0o": {
+  "counts": [
+   [
+    "2027-01-02T12:19Z",
+    978,
+    12
+   ]
+  ],
+  "title": "In this town, GRANDMAS rule the gym 😱 mine lifts a BUS",
+  "published": "2027-01-01T13:00:40+00:00",
   "hit": false
  }
 }
