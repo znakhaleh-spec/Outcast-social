@@ -7,7 +7,9 @@ from feel import FEEL, play
 st = json.load(open(sys.argv[1])); W = sys.argv[2]; SR = 48000
 rng = np.random.default_rng(zlib.crc32(st['title'].encode()))
 def flt(x, k, f, o=2): return sosfilt(butter(o, f, k, fs=SR, output='sos'), x)
+ASP, AUP = float(os.environ.get('ASP', .9)), float(os.environ.get('AUP', 1.48))   # speaking speed, then speed up (the pitch rises with it)
 kk = Kokoro(W + '/kokoro.onnx', W + '/voices.bin')
+ADAM = dict(calm=(ASP, AUP, 1), spooky=(ASP * .88, AUP * .95, .88), scared=(ASP * 1.03, AUP * 1.05, 1), shout=(ASP * 1.02, AUP * 1.08, 1.18), happy=(ASP * 1.02, AUP * 1.04, 1.06), relief=(ASP * .92, AUP * .98, .92), shock=(ASP * .96, AUP * 1.05, 1.05), sad=(ASP * .88, AUP * .96, .9), whisper=(ASP * .9, 1.1, .55))
 def say(s, voice, speed, feel='calm'):
     if feel not in FEEL: sys.exit(f'unknown feel {feel}; use one of {sorted(FEEL)}')
     if voice.startswith('human:'):   # made before by human.py, one file per line; only a whisper is still played here
@@ -18,6 +20,15 @@ def say(s, voice, speed, feel='calm'):
         a = wavfile.read(W + '/h1.wav')[1] / 60000; i = np.flatnonzero(np.abs(a) > .012); a = a[max(0, i[0] - 700):i[-1] + 2600]; a[-1500:] *= np.linspace(1, 0, 1500)
         return flt(a, 'high', 80) * .1 * FEEL[feel].get('vol', 1) / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
     viral = voice.startswith('viral:'); F = FEEL[feel]
+    if voice == 'adam':   # the user's pick, 2 Jan 2027: Kokoro's own free Adam (Apache 2.0), set to what three viral town videos measured: about 5.3 words a second, pitch near 185 Hz, lines that fall at the end, level volume. Feelings are only speed, pitch and loudness; no vocoder (that was the robotic part), except for a real whisper
+        sp, up, vol = ADAM[feel];  sp = .97 if re.fullmatch(r"[^a-z]*(?:([a-z]+)[^a-z]*)(?:\1[^a-z]*)*", s.lower()) else sp; lf = f'{os.path.dirname(os.path.abspath(__file__))}/laughs/{re.sub("[^a-z]", "", s.lower())}.wav'
+        if os.path.exists(lf): n, a = wavfile.read(lf); a = a / 32768
+        else:
+            a, n = kk.create(s, voice='am_adam', speed=sp, lang='en-us'); a = np.asarray(a, float)
+            if feel == 'whisper': a = play(a, n, feel)
+            n = int(n * up)
+        F = dict(vol=vol); a = a * .5 / np.abs(a).max(); q = resample_poly(a, SR, n); i = np.flatnonzero(np.abs(q) > .012); a = q[max(0, i[0] - 500):i[-1] + 1800]; a[-1200:] *= np.linspace(1, 0, 1200)
+        return flt(a, 'high', 80) * .1 * vol / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
     if viral:   # the user's pick, 1 Jan 2027 ("C, but a tiny bit slower"): am_liam spoken slowly, then sped up 1.42 times so the pitch rises too
         lf = f'{os.path.dirname(os.path.abspath(__file__))}/laughs/{re.sub("[^a-z]", "", s.lower())}.wav'
         if os.path.exists(lf): n, a = wavfile.read(lf); a = a / 32768; feel = 'calm'
@@ -35,7 +46,7 @@ for li, L in enumerate(st['lines']):
     # a line is one feeling ("feel"), or "parts": [["words", "feel"], ...] when it changes on the way
     parts = L.get('parts') or [[L['say'], L.get('feel', 'calm')]]
     if ' '.join(p[0] for p in parts) != L['say']: sys.exit(f"parts do not add up to: {L['say']}")
-    V = L.get('voice', st.get('voice', 'am_puck')); vir = V.startswith('viral:')
+    V = L.get('voice', st.get('voice', 'am_puck')); vir = V.startswith('viral:') or V == 'adam'
     if vir: parts = [[x, fe] for tx, fe in parts for x in re.split(r'(?<=[.!?]) ', tx)]   # sentence by sentence, with a breath after each
     A = []; ps = []
     for q, (tx, fe) in enumerate(parts):
