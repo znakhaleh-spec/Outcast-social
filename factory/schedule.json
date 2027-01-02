@@ -619,11 +619,13 @@
   "caption": "Everything OUTCAST makes, in 9 seconds. Hoodies, tees, sweats, shorts, caps.\n\nLink in bio → OUTCAST on Etsy. Sale ends 25 Jan.\n\n#streetwear #dubaistreetwear #hoodie #outcast",
   "caption_tiktok": "Everything OUTCAST makes, in 9 seconds.\n\nSearch OutcastClothings on Etsy. Sale ends 25 Jan.\n\n#streetwear #dubaistreetwear #outcast",
   "dueAt": "2027-01-03T12:00:00+04:00",
-  "dueAt_tiktok": "2027-01-03T21:00:00+04:00",
+  "dueAt_tiktok": "2027-01-03T16:00:00+04:00",
   "status": "pending",
-  "posts": {},
+  "posts": {
+   "tiktok": "6b38a3eb85d68a419ca4af82"
+  },
   "aiGenerated": true,
-  "note": "31 Dec: remade with new hoodie photos, ready to book when Buffer has room"
+  "note": "31 Dec: remade with new hoodie photos, ready to book when Buffer has room | 2 Jan: TikTok booked 3 Jan 16:00; Instagram still to book (IG was 10/10), keep status pending"
  },
  {
   "id": "story-2026-12-23",
@@ -735,6 +737,30 @@
   "status": "ig_posted",
   "posts": {
    "instagram": "6b34afd6ee76f8b08e5a82d3"
+  },
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2027-01-02",
+  "format": "sales story",
+  "file": "factory/sales/cards/05_how_to_order.png",
+  "caption": "How to order from OUTCAST on Etsy. Sale on until 25 Jan. Tap the link.",
+  "dueAt": "2027-01-02T20:30:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b38a3eb85d68a419ca4af81"
+  },
+  "aiGenerated": false
+ },
+ {
+  "id": "story-2027-01-03",
+  "format": "sales story",
+  "file": "factory/sales/cards/03_caps.png",
+  "caption": "The Classic Cap, 7 colours. Sale on until 25 Jan. Tap the link.",
+  "dueAt": "2027-01-03T20:30:00+04:00",
+  "status": "ig_posted",
+  "posts": {
+   "instagram": "6b38a3eb5871fb99d5da461f"
   },
   "aiGenerated": false
  }
