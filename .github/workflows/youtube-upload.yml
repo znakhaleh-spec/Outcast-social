@@ -13,6 +13,11 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            youtube/upload
+            youtube/stories
+            youtube/videos
       - name: Post
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
