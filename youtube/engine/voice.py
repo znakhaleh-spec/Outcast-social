@@ -83,13 +83,11 @@ bad = sorted({e for e, _ in sfx if e not in FX})
 if bad: sys.exit(f'unknown sfx {bad}; use one of {sorted(FX)}')
 for e, t in sfx: x = FX[e](); add(fx, x / np.abs(x).max(), t, .2)
 for s in shots[1:]: add(fx, FX['whoosh'](), s['t0'] - .13, .05)
-# music: the channel's own dreamcore theme (theme.py), the same in every video; during st.musicTense [line, line] it turns dark and far away
+# music: "Moon Unit" by HoliznaCC0 (CC0 1.0, public domain, no credit needed; freemusicarchive.org), chosen by the user on 2 Jan 2027, the same in every video; during st.musicTense [line, line] it turns dark and far away
 import subprocess, os
-if not os.path.exists(W + '/theme.wav'): subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'theme.py'), W + '/theme.wav'], check=True)
-th = wavfile.read(W + '/theme.wav')[1].astype(float).mean(1) / 32768
-if len(th) < N:   # a longer story: the theme starts again exactly on the beat (24 bars at 94 bpm)
-    k = int(96 * 60 / 94 * SR); th = np.concatenate([th[:k], np.zeros(len(th))]) + np.concatenate([np.zeros(k), th]) * 1. + np.concatenate([np.zeros(k), th[k:], np.zeros(len(th) - len(th[k:]))])
-assert len(th) >= N, 'theme is shorter than the story'
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'music.mp3'), '-ac', '1', '-ar', str(SR), W + '/music.wav'], check=True)
+th = wavfile.read(W + '/music.wav')[1].astype(float) / 32768
+assert len(th) >= N, 'the song is shorter than the story'
 mus = th[:N]; mus = mus / (np.sqrt((mus ** 2).mean()) + 1e-9); tl = st.get('musicTense')
 if tl:
     b0 = [s for s in shots if tl[0] <= s['line'] <= tl[1]]; t = np.arange(N) / SR; m = np.clip((t - b0[0]['t0']) / .3, 0, 1) * np.clip((b0[-1]['t1'] - t) / .3, 0, 1); mus = mus * (1 - m) + flt(mus, 'low', 420) * 1.25 * m
