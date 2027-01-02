@@ -49,7 +49,7 @@ Each line is used ONCE. Take 10 a day from different themes, tick with the date.
 - [ ] 39. Board "Star streetwear outfits"
 - [ ] 40. Board "Baggy sweatpants outfits"
 - [ ] 41. Pin: what to wear with star sweatpants
-- [x] 42. Pin: 3 ways to wear one zip hoodie (2 Jan)
+- [ ] 42. Pin: 3 ways to wear one zip hoodie (text sent 2 Jan, Etsy never showed it: as a pin only, #114)
 - [x] 43. Pin: back print close-up, no words (31 Dec)
 - [x] 44. Pin: colour grid of the star hoodie (31 Dec)
 - [x] 45. Pin: all black streetwear fit (2 Jan)
@@ -136,3 +136,4 @@ Lines marked (Mac) need the Etsy website: skip them, they are not part of the 10
 - [ ] 115. Stay Different Zip (fastest riser on 2 Jan): a new pin of its back print in white
 - [ ] 116. "Front or back?" line on a piece with a quiet front
 - [ ] 117. School day fit in words for the kids pieces
+- [x] 118. Pin already booked: title people search for and a clear tap line (2 Jan)
