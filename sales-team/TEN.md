@@ -1,5 +1,10 @@
 # Ten ways a day, 31 December 2026 to 20 January 2027, 21 days (owner, last word 31 Dec: "until 20th of January"; first said, 31 Dec 2026: "every day try at least 10 ways to make sales for 30 days")
 
+**NEWEST RULE, 2 Jan 2027, the user: "not just change products, like change everything, but make sure that they're all free."**
+- At most 3 of the 10 may be product page text. The other 7 come from at least 4 different areas: Etsy search words, photos and their order, prices and bundles in words (profit check first), Pinterest (new pins, better old pins), videos (at most 2 posts a day together with pins), captions and calls to action on posts already booked, story characters that wear a real piece, free web pages, games and quizzes that end on a piece.
+- Everything free: no fee, no ad, no trial that asks for a card, no new or renewed listing.
+- The other limits stay: real photos only, nothing deleted and no sale started without asking, old version saved first.
+
 ## First check date: 10 January 2027 (owner's word, 31 Dec)
 
 The owner wants at least 5 new sales by 10 January. So days 1 to 10 come first: put the ideas most likely to bring buyers (Etsy search, first photo, price and delivery shown clearly, reasons to trust a new shop) before slow ones, and bring forward anything in JANUARY.md that is waiting for no good reason. Dates agreed with the owner's other chat for Drop 002 titles stay. No false claims, no lost profit, no promises about sales. On 10 January report the true number. Orders from people the owner knows and the owner's own samples do not count.
