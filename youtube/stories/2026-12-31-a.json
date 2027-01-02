@@ -1,0 +1,938 @@
+{
+ "title": "In this town, everybody gets ONE phone call from TOMORROW 😱",
+ "theme": "genre: a message from tomorrow",
+ "genre": "time travel",
+ "description": "In this town, everybody gets one phone call from tomorrow, and the person calling is always you. Mine told me not to open the door... 👀\n\nWould you open the door?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "time travel",
+  "phone call",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  5,
+  13
+ ],
+ "tail": 0.15,
+ "cast": {
+  "tom": {
+   "like": "kid"
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, everybody gets one phone call from tomorrow.",
+   "key": [
+    "one",
+    "phone",
+    "tomorrow"
+   ],
+   "shots": [
+    {
+     "place": "bedroom",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "shocked",
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "sfx": "phone",
+     "len": 0.45,
+     "night": 0.75,
+     "push": 1,
+     "dist": 0.72
+    },
+    {
+     "place": "street",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "dad",
+       "x": -2,
+       "z": 0,
+       "pose": "hold",
+       "face": "shocked",
+       "hold": "phone"
+      },
+      {
+       "who": "grandma",
+       "x": 0,
+       "z": 0.3,
+       "pose": "hold",
+       "face": "happy",
+       "hold": "phone"
+      },
+      {
+       "who": "police",
+       "x": 2,
+       "z": 0,
+       "pose": "hold",
+       "face": "worried",
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "len": 0.55
+    }
+   ],
+   "pause": 0.1,
+   "feel": "spooky"
+  },
+  {
+   "say": "And the person calling is always you.",
+   "key": [
+    "always",
+    "you"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "mom",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "shocked",
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "len": 0.5
+    },
+    {
+     "place": "void",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mom",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "grin",
+       "hold": "phone",
+       "ghost": 0.75
+      }
+     ],
+     "props": [
+      {
+       "name": "clock",
+       "x": -1.7,
+       "y": 4.2,
+       "z": -1.2,
+       "scale": 1.3,
+       "spin": 3
+      }
+     ],
+     "len": 0.5,
+     "sfx": "magic"
+    }
+   ],
+   "pause": 0.1,
+   "feel": "calm"
+  },
+  {
+   "say": "My dad's call said, bring an umbrella. The sky was blue. And then...",
+   "key": [
+    "umbrella",
+    "blue"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "dad",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "neutral",
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "len": 0.4
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "smug"
+      },
+      {
+       "who": "v2",
+       "x": 3.0,
+       "z": -0.8,
+       "pose": "stand",
+       "face": "laugh"
+      }
+     ],
+     "props": [
+      {
+       "name": "umbrella",
+       "x": 0.35,
+       "y": 3.4,
+       "z": 0.5,
+       "scale": 1.5
+      }
+     ],
+     "len": 0.35
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "grin"
+      },
+      {
+       "who": "v2",
+       "x": 3.0,
+       "z": -0.8,
+       "pose": "panic",
+       "face": "shocked"
+      }
+     ],
+     "props": [
+      {
+       "name": "umbrella",
+       "x": 0.35,
+       "y": 3.4,
+       "z": 0.5,
+       "scale": 1.5
+      }
+     ],
+     "fx": "rain",
+     "sfx": "splash",
+     "len": 0.25,
+     "night": 0.25
+    }
+   ],
+   "pause": 0.1,
+   "feel": "calm"
+  },
+  {
+   "say": "The baker's call said, bake a hundred cakes. The next day, everybody had a birthday.",
+   "key": [
+    "hundred",
+    "cakes",
+    "birthday"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "baker",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "shocked",
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "len": 0.27
+    },
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "baker",
+       "x": 0,
+       "z": -0.5,
+       "pose": "cheer",
+       "face": "grin"
+      }
+     ],
+     "props": [
+      {
+       "name": "cake",
+       "x": -2.4,
+       "y": 0,
+       "z": 1.0,
+       "scale": 1.0
+      },
+      {
+       "name": "cake",
+       "x": -0.8,
+       "y": 0,
+       "z": 1.0,
+       "scale": 1.0
+      },
+      {
+       "name": "cake",
+       "x": 0.8,
+       "y": 0,
+       "z": 1.0,
+       "scale": 1.0
+      },
+      {
+       "name": "cake",
+       "x": 2.4,
+       "y": 0,
+       "z": 1.0,
+       "scale": 1.0
+      },
+      {
+       "name": "cake",
+       "x": -1.6,
+       "y": 1.1,
+       "z": 1.0,
+       "scale": 1.0
+      },
+      {
+       "name": "cake",
+       "x": 0,
+       "y": 1.1,
+       "z": 1.0,
+       "scale": 1.0
+      },
+      {
+       "name": "cake",
+       "x": 1.6,
+       "y": 1.1,
+       "z": 1.0,
+       "scale": 1.0
+      },
+      {
+       "name": "cake",
+       "x": -0.8,
+       "y": 2.2,
+       "z": 1.0,
+       "scale": 1.0
+      },
+      {
+       "name": "cake",
+       "x": 0.8,
+       "y": 2.2,
+       "z": 1.0,
+       "scale": 1.0
+      }
+     ],
+     "sfx": "pop",
+     "len": 0.28,
+     "dist": 1.15
+    },
+    {
+     "place": "square",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "girl",
+       "x": -3.3,
+       "z": 0.3,
+       "pose": "cheer",
+       "face": "laugh"
+      },
+      {
+       "who": "mayor",
+       "x": -1.1,
+       "z": 0.2,
+       "pose": "cheer",
+       "face": "laugh"
+      },
+      {
+       "who": "farmer",
+       "x": 1.1,
+       "z": 0,
+       "pose": "cheer",
+       "face": "grin"
+      },
+      {
+       "who": "grandpa",
+       "x": 3.3,
+       "z": 0.2,
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "name": "balloon",
+       "x": -1.8,
+       "y": 5.2,
+       "z": -1,
+       "scale": 1
+      },
+      {
+       "name": "balloon",
+       "x": 1.8,
+       "y": 5.6,
+       "z": -1,
+       "scale": 1
+      }
+     ],
+     "fx": "confetti",
+     "sfx": "crowd",
+     "len": 0.45
+    }
+   ],
+   "pause": 0.1,
+   "feel": "happy"
+  },
+  {
+   "say": "Last night, it was my turn. The phone rang at midnight.",
+   "key": [
+    "my",
+    "midnight"
+   ],
+   "shots": [
+    {
+     "place": "bedroom",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": -0.4,
+       "pose": "stand",
+       "face": "sleepy"
+      }
+     ],
+     "props": [
+      {
+       "name": "clock",
+       "x": -1.9,
+       "y": 4.5,
+       "z": -1.5,
+       "scale": 1.3
+      }
+     ],
+     "night": 0.75,
+     "len": 0.5
+    },
+    {
+     "place": "bedroom",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": [
+        "worried",
+        "shocked"
+       ],
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "sfx": "phone",
+     "len": 0.5,
+     "push": 1
+    }
+   ],
+   "pause": 0.1,
+   "feel": "spooky"
+  },
+  {
+   "say": "Hello? Is that me?",
+   "key": [
+    "me"
+   ],
+   "shots": [
+    {
+     "place": "bedroom",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "worried",
+       "hold": "phone",
+       "talk": 1
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "orbit": -0.5
+    }
+   ],
+   "pause": 0.25,
+   "feel": "whisper"
+  },
+  {
+   "say": "It's me, said my own voice. Do not open the door.",
+   "key": [
+    "not",
+    "open",
+    "door"
+   ],
+   "shots": [
+    {
+     "place": "void",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "tom",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "worried",
+       "hold": "phone",
+       "talk": 1,
+       "ghost": 0.8
+      }
+     ],
+     "props": [],
+     "night": 0.5,
+     "len": 0.5
+    },
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.7,
+       "z": 0.8,
+       "pose": "hold",
+       "face": "scared",
+       "hold": "phone",
+       "turn": 0.6
+      }
+     ],
+     "props": [
+      {
+       "name": "door",
+       "x": 1.6,
+       "y": 0,
+       "z": -0.8,
+       "scale": 1.1
+      }
+     ],
+     "night": 0.75,
+     "len": 0.5
+    }
+   ],
+   "pause": 0.3,
+   "parts": [
+    [
+     "It's me, said my own voice.",
+     "calm"
+    ],
+    [
+     "Do not open the door.",
+     "spooky"
+    ]
+   ]
+  },
+  {
+   "say": "Knock. Knock. Knock.",
+   "key": [
+    "Knock"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 1.0,
+       "pose": "hold",
+       "face": [
+        "worried",
+        "shocked"
+       ],
+       "hold": "phone",
+       "extra": true,
+       "turn": 2.7
+      }
+     ],
+     "props": [
+      {
+       "name": "door",
+       "x": 0.9,
+       "y": 0,
+       "z": -1.2,
+       "scale": 1.15,
+       "shake": 1
+      }
+     ],
+     "night": 0.75,
+     "sfx": "thud",
+     "shake": 1,
+     "len": 0.55
+    },
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "cover",
+       "face": "scared"
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "sfx": "thud",
+     "len": 0.45
+    }
+   ],
+   "pause": 0.2,
+   "feel": "spooky"
+  },
+  {
+   "say": "I hid behind the sofa. I did not make a sound.",
+   "key": [
+    "hid",
+    "sound"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": -1.5,
+       "pose": "cover",
+       "face": "scared",
+       "y": -0.35
+      }
+     ],
+     "props": [
+      {
+       "name": "sofa",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "scale": 1.25
+      }
+     ],
+     "night": 0.75,
+     "len": 0.5
+    },
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": -1.0,
+       "pose": "cover",
+       "face": "scared"
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "orbit": 0.5,
+     "len": 0.5
+    }
+   ],
+   "pause": 0.25,
+   "feel": "whisper"
+  },
+  {
+   "say": "Then somebody shouted, Open up! I'm you! I came from tomorrow!",
+   "key": [
+    "you",
+    "tomorrow"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.9,
+       "z": 0.9,
+       "pose": "stand",
+       "face": "shocked",
+       "turn": 0.7
+      }
+     ],
+     "props": [
+      {
+       "name": "door",
+       "x": 1.5,
+       "y": 0,
+       "z": -0.8,
+       "scale": 1.15
+      }
+     ],
+     "night": 0.75,
+     "sfx": "thud",
+     "len": 0.4,
+     "shake": 0.5
+    },
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "tom",
+       "x": 0,
+       "z": 0,
+       "pose": "panic",
+       "face": "worried",
+       "talk": 1
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "len": 0.6
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "Then somebody shouted,",
+     "spooky"
+    ],
+    [
+     "Open up! I'm you! I came from tomorrow!",
+     "shout"
+    ]
+   ]
+  },
+  {
+   "say": "I opened it. And there I was. Same hair. Same shoes.",
+   "key": [
+    "there",
+    "I",
+    "was"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.6,
+       "z": 0.3,
+       "pose": "point",
+       "face": "shocked",
+       "turn": 1.0
+      },
+      {
+       "who": "tom",
+       "x": 1.6,
+       "z": 0.3,
+       "pose": "wave",
+       "face": "worried",
+       "turn": -1.0
+      }
+     ],
+     "props": [],
+     "night": 0.45,
+     "sfx": "gasp",
+     "len": 0.55
+    },
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "tom",
+       "x": 0,
+       "z": 0,
+       "pose": "stand",
+       "face": "worried"
+      }
+     ],
+     "props": [],
+     "night": 0.45,
+     "len": 0.22
+    },
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "stand",
+       "face": "shocked"
+      }
+     ],
+     "props": [],
+     "night": 0.45,
+     "len": 0.23
+    }
+   ],
+   "pause": 0.1,
+   "feel": "shock"
+  },
+  {
+   "say": "But if you are here, I said, who is on my phone?",
+   "key": [
+    "who",
+    "phone"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.4,
+       "z": 0.3,
+       "pose": "hold",
+       "face": "worried",
+       "hold": "phone",
+       "talk": 1,
+       "turn": 0.8
+      },
+      {
+       "who": "tom",
+       "x": 1.4,
+       "z": 0.3,
+       "pose": "stand",
+       "face": "neutral",
+       "turn": -0.8
+      }
+     ],
+     "props": [],
+     "night": 0.5,
+     "len": 0.55
+    },
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": [
+        "worried",
+        "scared"
+       ],
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "night": 0.5,
+     "len": 0.45,
+     "push": 1
+    }
+   ],
+   "pause": 0.2,
+   "feel": "calm"
+  },
+  {
+   "say": "I never called you, he whispered.",
+   "key": [
+    "never"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "tom",
+       "x": 0,
+       "z": 0,
+       "pose": "stand",
+       "face": "scared",
+       "talk": 1
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "push": 1
+    }
+   ],
+   "pause": 0.35,
+   "feel": "whisper"
+  },
+  {
+   "say": "And then, his phone rang.",
+   "key": [
+    "his",
+    "phone"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.4,
+       "z": 0.3,
+       "pose": "stand",
+       "face": "shocked",
+       "turn": 0.6
+      },
+      {
+       "who": "tom",
+       "x": 1.4,
+       "z": 0.3,
+       "pose": "hold",
+       "face": "shocked",
+       "hold": "phone",
+       "turn": -0.6
+      }
+     ],
+     "props": [],
+     "night": 0.75,
+     "sfx": "phone",
+     "len": 0.55
+    },
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "tom",
+       "x": 0,
+       "z": 0,
+       "pose": "hold",
+       "face": "shocked",
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "night": 0.9,
+     "sfx": "phone",
+     "len": 0.45,
+     "push": 1
+    }
+   ],
+   "pause": 0,
+   "feel": "spooky"
+  }
+ ]
+}

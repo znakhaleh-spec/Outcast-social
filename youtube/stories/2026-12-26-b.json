@@ -1,0 +1,1036 @@
+{
+ "title": "In this town, every Friday the pets are in charge 😳",
+ "theme": "the town swaps jobs",
+ "description": "In this town, every Friday the pets are in charge. The mayor is a dog. The teacher is a cat. Then one Friday, nobody gave the town back... 👀\n\nWhich pet would be your boss?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "funny story",
+  "pets",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  10,
+  12
+ ],
+ "tail": 1,
+ "lines": [
+  {
+   "say": "In this town, every Friday, the pets are in charge.",
+   "key": [
+    "friday",
+    "pets"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "aerial",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "happy",
+       "x": 0,
+       "z": -2
+      },
+      {
+       "who": "v3",
+       "face": "happy",
+       "x": -6,
+       "z": -4
+      },
+      {
+       "who": "v2",
+       "face": "happy",
+       "x": 6,
+       "z": -4
+      }
+     ],
+     "props": [],
+     "len": 0.7
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v4",
+       "face": "shocked",
+       "x": -1.8
+      }
+     ],
+     "props": [
+      {
+       "name": "dog",
+       "x": 2,
+       "z": 0.6,
+       "scale": 1.2,
+       "turn": -0.4,
+       "pop": true
+      }
+     ],
+     "lookX": 0.4,
+     "sfx": "pop",
+     "dist": 1.4
+    }
+   ]
+  },
+  {
+   "say": "One day a week, they say what happens.",
+   "key": [
+    "one"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [],
+     "props": [
+      {
+       "name": "cat",
+       "x": 0,
+       "z": 0,
+       "scale": 1.5,
+       "turn": 0.2
+      }
+     ],
+     "lookX": 0.6,
+     "lookY": 1.8,
+     "dist": 1.35
+    }
+   ]
+  },
+  {
+   "say": "The mayor is a dog.",
+   "key": [
+    "mayor",
+    "dog"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "full",
+     "cast": [],
+     "props": [
+      {
+       "name": "dog",
+       "x": 0,
+       "z": 1,
+       "scale": 1.7,
+       "turn": 0.2
+      }
+     ],
+     "lookX": 0,
+     "lookY": 2.4,
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "say": "His first law was, more sticks.",
+   "key": [
+    "law",
+    "sticks"
+   ],
+   "shots": [
+    {
+     "place": "square",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "police",
+       "face": "bored",
+       "x": -2,
+       "hold": {
+        "name": "sticks",
+        "make": [
+         {
+          "shape": "cyl",
+          "size": [
+           0.12,
+           0.12,
+           2.4
+          ],
+          "pos": [
+           0,
+           0.0,
+           0.0
+          ],
+          "rot": [
+           0,
+           0.0,
+           1.57
+          ],
+          "color": "#8a5a2e"
+         },
+         {
+          "shape": "cyl",
+          "size": [
+           0.12,
+           0.12,
+           2.4
+          ],
+          "pos": [
+           0,
+           0.1,
+           0.16
+          ],
+          "rot": [
+           0,
+           0.2,
+           1.57
+          ],
+          "color": "#a06a38"
+         },
+         {
+          "shape": "cyl",
+          "size": [
+           0.12,
+           0.12,
+           2.4
+          ],
+          "pos": [
+           0,
+           0.2,
+           0.32
+          ],
+          "rot": [
+           0,
+           0.4,
+           1.57
+          ],
+          "color": "#74481f"
+         },
+         {
+          "shape": "cyl",
+          "size": [
+           0.12,
+           0.12,
+           2.4
+          ],
+          "pos": [
+           0,
+           0.30000000000000004,
+           0.0
+          ],
+          "rot": [
+           0,
+           0.6000000000000001,
+           1.57
+          ],
+          "color": "#8a5a2e"
+         },
+         {
+          "shape": "cyl",
+          "size": [
+           0.12,
+           0.12,
+           2.4
+          ],
+          "pos": [
+           0,
+           0.4,
+           0.16
+          ],
+          "rot": [
+           0,
+           0.8,
+           1.57
+          ],
+          "color": "#a06a38"
+         },
+         {
+          "shape": "cyl",
+          "size": [
+           0.12,
+           0.12,
+           2.4
+          ],
+          "pos": [
+           0,
+           0.5,
+           0.32
+          ],
+          "rot": [
+           0,
+           1.0,
+           1.57
+          ],
+          "color": "#74481f"
+         },
+         {
+          "shape": "cyl",
+          "size": [
+           0.12,
+           0.12,
+           2.4
+          ],
+          "pos": [
+           0,
+           0.6000000000000001,
+           0.0
+          ],
+          "rot": [
+           0,
+           1.2000000000000002,
+           1.57
+          ],
+          "color": "#8a5a2e"
+         }
+        ]
+       },
+       "pose": "hold"
+      }
+     ],
+     "props": [
+      {
+       "name": "dog",
+       "x": 2.2,
+       "z": 0.6,
+       "scale": 1.2,
+       "turn": -0.5
+      }
+     ],
+     "lookX": 0.2,
+     "dist": 1.4
+    }
+   ]
+  },
+  {
+   "say": "The teacher is a cat. The only lesson is sleeping.",
+   "key": [
+    "cat",
+    "sleeping"
+   ],
+   "shots": [
+    {
+     "place": "school",
+     "cam": "full",
+     "cast": [],
+     "props": [
+      {
+       "name": "cat",
+       "x": 0,
+       "z": 1,
+       "scale": 1.7,
+       "turn": 0.25
+      }
+     ],
+     "lookX": 0,
+     "lookY": 2.4,
+     "sfx": "ding"
+    },
+    {
+     "place": "school",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "girl",
+       "face": "sleepy",
+       "x": -1.7,
+       "pose": "sit"
+      },
+      {
+       "who": "friend",
+       "face": "sleepy",
+       "x": 1.7,
+       "pose": "sit"
+      }
+     ],
+     "props": []
+    }
+   ]
+  },
+  {
+   "say": "I got an A.",
+   "key": [
+    "a"
+   ],
+   "shots": [
+    {
+     "place": "school",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "grin",
+       "pose": "hold"
+      }
+     ],
+     "props": [],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And the police is a chicken. She arrested my sandwich.",
+   "key": [
+    "police",
+    "chicken",
+    "sandwich"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "shocked",
+       "x": -1.9,
+       "pose": "shrug"
+      }
+     ],
+     "props": [
+      {
+       "name": "chicken",
+       "x": 2,
+       "z": 0.8,
+       "scale": 1.4,
+       "turn": -0.4
+      }
+     ],
+     "lookX": 0.3,
+     "sfx": "alarm",
+     "dist": 1.4
+    },
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [],
+     "props": [
+      {
+       "name": "cage",
+       "x": 0,
+       "z": 0,
+       "scale": 1.1
+      },
+      {
+       "name": "burger",
+       "x": 0,
+       "z": 0.1,
+       "y": 0.5,
+       "scale": 0.8
+      }
+     ],
+     "lookX": 0,
+     "lookY": 1.5,
+     "dist": 1.4
+    }
+   ]
+  },
+  {
+   "say": "My grandma loves Fridays. The cat lets her sit on the sofa.",
+   "key": [
+    "grandma",
+    "sofa"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "grandma",
+       "face": "laugh",
+       "x": -1,
+       "pose": "sit"
+      }
+     ],
+     "props": [
+      {
+       "name": "cat",
+       "x": 2,
+       "z": 0.6,
+       "scale": 0.9,
+       "turn": -0.4
+      }
+     ],
+     "lookX": 0.6,
+     "dist": 1.7
+    }
+   ]
+  },
+  {
+   "say": "And at midnight, everything goes back to normal.",
+   "key": [
+    "midnight",
+    "normal"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "sleepy",
+       "x": [
+        -2,
+        1
+       ],
+       "turn": 0.8,
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "night": 1,
+     "lookX": 0,
+     "sfx": "phone"
+    }
+   ]
+  },
+  {
+   "say": "But one Friday, my dog looked at the clock.",
+   "key": [
+    "dog",
+    "clock"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "full",
+     "cast": [],
+     "props": [
+      {
+       "name": "dog",
+       "x": -1.2,
+       "z": 0.6,
+       "scale": 1.1,
+       "turn": 0.5
+      },
+      {
+       "name": "clock",
+       "x": 2,
+       "z": -0.6,
+       "y": 1.6,
+       "scale": 1.3
+      }
+     ],
+     "lookX": 0.3,
+     "lookY": 2
+    }
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "And he ate it.",
+   "key": [
+    "ate"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [],
+     "props": [
+      {
+       "name": "dog",
+       "x": 0,
+       "z": 0.6,
+       "scale": 1.5,
+       "turn": 0.1
+      }
+     ],
+     "lookX": 0,
+     "lookY": 2,
+     "sfx": "zap",
+     "shake": 0.6
+    },
+    {
+     "place": "home",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "shocked"
+      }
+     ],
+     "props": [],
+     "sfx": "gasp"
+    }
+   ]
+  },
+  {
+   "say": "So it stayed Friday. For two weeks.",
+   "key": [
+    "stayed",
+    "two"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v1",
+       "face": "worried",
+       "x": -2.4,
+       "pose": "panic"
+      },
+      {
+       "who": "v5",
+       "face": "scared",
+       "x": 2.4,
+       "pose": "panic"
+      }
+     ],
+     "props": [
+      {
+       "name": "dog",
+       "x": 0,
+       "z": 1.6,
+       "scale": 0.9
+      },
+      {
+       "name": "chicken",
+       "x": -4,
+       "z": 1,
+       "turn": 0.5
+      },
+      {
+       "name": "cat",
+       "x": 4.4,
+       "z": 1,
+       "turn": -0.5,
+       "scale": 0.8
+      }
+     ],
+     "sfx": "rumble",
+     "shake": 0.3
+    }
+   ]
+  },
+  {
+   "say": "We ate dog food. We chased the mailman. My dad learned to roll over.",
+   "key": [
+    "dog",
+    "chased",
+    "roll"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mom",
+       "face": "sick",
+       "hold": {
+        "name": "bowl",
+        "make": [
+         {
+          "shape": "cyl",
+          "size": [
+           0.8,
+           0.6,
+           0.45
+          ],
+          "pos": [
+           0,
+           0.2,
+           0
+          ],
+          "color": "#e23b3b"
+         },
+         {
+          "shape": "ball",
+          "size": [
+           0.3
+          ],
+          "pos": [
+           -0.25,
+           0.5,
+           0
+          ],
+          "color": "#7a4a25"
+         },
+         {
+          "shape": "ball",
+          "size": [
+           0.3
+          ],
+          "pos": [
+           0.25,
+           0.5,
+           0.1
+          ],
+          "color": "#8a5530"
+         },
+         {
+          "shape": "ball",
+          "size": [
+           0.28
+          ],
+          "pos": [
+           0,
+           0.55,
+           -0.2
+          ],
+          "color": "#6b3f1e"
+         }
+        ]
+       },
+       "pose": "hold"
+      }
+     ],
+     "props": []
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v3",
+       "face": "scared",
+       "x": [
+        1,
+        4
+       ],
+       "turn": 1,
+       "pose": "run"
+      },
+      {
+       "who": "teacher",
+       "face": "angry",
+       "x": [
+        -3.6,
+        -0.6
+       ],
+       "turn": 1,
+       "pose": "run"
+      }
+     ],
+     "props": [],
+     "lookX": 1,
+     "sfx": "step",
+     "dist": 1.25
+    },
+    {
+     "place": "park",
+     "cam": "high",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "dizzy",
+       "spin": 1,
+       "pose": "lie"
+      }
+     ],
+     "props": [],
+     "lookY": 1,
+     "dist": 1.2,
+     "sfx": "boing"
+    }
+   ]
+  },
+  {
+   "say": "So I sat down next to my dog. I asked him, what do you want?",
+   "key": [
+    "asked",
+    "want"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "smile",
+       "x": -1.6,
+       "talk": true,
+       "pose": "sit"
+      }
+     ],
+     "props": [
+      {
+       "name": "dog",
+       "x": 1.7,
+       "z": 0.4,
+       "scale": 1,
+       "turn": -0.6
+      }
+     ],
+     "lookX": 0.1,
+     "dist": 1.65
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "say": "He looked at the door. He just wanted a walk.",
+   "key": [
+    "door",
+    "walk"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [],
+     "props": [
+      {
+       "name": "dog",
+       "x": -1,
+       "z": 0.4,
+       "scale": 1.2,
+       "turn": 0.6
+      },
+      {
+       "name": "door",
+       "x": 2.2,
+       "z": -0.8,
+       "scale": 1
+      }
+     ],
+     "lookX": 0.5,
+     "lookY": 2.4,
+     "dist": 1.8
+    },
+    {
+     "place": "home",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": [
+        "worried",
+        "happy"
+       ]
+      }
+     ],
+     "props": [],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "say": "So the whole town took their pets out. All at the same time.",
+   "key": [
+    "whole",
+    "pets"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "grin",
+       "x": -4,
+       "turn": 0.4,
+       "pose": "walk"
+      },
+      {
+       "who": "grandma",
+       "face": "happy",
+       "x": 0,
+       "turn": 0.4,
+       "pose": "walk"
+      },
+      {
+       "who": "friend",
+       "face": "laugh",
+       "x": 4,
+       "turn": 0.4,
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "name": "dog",
+       "x": -2,
+       "z": 1.4,
+       "turn": 0.4,
+       "scale": 0.9
+      },
+      {
+       "name": "cat",
+       "x": 2,
+       "z": 1.4,
+       "turn": 0.4,
+       "scale": 0.7
+      },
+      {
+       "name": "chicken",
+       "x": 5.8,
+       "z": 1.2,
+       "turn": 0.3
+      }
+     ],
+     "sfx": "magic",
+     "dist": 1.15,
+     "lookX": 0.6
+    }
+   ]
+  },
+  {
+   "say": "And the clock came back. I will not say how.",
+   "key": [
+    "clock",
+    "how"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "sick",
+       "x": -1.9
+      }
+     ],
+     "props": [
+      {
+       "name": "clock",
+       "x": 1.8,
+       "z": 0.4,
+       "y": 0.6,
+       "scale": 1.1,
+       "pop": true
+      }
+     ],
+     "lookX": 0.3,
+     "sfx": "splash",
+     "dist": 1.45
+    }
+   ]
+  },
+  {
+   "say": "Now everybody walks their pets every day, and Fridays are fun again.",
+   "key": [
+    "everybody",
+    "fridays"
+   ],
+   "shots": [
+    {
+     "place": "square",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "laugh",
+       "x": -4.2,
+       "pose": "cheer"
+      },
+      {
+       "who": "kid",
+       "face": "grin",
+       "x": 0,
+       "pose": "cheer"
+      },
+      {
+       "who": "police",
+       "face": "laugh",
+       "x": 4.2,
+       "pose": "cheer"
+      }
+     ],
+     "props": [
+      {
+       "name": "dog",
+       "x": -2,
+       "z": 1.8,
+       "scale": 0.8
+      },
+      {
+       "name": "cat",
+       "x": 2.2,
+       "z": 1.8,
+       "scale": 0.7
+      }
+     ],
+     "fx": "confetti",
+     "sfx": "crowd"
+    }
+   ]
+  },
+  {
+   "say": "Except my dad. It is Tuesday. He still wants a stick.",
+   "key": [
+    "except",
+    "tuesday",
+    "stick"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "smile",
+       "pose": "sit"
+      }
+     ],
+     "props": [],
+     "len": 0.7
+    },
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "bored",
+       "talk": true
+      }
+     ],
+     "props": []
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "laugh",
+       "x": [
+        -2.5,
+        1
+       ],
+       "turn": 0.9,
+       "pose": "run"
+      }
+     ],
+     "props": [
+      {
+       "name": "stick",
+       "x": 2.8,
+       "z": 0.4,
+       "make": [
+        {
+         "shape": "cyl",
+         "size": [
+          0.13,
+          0.13,
+          1.8
+         ],
+         "pos": [
+          0,
+          0.2,
+          0
+         ],
+         "rot": [
+          0,
+          0.4,
+          1.57
+         ],
+         "color": "#8a5a2e"
+        }
+       ]
+      }
+     ],
+     "lookX": 1,
+     "sfx": "boing",
+     "len": 0.9,
+     "dist": 1.35
+    }
+   ]
+  }
+ ]
+}

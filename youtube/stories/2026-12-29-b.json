@@ -1,0 +1,1378 @@
+{
+ "title": "In this town, the LAST one found at hide and seek becomes MAYOR 😱",
+ "theme": "genre: last one wins challenge",
+ "genre": "challenge",
+ "description": "In this town, the last one found at hide and seek becomes the mayor. By night, only I was left... 👀\n\nWhere would you hide?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "hide and seek",
+  "challenge",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  5,
+  8
+ ],
+ "tail": 0.15,
+ "lines": [
+  {
+   "say": "In this town, the last one found at hide and seek becomes the mayor.",
+   "key": [
+    "last",
+    "mayor"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": -0.2,
+       "z": 1.2,
+       "face": "grin",
+       "pose": "cover"
+      },
+      {
+       "who": "kid",
+       "x": [
+        1.9,
+        2.9
+       ],
+       "z": -0.6,
+       "face": "laugh",
+       "pose": "run",
+       "turn": 1.2
+      },
+      {
+       "who": "girl",
+       "x": [
+        -2.1,
+        -3.1
+       ],
+       "z": -0.6,
+       "face": "laugh",
+       "pose": "run",
+       "turn": -1.2
+      }
+     ],
+     "sfx": "whoosh",
+     "push": 0.2,
+     "dist": 0.85,
+     "len": 0.55
+    },
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": 0,
+       "face": "grin",
+       "pose": "point"
+      }
+     ],
+     "sfx": "ding",
+     "dist": 1.25,
+     "len": 0.45
+    }
+   ],
+   "pause": 0.1,
+   "feel": "happy"
+  },
+  {
+   "say": "Everybody hid. Even my grandma.",
+   "key": [
+    "Everybody",
+    "grandma"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "v1",
+       "x": [
+        -1,
+        -5
+       ],
+       "z": 0,
+       "face": "scared",
+       "pose": "run",
+       "turn": -1.2
+      },
+      {
+       "who": "v3",
+       "x": [
+        1,
+        5
+       ],
+       "z": 0,
+       "face": "laugh",
+       "pose": "run",
+       "turn": 1.2
+      },
+      {
+       "who": "police",
+       "x": 0,
+       "z": -1.4,
+       "face": "shocked",
+       "pose": "panic"
+      }
+     ],
+     "sfx": "crowd",
+     "len": 0.5
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "grandma",
+       "x": 0,
+       "z": 0,
+       "face": "smug",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "name": "tree",
+       "x": 0,
+       "y": 0,
+       "z": -1.6,
+       "scale": 1
+      },
+      {
+       "name": "plant",
+       "x": -1.1,
+       "y": 0,
+       "z": 0.9,
+       "scale": 1.5
+      },
+      {
+       "name": "plant",
+       "x": 1.1,
+       "y": 0,
+       "z": 0.9,
+       "scale": 1.5
+      }
+     ],
+     "sfx": "pop",
+     "len": 0.5
+    }
+   ],
+   "feel": "calm"
+  },
+  {
+   "say": "Minute one. My dad was found. He hid behind a balloon.",
+   "key": [
+    "dad",
+    "balloon"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "x": 0,
+       "z": -0.8,
+       "face": "smug",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "name": "balloon",
+       "x": 0,
+       "y": 1.2,
+       "z": 0.8,
+       "scale": 1.1
+      }
+     ],
+     "len": 0.5
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": -1.8,
+       "z": 0,
+       "face": "laugh",
+       "pose": "point",
+       "turn": 0.5
+      },
+      {
+       "who": "dad",
+       "x": 1.6,
+       "z": 0,
+       "face": [
+        "smug",
+        "shocked"
+       ],
+       "pose": "shrug"
+      }
+     ],
+     "props": [
+      {
+       "name": "balloon",
+       "x": 3.1,
+       "y": 1.6,
+       "z": -0.6,
+       "scale": 0.9
+      }
+     ],
+     "sfx": "boing",
+     "len": 0.5
+    }
+   ],
+   "pause": 0.1,
+   "feel": "happy"
+  },
+  {
+   "say": "Hour one. The baker was found. He hid inside a cake, and got hungry.",
+   "key": [
+    "baker",
+    "cake"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "baker",
+       "x": 0,
+       "z": -1.2,
+       "face": "grin",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "name": "cake",
+       "x": -0.4,
+       "y": 0,
+       "z": 0.9,
+       "scale": 1.7
+      }
+     ],
+     "len": 0.55
+    },
+    {
+     "place": "shop",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "baker",
+       "x": 0,
+       "z": 0,
+       "face": "laugh",
+       "pose": "hold",
+       "hold": "cake"
+      }
+     ],
+     "sfx": "pop",
+     "len": 0.45
+    }
+   ],
+   "pause": 0.1,
+   "feel": "happy"
+  },
+  {
+   "say": "By night, only I was left.",
+   "key": [
+    "only",
+    "I"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "wide",
+     "cast": [],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          2.6,
+          2.5,
+          2.2
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#c08a4e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.64,
+          0.12,
+          2.24
+         ],
+         "pos": [
+          0,
+          2.2,
+          0
+         ],
+         "color": "#a87440"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          2.52,
+          2.23
+         ],
+         "pos": [
+          0,
+          1.26,
+          0
+         ],
+         "color": "#d6b07a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.9,
+          0.62,
+          0.06
+         ],
+         "pos": [
+          0,
+          1.35,
+          1.12
+         ],
+         "color": "#15100c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          -0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          -0.37,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          0.47,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "scale": 1
+      }
+     ],
+     "night": 0.7,
+     "push": 0.35,
+     "sfx": "rumble",
+     "lookY": 0.6,
+     "dist": 0.85
+    }
+   ],
+   "feel": "spooky"
+  },
+  {
+   "say": "I hid in a box. Do not breathe.",
+   "key": [
+    "box",
+    "breathe"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          2.6,
+          2.5,
+          2.2
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#c08a4e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.64,
+          0.12,
+          2.24
+         ],
+         "pos": [
+          0,
+          2.2,
+          0
+         ],
+         "color": "#a87440"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          2.52,
+          2.23
+         ],
+         "pos": [
+          0,
+          1.26,
+          0
+         ],
+         "color": "#d6b07a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.9,
+          0.62,
+          0.06
+         ],
+         "pos": [
+          0,
+          1.35,
+          1.12
+         ],
+         "color": "#15100c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          -0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          -0.37,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          0.47,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        }
+       ],
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "scale": 1
+      }
+     ],
+     "night": 0.7,
+     "push": 0.3,
+     "lookY": 0.3,
+     "dist": 0.7
+    }
+   ],
+   "parts": [
+    [
+     "I hid in a box.",
+     "calm"
+    ],
+    [
+     "Do not breathe.",
+     "whisper"
+    ]
+   ]
+  },
+  {
+   "say": "Two big shoes stopped right in front of me.",
+   "key": [
+    "shoes",
+    "stopped"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": [
+        -4,
+        -1.5
+       ],
+       "z": 0.2,
+       "face": "neutral",
+       "pose": "walk",
+       "turn": 1.2
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          2.6,
+          2.5,
+          2.2
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#c08a4e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.64,
+          0.12,
+          2.24
+         ],
+         "pos": [
+          0,
+          2.2,
+          0
+         ],
+         "color": "#a87440"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          2.52,
+          2.23
+         ],
+         "pos": [
+          0,
+          1.26,
+          0
+         ],
+         "color": "#d6b07a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.9,
+          0.62,
+          0.06
+         ],
+         "pos": [
+          0,
+          1.35,
+          1.12
+         ],
+         "color": "#15100c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          -0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          -0.37,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          0.47,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        }
+       ],
+       "x": 1.7,
+       "y": 0,
+       "z": -0.3,
+       "scale": 1
+      }
+     ],
+     "night": 0.75,
+     "sfx": "step",
+     "lookX": 0,
+     "lookY": 1.8,
+     "dist": 1.15,
+     "len": 0.55
+    },
+    {
+     "place": "street",
+     "cam": "low",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": 0,
+       "face": "grin",
+       "pose": "stand"
+      }
+     ],
+     "night": 0.8,
+     "push": 0.2,
+     "sfx": "thud",
+     "len": 0.45,
+     "lookY": 1.0,
+     "dist": 0.62,
+     "capY": 1500
+    }
+   ],
+   "pause": 0.15,
+   "feel": "spooky"
+  },
+  {
+   "say": "Then, they walked away.",
+   "key": [
+    "away"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": [
+        -1.4,
+        -3.4
+       ],
+       "z": 0.2,
+       "face": "bored",
+       "pose": "walk",
+       "turn": -1.2
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          2.6,
+          2.5,
+          2.2
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#c08a4e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.64,
+          0.12,
+          2.24
+         ],
+         "pos": [
+          0,
+          2.2,
+          0
+         ],
+         "color": "#a87440"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          2.52,
+          2.23
+         ],
+         "pos": [
+          0,
+          1.26,
+          0
+         ],
+         "color": "#d6b07a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.9,
+          0.62,
+          0.06
+         ],
+         "pos": [
+          0,
+          1.35,
+          1.12
+         ],
+         "color": "#15100c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          -0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          -0.37,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          0.47,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        }
+       ],
+       "x": 1.7,
+       "y": 0,
+       "z": -0.3,
+       "scale": 1
+      }
+     ],
+     "night": 0.7,
+     "sfx": "step",
+     "lookX": 0,
+     "lookY": 1.8,
+     "dist": 1.15
+    }
+   ],
+   "pause": 0.15,
+   "feel": "whisper"
+  },
+  {
+   "say": "In the morning, I jumped out. I won! I am the mayor!",
+   "key": [
+    "won",
+    "mayor"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "laugh",
+       "pose": "cheer",
+       "y": [
+        0,
+        0.7
+       ]
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          2.6,
+          2.5,
+          2.2
+         ],
+         "pos": [
+          0,
+          1.25,
+          0
+         ],
+         "color": "#c08a4e"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.64,
+          0.12,
+          2.24
+         ],
+         "pos": [
+          0,
+          2.2,
+          0
+         ],
+         "color": "#a87440"
+        },
+        {
+         "shape": "box",
+         "size": [
+          0.5,
+          2.52,
+          2.23
+         ],
+         "pos": [
+          0,
+          1.26,
+          0
+         ],
+         "color": "#d6b07a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.9,
+          0.62,
+          0.06
+         ],
+         "pos": [
+          0,
+          1.35,
+          1.12
+         ],
+         "color": "#15100c"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          -0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.24
+         ],
+         "pos": [
+          0.42,
+          1.35,
+          1.08
+         ],
+         "color": "#ffffff"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          -0.37,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        },
+        {
+         "shape": "ball",
+         "size": [
+          0.11
+         ],
+         "pos": [
+          0.47,
+          1.35,
+          1.28
+         ],
+         "color": "#111111"
+        }
+       ],
+       "x": -2.6,
+       "y": 0,
+       "z": -0.6,
+       "scale": 0.9
+      }
+     ],
+     "sfx": "pop",
+     "len": 0.5
+    },
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "laugh",
+       "pose": "cheer"
+      }
+     ],
+     "fx": "confetti",
+     "sfx": "cash",
+     "len": 0.5
+    }
+   ],
+   "pause": 0.1,
+   "parts": [
+    [
+     "In the morning, I jumped out.",
+     "relief"
+    ],
+    [
+     "I won! I am the mayor!",
+     "shout"
+    ]
+   ]
+  },
+  {
+   "say": "The old mayor was so happy, he cried.",
+   "key": [
+    "happy",
+    "cried"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": 0,
+       "face": "cry",
+       "pose": "cry"
+      }
+     ],
+     "dist": 1.25,
+     "sfx": "sad"
+    }
+   ],
+   "feel": "calm"
+  },
+  {
+   "say": "He put his tall hat on my head. And then, he ran.",
+   "key": [
+    "hat",
+    "ran"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "happy",
+       "pose": "stand",
+       "look": {
+        "hat": "top",
+        "hatc": "#1b1b22"
+       }
+      }
+     ],
+     "dist": 1.3,
+     "sfx": "ding",
+     "len": 0.5
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": [
+        0,
+        3.6
+       ],
+       "z": -0.4,
+       "face": "laugh",
+       "pose": "run",
+       "turn": 1.2,
+       "look": {
+        "hat": "none"
+       }
+      },
+      {
+       "who": "kid",
+       "x": -2,
+       "z": 0,
+       "face": "shocked",
+       "pose": "stand",
+       "look": {
+        "hat": "top",
+        "hatc": "#1b1b22"
+       }
+      }
+     ],
+     "sfx": "whoosh",
+     "len": 0.5,
+     "lookX": 0
+    }
+   ],
+   "pause": 0.1,
+   "feel": "spooky"
+  },
+  {
+   "say": "I looked around. The whole town was gone.",
+   "key": [
+    "whole",
+    "gone"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "worried",
+       "pose": "stand",
+       "look": {
+        "hat": "top",
+        "hatc": "#1b1b22"
+       }
+      }
+     ],
+     "dist": 1.3,
+     "night": 0.3,
+     "len": 0.4
+    },
+    {
+     "place": "street",
+     "cam": "aerial",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": "scared",
+       "pose": "stand",
+       "look": {
+        "hat": "top",
+        "hatc": "#1b1b22"
+       }
+      }
+     ],
+     "night": 0.45,
+     "pull": 0.35,
+     "sfx": "rumble",
+     "len": 0.6
+    }
+   ],
+   "pause": 0.1,
+   "feel": "shock"
+  },
+  {
+   "say": "Inside the hat was a note. Your turn to count. And I hide very, very well.",
+   "key": [
+    "turn",
+    "count",
+    "very"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "x": -1.6,
+       "z": 0.4,
+       "face": "worried",
+       "pose": "point",
+       "turn": 0.5
+      }
+     ],
+     "props": [
+      {
+       "make": [
+        {
+         "shape": "box",
+         "size": [
+          2.8,
+          2.2,
+          0.1
+         ],
+         "pos": [
+          0,
+          3.1,
+          0
+         ],
+         "color": "#fff7df"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.1,
+          0.16,
+          0.05
+         ],
+         "pos": [
+          0,
+          3.75,
+          0.07
+         ],
+         "color": "#2b2f3a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          2.1,
+          0.16,
+          0.05
+         ],
+         "pos": [
+          0,
+          3.35,
+          0.07
+         ],
+         "color": "#2b2f3a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.6,
+          0.16,
+          0.05
+         ],
+         "pos": [
+          -0.25,
+          2.95,
+          0.07
+         ],
+         "color": "#2b2f3a"
+        },
+        {
+         "shape": "box",
+         "size": [
+          1.0,
+          0.2,
+          0.05
+         ],
+         "pos": [
+          0.5,
+          2.45,
+          0.07
+         ],
+         "color": "#d02b2b"
+        }
+       ],
+       "x": 1.6,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "night": 0.55,
+     "lookX": 0.2,
+     "dist": 0.95,
+     "sfx": "gasp",
+     "len": 0.45
+    },
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "x": 0,
+       "z": 0,
+       "face": [
+        "worried",
+        "scared"
+       ],
+       "pose": "stand",
+       "look": {
+        "hat": "top",
+        "hatc": "#1b1b22"
+       }
+      }
+     ],
+     "night": 0.65,
+     "push": 0.25,
+     "dist": 1.3,
+     "len": 0.3
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mayor",
+       "x": 0,
+       "z": -0.7,
+       "face": "grin",
+       "pose": "stand",
+       "look": {
+        "hat": "none"
+       }
+      }
+     ],
+     "props": [
+      {
+       "name": "tree",
+       "x": 0,
+       "y": 0,
+       "z": -2,
+       "scale": 1
+      },
+      {
+       "name": "plant",
+       "x": -1,
+       "y": 0,
+       "z": 0.7,
+       "scale": 1.8
+      },
+      {
+       "name": "plant",
+       "x": 1,
+       "y": 0,
+       "z": 0.7,
+       "scale": 1.8
+      }
+     ],
+     "night": 0.75,
+     "push": 0.3,
+     "sfx": "rumble",
+     "len": 0.25
+    }
+   ],
+   "parts": [
+    [
+     "Inside the hat was a note.",
+     "whisper"
+    ],
+    [
+     "Your turn to count. And I hide very, very well.",
+     "spooky"
+    ]
+   ]
+  }
+ ]
+}

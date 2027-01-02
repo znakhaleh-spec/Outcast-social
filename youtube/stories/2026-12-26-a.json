@@ -1,0 +1,871 @@
+{
+ "title": "In this town, every time you brag, you grow taller 😳",
+ "theme": "a bad habit changes your body",
+ "description": "In this town, every time you brag, you grow taller. The mayor can't fit in his own office. I never brag. Then I won one race... 👀\n\nHow tall would you be by now?\n\n#inthistown #roblox #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "roblox animation",
+  "funny story",
+  "bragging",
+  "shorts"
+ ],
+ "voice": "am_puck",
+ "musicTense": [
+  11,
+  13
+ ],
+ "tail": 1,
+ "lines": [
+  {
+   "say": "In this town, every time you brag, you grow taller.",
+   "key": [
+    "brag",
+    "taller"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "aerial",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "happy",
+       "x": 0,
+       "z": -2
+      },
+      {
+       "who": "v5",
+       "face": "happy",
+       "x": -6,
+       "z": -4
+      },
+      {
+       "who": "v6",
+       "face": "happy",
+       "x": 6,
+       "z": -4
+      }
+     ],
+     "props": [],
+     "len": 0.7
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "bully",
+       "face": [
+        "smug",
+        "shocked"
+       ],
+       "size": [
+        1,
+        1.9
+       ]
+      }
+     ],
+     "props": [],
+     "sfx": "grow",
+     "sfxAt": 0.3,
+     "lookY": 4.2,
+     "dist": 1.5
+    }
+   ]
+  },
+  {
+   "say": "A small brag, you get a little taller.",
+   "key": [
+    "small"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v3",
+       "face": "grin",
+       "x": -1.9,
+       "size": [
+        1,
+        1.2
+       ],
+       "pose": "point"
+      },
+      {
+       "who": "v4",
+       "face": "bored",
+       "x": 1.9
+      }
+     ],
+     "props": [],
+     "sfx": "grow"
+    }
+   ]
+  },
+  {
+   "say": "A big brag, and birds land on your head.",
+   "key": [
+    "big",
+    "birds"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "v1",
+       "face": "worried",
+       "size": 2.4,
+       "wear": {
+        "name": "chicken",
+        "pos": [
+         0,
+         1.25,
+         0
+        ],
+        "scale": 0.45
+       },
+       "pose": "shrug"
+      }
+     ],
+     "props": [],
+     "sfx": "pop",
+     "dist": 2.05,
+     "lookY": 6.6
+    }
+   ]
+  },
+  {
+   "say": "The mayor said he has the best hat in the world.",
+   "key": [
+    "best",
+    "hat"
+   ],
+   "shots": [
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "smug",
+       "talk": true,
+       "pose": "point"
+      }
+     ],
+     "props": []
+    }
+   ]
+  },
+  {
+   "say": "Now he works outside, because his office is too short.",
+   "key": [
+    "outside",
+    "short"
+   ],
+   "shots": [
+    {
+     "place": "square",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "sad",
+       "size": 2.3,
+       "x": 0,
+       "z": -1
+      },
+      {
+       "who": "teacher",
+       "face": "shocked",
+       "x": -4.6,
+       "z": 1
+      },
+      {
+       "who": "police",
+       "face": "shocked",
+       "x": 4.6,
+       "z": 1
+      }
+     ],
+     "props": [],
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "say": "My dad said he makes the best pancakes.",
+   "key": [
+    "dad",
+    "pancakes"
+   ],
+   "shots": [
+    {
+     "place": "home",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "grin",
+       "talk": true,
+       "hold": {
+        "name": "pan",
+        "make": [
+         {
+          "shape": "cyl",
+          "size": [
+           0.9,
+           0.8,
+           0.2
+          ],
+          "pos": [
+           0,
+           0.1,
+           0
+          ],
+          "color": "#2a2a30"
+         },
+         {
+          "shape": "cyl",
+          "size": [
+           0.65,
+           0.65,
+           0.14
+          ],
+          "pos": [
+           0,
+           0.27,
+           0
+          ],
+          "color": "#e2a14c"
+         },
+         {
+          "shape": "cyl",
+          "size": [
+           0.62,
+           0.62,
+           0.14
+          ],
+          "pos": [
+           0.04,
+           0.41,
+           0
+          ],
+          "color": "#d8923c"
+         },
+         {
+          "shape": "box",
+          "size": [
+           0.22,
+           0.1,
+           0.22
+          ],
+          "pos": [
+           0,
+           0.53,
+           0
+          ],
+          "color": "#ffe36b"
+         }
+        ]
+       },
+       "pose": "hold"
+      }
+     ],
+     "props": []
+    }
+   ]
+  },
+  {
+   "say": "He has to sleep with his feet in the garden.",
+   "key": [
+    "feet",
+    "garden"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "high",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "sleepy",
+       "size": 1.9,
+       "x": 0,
+       "z": 0,
+       "pose": "lie"
+      }
+     ],
+     "props": [],
+     "lookY": 1,
+     "sfx": "thud",
+     "dist": 1.45
+    }
+   ]
+  },
+  {
+   "say": "Me? I never brag. I am the most humble kid ever.",
+   "key": [
+    "never",
+    "humble"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "neutral",
+       "talk": true
+      }
+     ],
+     "props": []
+    },
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": [
+        "smug",
+        "shocked"
+       ],
+       "size": [
+        1,
+        1.25
+       ]
+      }
+     ],
+     "props": [],
+     "sfx": "grow",
+     "sfxAt": 0.2,
+     "len": 0.8,
+     "dist": 1.3
+    }
+   ]
+  },
+  {
+   "say": "Okay, that one was an accident.",
+   "key": [
+    "accident"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "worried",
+       "talk": true,
+       "size": 1.25
+      }
+     ],
+     "props": []
+    }
+   ]
+  },
+  {
+   "say": "Then I won the school race. By one second.",
+   "key": [
+    "won",
+    "race"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "grin",
+       "x": [
+        -2.6,
+        0.8
+       ],
+       "turn": 0.9,
+       "pose": "run"
+      },
+      {
+       "who": "friend",
+       "face": "worried",
+       "x": [
+        -5,
+        -2
+       ],
+       "turn": 0.9,
+       "pose": "run"
+      }
+     ],
+     "props": [],
+     "sfx": "step",
+     "lookX": -0.6
+    },
+    {
+     "place": "park",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "grin",
+       "hold": {
+        "name": "trophy",
+        "scale": 0.7
+       },
+       "pose": "hold"
+      }
+     ],
+     "props": [],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "say": "And I told everybody.",
+   "key": [
+    "everybody"
+   ],
+   "shots": [
+    {
+     "place": "school",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "grin",
+       "talk": true,
+       "pose": "talk"
+      }
+     ],
+     "props": []
+    },
+    {
+     "place": "square",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "smug",
+       "talk": true,
+       "pose": "point"
+      }
+     ],
+     "props": []
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "say": "I told my class. I told the baker. I told a tree.",
+   "key": [
+    "class",
+    "baker",
+    "tree"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "grin",
+       "size": 1.6,
+       "pose": "cheer"
+      },
+      {
+       "who": "friend",
+       "face": "bored",
+       "x": -3.4,
+       "z": 1
+      }
+     ],
+     "props": [],
+     "sfx": "grow",
+     "lookX": -0.6
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "grin",
+       "size": 2.3,
+       "pose": "cheer"
+      },
+      {
+       "who": "baker",
+       "face": "shocked",
+       "x": -4.4,
+       "z": 1
+      }
+     ],
+     "props": [],
+     "sfx": "grow",
+     "lookX": -0.8
+    },
+    {
+     "place": "park",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "smug",
+       "size": 3,
+       "pose": "talk"
+      }
+     ],
+     "props": [],
+     "sfx": "grow",
+     "dist": 2.3,
+     "lookY": 7.4
+    }
+   ]
+  },
+  {
+   "say": "I grew over the houses. I bumped into the moon.",
+   "key": [
+    "houses",
+    "moon"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "shocked",
+       "size": [
+        3,
+        4.6
+       ],
+       "z": -3
+      }
+     ],
+     "props": [],
+     "sfx": "grow",
+     "shake": 0.4,
+     "dist": 2.1,
+     "lookY": 11
+    },
+    {
+     "place": "sky",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "dizzy"
+      }
+     ],
+     "props": [
+      {
+       "name": "moon",
+       "x": 1.9,
+       "z": 0.4,
+       "y": 4.3,
+       "scale": 1.2,
+       "pop": true
+      }
+     ],
+     "lookX": 0.4,
+     "sfx": "thud",
+     "dist": 1.35
+    }
+   ]
+  },
+  {
+   "say": "It was very quiet up there. And nobody could hear me.",
+   "key": [
+    "quiet",
+    "nobody"
+   ],
+   "shots": [
+    {
+     "place": "sky",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "sad",
+       "pose": "sad"
+      }
+     ],
+     "props": [
+      {
+       "name": "cloud",
+       "x": -3,
+       "z": -2,
+       "y": 1,
+       "scale": 1.2
+      },
+      {
+       "name": "cloud",
+       "x": 3,
+       "z": -1.5,
+       "y": 3.6,
+       "scale": 1
+      }
+     ]
+    },
+    {
+     "place": "sky",
+     "cam": "face",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "cry"
+      }
+     ],
+     "props": [],
+     "sfx": "sad"
+    }
+   ]
+  },
+  {
+   "say": "So I looked down, and I saw my friend. He came last.",
+   "key": [
+    "friend",
+    "last"
+   ],
+   "shots": [
+    {
+     "place": "park",
+     "cam": "high",
+     "cast": [
+      {
+       "who": "friend",
+       "face": "sad",
+       "pose": "sit"
+      }
+     ],
+     "props": []
+    },
+    {
+     "place": "park",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "friend",
+       "face": "sad"
+      }
+     ],
+     "props": []
+    }
+   ],
+   "pause": 0.2
+  },
+  {
+   "say": "I said, you ran really well. You never gave up.",
+   "key": [
+    "you",
+    "never"
+   ],
+   "shots": [
+    {
+     "place": "sky",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "smile",
+       "talk": true
+      }
+     ],
+     "props": []
+    },
+    {
+     "place": "park",
+     "cam": "close",
+     "cast": [
+      {
+       "who": "friend",
+       "face": [
+        "sad",
+        "happy"
+       ]
+      }
+     ],
+     "props": [],
+     "sfx": "magic"
+    }
+   ]
+  },
+  {
+   "say": "And I got smaller. Every nice thing I said about somebody else, I shrank a little more.",
+   "key": [
+    "smaller",
+    "nice"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "happy",
+       "size": [
+        3,
+        1.7
+       ]
+      },
+      {
+       "who": "baker",
+       "face": "love",
+       "x": -4.2,
+       "z": 1
+      }
+     ],
+     "props": [],
+     "sfx": "shrink",
+     "lookX": -0.8
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "kid",
+       "face": "happy",
+       "size": [
+        1.7,
+        1
+       ],
+       "pose": "wave"
+      },
+      {
+       "who": "friend",
+       "face": "laugh",
+       "x": -3.6
+      }
+     ],
+     "props": [],
+     "sfx": "shrink",
+     "lookX": -1.6,
+     "dist": 1.15
+    }
+   ]
+  },
+  {
+   "say": "The whole town tried it, and the mayor got his office back.",
+   "key": [
+    "town",
+    "mayor"
+   ],
+   "shots": [
+    {
+     "place": "square",
+     "cam": "wide",
+     "cast": [
+      {
+       "who": "teacher",
+       "face": "laugh",
+       "x": -4.2,
+       "pose": "cheer"
+      },
+      {
+       "who": "mayor",
+       "face": "laugh",
+       "x": 0,
+       "pose": "cheer"
+      },
+      {
+       "who": "police",
+       "face": "laugh",
+       "x": 4.2,
+       "pose": "cheer"
+      }
+     ],
+     "props": [],
+     "fx": "confetti",
+     "sfx": "crowd"
+    },
+    {
+     "place": "hall",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "happy",
+       "pose": "sit"
+      }
+     ],
+     "props": [],
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Now everybody says nice things. Except my dad. He says he is the best at it.",
+   "key": [
+    "except",
+    "dad",
+    "best"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "mom",
+       "face": "happy",
+       "x": -1.9,
+       "pose": "wave"
+      },
+      {
+       "who": "girl",
+       "face": "laugh",
+       "x": 1.9,
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "len": 0.9
+    },
+    {
+     "place": "street",
+     "cam": "mid",
+     "cast": [
+      {
+       "who": "dad",
+       "face": "smug",
+       "talk": true
+      }
+     ],
+     "props": []
+    },
+    {
+     "place": "street",
+     "cam": "full",
+     "cast": [
+      {
+       "who": "dad",
+       "face": [
+        "smug",
+        "shocked"
+       ],
+       "size": [
+        1,
+        1.9
+       ]
+      }
+     ],
+     "props": [],
+     "lookY": 4.2,
+     "dist": 1.5,
+     "sfx": "grow",
+     "len": 0.8
+    }
+   ]
+  }
+ ]
+}

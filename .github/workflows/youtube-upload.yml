@@ -1,0 +1,26 @@
+name: YouTube upload
+# Runs only when youtube/upload/job.txt changes on the working branch: "check" or "upload 2027-01-04-a"
+on:
+  push:
+    branches: [claude/loving-feynman-ruzumi]
+    paths: [youtube/upload/job.txt]
+permissions:
+  contents: read
+concurrency: youtube-upload
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            youtube/upload
+            youtube/stories
+            youtube/videos
+      - name: Post
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 youtube/upload/yt.py $(head -1 youtube/upload/job.txt | tr -cd 'a-z0-9 -')
