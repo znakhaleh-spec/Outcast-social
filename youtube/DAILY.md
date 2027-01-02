@@ -4,6 +4,7 @@
 
 **Slots, Dubai time, from 2 Jan 2027:** `a` at **17:00** (8 am New York), `b` at **21:00** (noon New York, 5 pm London), `c` at **01:00 in the night after** (4 pm New York, after school). **Slot c belongs to the day before:** the 01:00 video on 3 Jan is `2027-01-02-c`.
 Why: 60% of the views come from the US, then India, the Philippines and the UK (channel numbers, 19 Dec to 1 Jan). The old 13:00 was 4 am in New York, and the only two town videos that got no views (4 and 2) both went up at 13:00. On 10 Jan compare the three times as well as the genres; move a slot that is clearly behind. Times change with the US clocks on 14 March 2027.
+**Zapier limit:** the trial ends 3 Jan 2027, then the free plan: 100 tasks a month, resets on the 10th, and from 5 Jan every Zapier call costs 1 task. 3 uploads a day are about 90, so use Zapier ONLY for the upload, one call each, no reports or lookups (views come from `study.py`, the feed from `curl`). Never upgrade or pay. If an upload is refused for the limit, stop and tell the user.
 **Low usage:** 3 videos must not cost 3 times the work: reuse the sets, people and props that exist, one TikTok look a day covers all three stories, one picture check before filming, full quality film as always.
  Runs start about 40 minutes earlier to make the video. Each run makes and posts only its own slot.
 
