@@ -27,6 +27,9 @@ def say(s, voice, speed, feel='calm'):
     a = play(a, n, feel) if feel != 'calm' else a; a = a * .5 / np.abs(a).max(); a = resample_poly(a.astype(float), SR, n)
     i = np.flatnonzero(np.abs(a) > .012); a = a[max(0, i[0] - 700):i[-1] + 2600]; a[-1500:] *= np.linspace(1, 0, 1500)
     return flt(a, 'high', 80) * .1 * F.get('vol', 1) / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
+WORD = st.get('caps') == 'word'; CHANT = {x.lower() for x in st.get('chant', [])}
+def cap(w):   # one small word in the middle, lower case like the big TikTok ones; the chant stays loud
+    w = re.sub(r'[.,;:"]', '', w); return w.upper() if not WORD else w.upper().rstrip('!') + '!' if re.sub(r'\W', '', w).lower() in CHANT else w if w in ('I', "I'm", "I'll", "I've", "I'd") else w.lower()
 T = .06; clips = []; hush = []; shots = []; caps = []; sfx = []
 for li, L in enumerate(st['lines']):
     # a line is one feeling ("feel"), or "parts": [["words", "feel"], ...] when it changes on the way
@@ -49,7 +52,7 @@ for li, L in enumerate(st['lines']):
     while i < len(ws):
         j = i + 1
         while not one and j < len(ws) and j - i < 3 and ws[j - 1][-1] not in '.,!?;:' and len(' '.join(ws[i:j + 1])) <= 17: j += 1
-        caps.append(dict(t0=round(ed[i], 3), t1=round(ed[j], 3), w=[[re.sub(r'[.,;:"]', '', w).upper(), int(re.sub(r"[^\w']", '', w).lower() in key)] for w in ws[i:j]])); i = j
+        caps.append(dict(t0=round(ed[i], 3), t1=round(ed[j], 3), w=[[cap(w), int(re.sub(r"[^\w']", '', w).lower() in key)] for w in ws[i:j]])); i = j
     if caps: caps[-1]['t1'] += .12
     gap = L.get('pause', .14); sh = L['shots']; tot = d + gap; wsum = sum(s.get('len', 1) for s in sh); u = T
     for s in sh:
@@ -63,7 +66,7 @@ def add(b, x, t, g=1.):
     i = int(t * SR); n = max(0, min(len(x), len(b) - i)); b[i:i + n] += x[:n] * g
 for t, a in clips: add(voc, a, t)
 fr = int(SR / 30); lv = np.array([np.sqrt((voc[i * fr:(i + 1) * fr] ** 2).mean() + 1e-12) for i in range(int(D * 30))]); lv = np.clip(lv / .16, 0, 1).round(2).tolist()
-json.dump(dict(dur=D, title=st['title'], cast=st.get('cast', {}), shots=shots, caps=caps, level=lv, sfx=[[e, round(t, 2)] for e, t in sfx]), open(W + '/timeline.json', 'w'))
+json.dump(dict(word=int(WORD), dur=D, title=st['title'], cast=st.get('cast', {}), shots=shots, caps=caps, level=lv, sfx=[[e, round(t, 2)] for e, t in sfx]), open(W + '/timeline.json', 'w'))
 tt = lambda d: np.arange(int(d * SR)) / SR
 def gl(f0, f1, d, dec, a=.004): t = tt(d); f = f1 + (f0 - f1) * np.exp(-t / (d * .3)); return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, t / a) * np.exp(-t / dec)
 def nz(d, k, f, dec, a=.004): t = tt(d); return flt(rng.standard_normal(len(t)), k, f) * np.minimum(1, t / a) * np.exp(-t / dec)

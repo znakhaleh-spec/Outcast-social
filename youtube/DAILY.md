@@ -39,8 +39,9 @@ Why: 60% of the views come from the US, then India, the Philippines and the UK (
   6. The next day the whole town has changed: the chant comes from everywhere.
   7. The flip: now the kid is the exception the other way round. Last line is a callback joke that leads into the first line again.
 - **Length 55 to 78 seconds**, 180 to 230 words, 30 to 40 shots (a cut about every 1.6 seconds). If the percent watched drops under 60, go shorter again.
-- **Captions:** `"caps": "word"` in the story file: one word at a time in the middle.
-- **Cast like the hits:** kid in a blue beanie and blue hoodie, best friend Milo in a red cap and red hoodie, grandma, mayor in a top hat, baker, mailman. Copy `cast` from `stories/2027-01-02-a.json`. Nothing printed on the clothes.
+- **Captions:** `"caps": "word"` in the story file: one word at a time in the middle. Since 2 Jan they are small, white and lower case like the big ones; give the chant word in `"chant": ["huss"]` and it stays loud (HUSS!).
+- **The look (the user said "Use this look", 2 Jan 2027; it is built into `engine/scene.js`, nothing to set):** round heads, hats low over the eyes, soft bodies with cuffs, hoods, pockets and shoes, sculpted hair, matte soft colours, houses with porches and lit windows at night, hills, camera a step back. Never go back to the shiny square look. Our kid wears a **smiley** on the blue hat and white stripes on the hoodie; never the yellow star, the "in this town!" print or any other mark of another creator. Use real view counts to pick the story (`engine/tiktok.js`) and name them in the log.
+- **Cast like the hits:** kid in a blue beanie and blue hoodie, best friend Milo in a red cap and red hoodie, grandma, mayor in a top hat, baker, mailman. Copy `cast` from `stories/2027-01-02-a.json`. Nothing printed on the clothes except our own smiley and stripes.
 - **Voice:** see below; flat and sure for the rule, as if it was normal. The rule is the joke.
 - **Genres:** keep the day's genre in the table, told in this shape where it fits.
 
